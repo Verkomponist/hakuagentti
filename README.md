@@ -1,0 +1,27 @@
+# Hakuagentti
+
+Sivu: https://verkomponist.github.io/hakuagentti/
+
+Ajastetut tehtävät päivittävät vain tiedoston `data.json`. Muoto:
+
+```
+{
+  "paivitetty": "2026-12-21T12:55",            // Berliinin aikaa
+  "lists": {
+    "top5" | "residenssit" | "professuurit" | "kilpailut" | "deadlinevahti": [
+      {
+        "id": "pysyva-tunniste",                 // sama id joka päivityksessä
+        "nimi": "Kohteen nimi",
+        "deadline": "2027-01-15T23:59",          // Berliinin aikaa, tai pelkkä päivä
+        "kiire": true,                           // listan kiireikkunan sisällä
+        "mennyt": false,
+        "uusi": true,                            // löydetty tällä viikolla
+        "merkinta": "Tärkeä" | "Tarpeeton" | "", // Miikan merkintä, älä muuta
+        "kalenterissa": false,                   // Miikan tieto, älä muuta
+        "linkki": "https://virallinen.hakusivu",
+        "tiedot": [["Maa ja kaupunki", "Berliini, Saksa"], ["Raha", "1 500 €/kk"]]
+      }
+    ]
+  }
+}
+```
