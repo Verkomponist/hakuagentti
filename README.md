@@ -29,3 +29,13 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
   }
 }
 ```
+
+## Sivulta lähetetyt merkinnät
+
+Tilastot-välilehden nappi ”Lähetä merkinnät Claudelle” avaa GitHub-issuen (label `merkinnat`), jossa on JSON-lohko: `[{id, merkinta, merkitty?, kalenterissa?}]`. Kirjaa ne näin:
+
+1. `python3 apply_marks.py` – kirjaa avoimet merkintäissuet data.json-tiedostoon ja tulostaa issuenumerot.
+2. `python3 build_ics.py`, commit ja push.
+3. `python3 apply_marks.py --close <numerot>` – kommentoi ja sulkee issuet.
+
+Ensimmäinen maanantaiajo (Residenssit ja apurahat) tekee tämän aina ennen hakua. Miikan merkintöjä ei muuteta muuten.

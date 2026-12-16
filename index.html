@@ -65,6 +65,7 @@ main{max-width:1100px;margin:auto;padding:10px 24px 60px;position:relative}
 .acts .dn{border-color:var(--mint);color:#178a6d}
 .acts .dn.on{background:var(--mint);color:#fff}
 .stats{display:grid;gap:18px}
+.send p{margin:6px 0 14px;color:var(--mute)}.send .hint{margin:10px 0 0;font-size:13px}.send button{font:600 16px Inter,system-ui,sans-serif;color:#fff;border:0;border-radius:99px;padding:13px 22px;cursor:pointer;background:linear-gradient(120deg,#2fbf9b,#1f9e80);box-shadow:0 10px 22px -10px rgba(31,158,128,.7)}.send button:hover{transform:translateY(-1px)}
 .trend svg{width:100%;height:auto;display:block;margin-top:6px;font:12px Inter,system-ui,sans-serif;fill:#7a6f86}.trend .lb{font-weight:700;font-size:13px}
 .sbox{background:#fff;border-radius:22px;padding:22px 26px;box-shadow:0 10px 30px -12px rgba(43,35,64,.18)}
 .sbox h2{font:700 22px Fraunces,Georgia,serif;margin:0 0 12px}
@@ -204,6 +205,14 @@ return`<section class="sbox trend"><h2>Merkinnät ajan myötä <span style="font
 <path d="${path(A)}" fill="none" stroke="#2fbf9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="${X(n)}" cy="${Y(B[n])}" r="4" fill="#8c7fa3"/><circle cx="${X(n)}" cy="${Y(A[n])}" r="4" fill="#2fbf9b"/>
 <text class="lb" x="${X(n)+10}" y="${ly1+4}" fill="#8c7fa3">Tarpeeton ${B[n]}</text><text class="lb" x="${X(n)+10}" y="${ly2+4}" fill="#1f9e80">Tehty ${A[n]}</text>${xl}</svg></section>`}
+function sendMarks(){const ids=new Set([...Object.keys(M),...Object.keys(C)]);const rows=[];
+const byId={};for(const k in D.lists)for(const i of D.lists[k])byId[i.id]=i;
+for(const id of ids){const i=byId[id];if(!i)continue;const m=M[id]!==undefined?M[id]:(orig[id]||"");const mo=m!==(orig[id]||""),co=C[id]!==undefined&&!!C[id]!==!!i.kalenterissa;if(!mo&&!co)continue;
+const r={id,merkinta:m};if(m==="Tehty"||m==="Tarpeeton")r.merkitty=MD[id]||VANHA;if(C[id]!==undefined)r.kalenterissa=!!C[id];rows.push(r)}
+if(!rows.length){alert("Tällä laitteella ei ole uusia merkintöjä lähetettäväksi.");return}
+const body="Sivulta lähetetyt merkinnät ("+rows.length+" kpl). Claude kirjaa nämä data.json-tiedostoon ja sulkee issuen.\n\n```json\n"+JSON.stringify(rows,null,1)+"\n```";
+const u="https://github.com/Verkomponist/hakuagentti/issues/new?labels=merkinnat&title="+encodeURIComponent("Merkinnät "+isoD(new Date())+" ("+rows.length+")")+"&body="+encodeURIComponent(body);
+window.open(u,"_blank","noopener")}
 function stats(){
 const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["top5","Top 5"]];
 const seen=new Set(),all=[];for(const [k,n] of LS)for(const i of (D.lists[k]||[])){if(!seen.has(i.id)){seen.add(i.id);all.push([i,n])}}
@@ -211,7 +220,7 @@ const groups=[["Tärkeä","imp",x=>mark(x)==="Tärkeä"],["Tehty","dn",x=>mark(x
 const box=(title,items)=>{const chips=groups.map(([g,c,f])=>`<div class="chip ${c}"><b>${items.filter(([x])=>f(x)).length}</b><span>${g}</span></div>`).join("");
 const det=groups.slice(0,4).map(([g,c,f])=>{const l=items.filter(([x])=>f(x));return l.length?`<details><summary>${g} (${l.length})</summary><ul>${l.map(([x,n])=>`<li>${x.linkki?`<a href="${esc(x.linkki)}" target="_blank" rel="noopener">${esc(x.nimi)}</a>`:esc(x.nimi)} <span style="color:var(--mute)">· ${esc(n)}${x.deadline?" · "+dstr(pd(x.deadline)):""}</span></li>`).join("")}</ul></details>`:""}).join("");
 return`<section class="sbox"><h2>${title} <span style="font:500 15px Inter;color:var(--mute)">${items.length} kohdetta</span></h2><div class="chips">${chips}</div>${det}</section>`};
-document.getElementById("list").innerHTML=`<div class="stats">${trend(all)}${box("Kaikki listat",all)}${LS.slice(0,3).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}</div>`}
+document.getElementById("list").innerHTML=`<div class="stats">${trend(all)}${box("Kaikki listat",all)}${LS.slice(0,3).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}<section class="sbox send"><h2>Merkinnät kaikille laitteille</h2><p>Tällä laitteella klikatut merkinnät näkyvät vain täällä. Lähetä ne Claudelle, niin ne kirjataan yhteisiin tietoihin.</p><button type="button" id="sendm">Lähetä merkinnät Claudelle ↗</button><p class="hint">Avaa GitHubiin valmiin viestin – paina siellä <b>Create</b>.</p></section></div>`;document.getElementById("sendm").onclick=sendMarks}
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;open=null;history.replaceState(null,"","#"+cur);render();scrollTo(0,0)});
 const L2=document.getElementById("list");
 L2.addEventListener("click",e=>{
