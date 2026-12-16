@@ -26,7 +26,8 @@ nav button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);colo
 nav .n{margin-left:7px;font-size:13px;font-weight:600;background:var(--sun);color:var(--ink);padding:1px 8px;border-radius:999px}
 main{max-width:1100px;margin:auto;padding:10px 24px 60px;position:relative}
 .tl{position:relative;padding-left:96px}
-.tl::before{content:"";position:absolute;left:44px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(var(--coral),var(--sun),var(--mint),var(--sky),var(--lav))}
+.tl::before{content:"";position:absolute;left:44px;top:10px;bottom:10px;width:3px;border-radius:3px;background:#eee3d6}
+.tl .row::before{content:"";position:absolute;left:-52px;top:0;bottom:-16px;width:3px;background:var(--c);z-index:0}.tl .date{z-index:1}
 .fold{margin:30px 0 14px;position:relative}
 .fold>summary{cursor:pointer;list-style:none;position:relative;z-index:3;display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:20px;color:#fff;font-weight:700;background:linear-gradient(120deg,#ffb84a,#ff6b57 60%,#ff4f8b);box-shadow:0 10px 24px -10px rgba(255,90,90,.6);transition:transform .2s}
 .fold.rest>summary{background:linear-gradient(120deg,#9a8fb0,#6f6487);box-shadow:0 10px 24px -10px rgba(80,60,120,.5)}
@@ -116,7 +117,13 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
 .card.open .close{display:block}
 .empty{color:var(--mute);padding:40px 0;text-align:center;font-size:17px}
 footer{max-width:1100px;margin:auto;padding:0 24px 40px;font-size:13px;color:var(--mute)}
+nav button.tk-residenssit{--k:#2fbf9b}nav button.tk-kilpailut{--k:#8c6cff}nav button.tk-professuurit{--k:#4f8cff}
+nav button[class^=tk-residenssit],nav button.tk-kilpailut,nav button.tk-professuurit{border-color:var(--k);color:var(--k);font-weight:600}
+nav button.tk-residenssit .n,nav button.tk-kilpailut .n,nav button.tk-professuurit .n{background:var(--k);color:#fff}
+nav button.tk-residenssit[aria-pressed=true],nav button.tk-kilpailut[aria-pressed=true],nav button.tk-professuurit[aria-pressed=true]{background:var(--k);border-color:var(--k);color:#fff}
+nav button.tk-residenssit[aria-pressed=true] .n,nav button.tk-kilpailut[aria-pressed=true] .n,nav button.tk-professuurit[aria-pressed=true] .n{background:#fff;color:var(--k)}
 @media (max-width:700px){
+.tl .row::before{display:none}
  .tl{padding-left:0}.tl::before{display:none}
  .date{position:static;width:auto;text-align:left;margin:0 0 8px}
  .bub{flex-direction:row;width:auto;height:auto;border-radius:999px;padding:4px 14px;gap:8px}
@@ -162,7 +169,7 @@ const daysTo=d=>Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-t
 const col=n=>n==null?"var(--lav)":n<0?"#aaa":n<=7?"var(--coral)":n<=28?"#f39a1e":"var(--mint)";
 function week(d){const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.ceil(((t-y)/864e5+1)/7)}
 function calDay(i){const d=pd(i.deadline);if(!d)return null;const k=KOTI[tiedot(i)["Lista"]]||cur;const c=new Date(d.getFullYear(),d.getMonth(),d.getDate());c.setDate(c.getDate()-(IK[k]||7));return c<today()?today():c}
-function tabs(){document.getElementById("tabs").innerHTML=L.map(([k,n])=>{const c=(D.lists[k]||[]).filter(i=>!gone(i)&&!later(k,i)).length;return`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}${c?`<span class="n">${c}</span>`:""}</button>`}).join("")}
+function tabs(){document.getElementById("tabs").innerHTML=L.map(([k,n])=>{const c=(D.lists[k]||[]).filter(i=>!gone(i)&&!later(k,i)).length;return`<button data-k="${k}" class="tk-${k}" aria-pressed="${k===cur}">${esc(n)}${c?`<span class="n">${c}</span>`:""}</button>`}).join("")}
 function buttons(i,full){const m=mark(i),cd=calDay(i),fid=String(i.id).replace(/[^A-Za-z0-9_-]/g,"-");
 return`<div class="acts">${i.linkki?`<a class="go" href="${esc(i.linkki)}" target="_blank" rel="noopener">Hakusivu ↗</a>`:""}<button class="imp ${m==="Tärkeä"?"on":""}" data-id="${esc(i.id)}" data-m="Tärkeä">★ Tärkeä</button><button class="dn ${m==="Tehty"?"on":""}" data-id="${esc(i.id)}" data-m="Tehty">✓ Tehty</button>${full?`<button class="no ${m==="Tarpeeton"?"on":""}" data-id="${esc(i.id)}" data-m="Tarpeeton">Tarpeeton</button>`:""}${full&&cd?`<a class="cal ${cal(i)?"on":""}" data-cal="${esc(i.id)}" href="ics/${fid}.ics">${cal(i)?"✓ Kalenterissa":"📅 Lisää kalenteriin "+dstr(cd)}</a>`:""}</div>`}
 function typ(i){for(const [k,v] of [["kilpailut",["🏆","#8c6cff"]],["professuurit",["🎓","#4f8cff"]],["residenssit",["€","#2fbf9b"]]])if((D.lists[k]||[]).some(x=>x.id===i.id))return v;
