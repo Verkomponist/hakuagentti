@@ -168,14 +168,14 @@ ${raha&&!isOpen?`<div class="raha">${esc(raha)}</div>`:""}</div>${buttons(i,fals
 <div class="big"><b>${d?`Deadline ${VK[d.getDay()]} ${dstr(d)}`:"Jatkuva haku – ei deadlinea"}</b><span>${time}${time&&dtxt?" · ":""}${dtxt}</span></div>
 <dl>${rows}</dl>${buttons(i,true)}</div></div></article></div>`}
 const gone=i=>i.mennyt||mark(i)==="Tarpeeton"||mark(i)==="Tehty";
-const LATER={residenssit:[7,30]};
-function later(k,i){const r=LATER[k];if(!r||!i.deadline||mark(i)==="Tärkeä")return false;const d=pd(i.deadline);if(!d)return false;const t=new Date();t.setHours(0,0,0,0);return Math.floor((d-t)/864e5)-r[0]>r[1]}
+const LATER={residenssit:[0,30]};
+function later(k,i){const r=LATER[k];if(!r||!i.deadline)return false;const d=pd(i.deadline);if(!d)return false;const t=new Date();t.setHours(0,0,0,0);return Math.floor((d-t)/864e5)-r[0]>r[1]}
 const FO={};
 function fold(key,title,sub,xs){const k=cur+":"+key,o=FO[k]||xs.some(i=>i.id===open);const pk=xs.slice(0,3).map(i=>`<div><b>${i.deadline?dstr(pd(i.deadline)):"–"}</b>${esc(i.nimi)}</div>`).join("");return`<details class="fold ${key}" data-fold="${k}" ${o?"open":""}><summary><span class="fi">▸</span><span class="ft">${title}<small>${sub}</small></span><span class="fc">${xs.length}</span></summary>${xs.map(card).join("")}</details><div class="peek" onclick="this.previousElementSibling.open=true">${pk}</div>`}
 function render(){tabs();if(cur==="tilastot"){stats();return}const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999",s=(p,q)=>dk(p)<dk(q)?-1:1;
 const all=xs.filter(i=>!gone(i)).sort(s),act=all.filter(i=>!later(cur,i)),lat=all.filter(i=>later(cur,i)),rest=xs.filter(gone).sort(s);
 let h="",lw="";for(const i of act){const d=pd(i.deadline);const w=d?`Viikko ${week(d)} · ${KK[d.getMonth()]}`:"Jatkuva haku";if(w!==lw){h+=`<div class="wk">${w}</div>`;lw=w}h+=card(i)}
-if(lat.length)h+=fold("later","Myöhemmin","Kiirepäivä yli kuukauden päästä",lat);
+if(lat.length)h+=fold("later","Myöhemmin","Takaraja yli 30 päivän päästä",lat);
 if(rest.length)h+=fold("rest","Tehdyt, tarpeettomat ja menneet","Ei toimenpiteitä",rest);
 document.getElementById("list").innerHTML=xs.length?`<div class="tl">${h}</div>`:'<p class="empty">Ei kohteita tällä hetkellä ☀️</p>'}
 function stats(){
