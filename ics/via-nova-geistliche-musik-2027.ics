@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:via-nova-geistliche-musik-2027@hakuagentti
+DTSTAMP:20261216T005400Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:DL 30.1. via nova – Internationaler Kompositionswettbewerb 2027
+ : Geistliche Musik
+DESCRIPTION:Deadline 30.1.2027 klo 23.59 (Berliinin aikaa)\nMaa ja kaupun
+ ki: Weimar\, Saksa\nKokoonpano: tenori\, sello ja urut\; teksti Psalmi 10
+ 3:1–13\; enint. 8 min\nOsallistumismaksu: 100 € vain finalisteilta\nP
+ alkinto: yhteensä vähintään 7 000 € (molemmat kilpailut\, jaettavis
+ sa)\nKelpoisuus: Kansainvälinen\, ikä- tai kansallisuusrajoja ei mainit
+ a.\nhttps://via-nova-ev.de/?p=4999
+URL:https://via-nova-ev.de/?p=4999
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: via nova – Internationaler Kompositions
+ wettbewerb 2027: Geistliche Musik
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

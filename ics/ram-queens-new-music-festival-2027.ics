@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ram-queens-new-music-festival-2027@hakuagentti
+DTSTAMP:20261216T005400Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:DL 15.1. Random Access Music – Queens New Music Festival 2027 C
+ omposition Competition
+DESCRIPTION:Deadline 15.1.2027\nMaa ja kaupunki: New York\, USA\nKokoonpa
+ no: RAM-yhtyeen kokoonpano (tarkista sivulta)\nOsallistumismaksu: ei maks
+ ua\nPalkinto: esitys Queens New Music Festivalilla toukokuussa 2027\nKelp
+ oisuus: Anonyymi arviointi. Epävarma: kelpoisuusehdot ja aikavyöhyke ta
+ rkistettava sivulta.\nhttps://www.ram-nyc.org/composition-competition-qnm
+ f-2026
+URL:https://www.ram-nyc.org/composition-competition-qnmf-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Random Access Music – Queens New Music 
+ Festival 2027 Composition Competition
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

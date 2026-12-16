@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:muk-dozentur-komposition-neue-medien-2027@hakuagentti
+DTSTAMP:20261216T005400Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:DL 22.1. Dozentur für Komposition – Schwerpunkt Neue Medien/El
+ ektronik\, MUK Wien
+DESCRIPTION:Deadline 22.1.2027\nLista: Professuurit\nMiksi: Pysyvä säve
+ llyksen opetuspaikka Wienissä\, elektroniikkapainotus.\nMaa ja kaupunki:
+  Wien\, Itävalta\nPalkka: 40 % opetusvelvollisuus (8 h/vko)\, vähintä
+ än 21 503 €/v brutto\nKieli: ei mainittu (saksankielinen ilmoitus)\nKe
+ lpoisuus: Pysyvä\, alkaen lukuvuonna 2027/28. Elektroakustinen ja tietok
+ oneavusteinen sävellys\, live-elektroniikka toivottu. Haku sähköpostil
+ la bewerbung@muk.ac.at. Epävarma: linkki on ilmoituksen julkaisusivu\, e
+ i MUK:n oma sivu.\nhttps://kupf.at/kulturjobs/dozentur-fuer-komposition-%
+ E2%80%95-schwerpunkt-neue-medien-elektronik/
+URL:https://kupf.at/kulturjobs/dozentur-fuer-komposition-%E2%80%95-schwer
+ punkt-neue-medien-elektronik/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Dozentur für Komposition – Schwerpunkt
+  Neue Medien/Elektronik\, MUK Wien
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

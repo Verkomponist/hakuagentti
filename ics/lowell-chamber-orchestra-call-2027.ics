@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lowell-chamber-orchestra-call-2027@hakuagentti
+DTSTAMP:20261216T005400Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 4.1. Lowell Chamber Orchestra 2027 Call for Scores
+DESCRIPTION:Deadline 4.1.2027 klo 05.59 (Berliinin aikaa)\nMaa ja kaupunk
+ i: Lowell\, Massachusetts\, USA\nKokoonpano: 8–26 soittajaa annetusta k
+ okoonpanosta\, kesto 8–20 min\nOsallistumismaksu: ei mainittu\nPalkinto
+ : teoksen esitys\nKelpoisuus: Kaikki kansallisuudet ja iät. Alkuperäine
+ n aika 3.1. klo 23.59 (UTC−5).\nhttps://lowellchamberorchestra.org/2027
+ -call-for-scores
+URL:https://lowellchamberorchestra.org/2027-call-for-scores
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Lowell Chamber Orchestra 2027 Call for Sc
+ ores
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

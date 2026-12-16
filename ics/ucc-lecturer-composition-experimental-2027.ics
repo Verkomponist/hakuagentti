@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ucc-lecturer-composition-experimental-2027@hakuagentti
+DTSTAMP:20261216T005400Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:DL 12.1. Lecturer in Music Composition (Experimental Music & Soun
+ d Art)\, University College Cork
+DESCRIPTION:Deadline 12.1.2027 klo 13.00 (Berliinin aikaa)\nMaa ja kaupun
+ ki: Cork\, Irlanti\nPalkka: ei ilmoitettu (Lecturer Below the Bar -palkka
+ taso)\nKieli: englanti\nKelpoisuus: Kokoaikainen lehtori\, painopiste kok
+ eellinen musiikki ja sound art. Alkuperäinen aika klo 12 Irlannin aikaa.
+  Epävarma: tarkista työlupa- ja tutkintovaatimukset virallisesta ilmoit
+ uksesta.\nhttps://my.corehr.com/pls/uccrecruit/erq_jobspec_details_form.j
+ obspec?p_id=098695
+URL:https://my.corehr.com/pls/uccrecruit/erq_jobspec_details_form.jobspec
+ ?p_id=098695
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Lecturer in Music Composition (Experiment
+ al Music & Sound Art)\, University College Cork
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:berlin-arbeits-recherchestipendien-neue-musik-2027@hakuagentti
-DTSTAMP:20261216T005054Z
+DTSTAMP:20261216T005400Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:DL 12.1. Arbeits- und Recherchestipendien Neue Musik / Klangkunst
   2027 (Berliinin kulttuurihallinto)
-DESCRIPTION:Deadline 12.1.2027 klo 14.00 (Berliinin aikaa)\nTyyppi: apura
- ha\nRahoittaja: Senatsverwaltung für Kultur\, Berliini\nRaha: Työskente
- lyapuraha 12 000 €\, tutkimusapuraha 8 000 €\; ei hakumaksua\nKelpois
- uus: Epävarma: vaatii päävakituisen asunnon (Hauptwohnsitz) Berliiniss
- ä koko apurahakauden. Yliopistoon kirjoilla olevat ja professorit eivät
-  voi hakea.\nhttps://www.berlin.de/sen/kultur/foerderung/foerderprogramme
- /musik/artikel.82427.php
+DESCRIPTION:Deadline 12.1.2027 klo 14.00 (Berliinin aikaa)\nLista: Reside
+ nssit ja apurahat\nMiksi: Iso summa (12 000 €) Berliinissä\; kelpoisuu
+ s riippuu asuinpaikasta.\nTyyppi: apuraha\nRahoittaja: Senatsverwaltung f
+ ür Kultur\, Berliini\nRaha: Työskentelyapuraha 12 000 €\, tutkimusapu
+ raha 8 000 €\; ei hakumaksua\nKelpoisuus: Epävarma: vaatii päävakitu
+ isen asunnon (Hauptwohnsitz) Berliinissä koko apurahakauden. Yliopistoon
+  kirjoilla olevat ja professorit eivät voi hakea.\nhttps://www.berlin.de
+ /sen/kultur/foerderung/foerderprogramme/musik/artikel.82427.php
 URL:https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/musik/ar
  tikel.82427.php
 TRANSP:TRANSPARENT

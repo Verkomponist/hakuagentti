@@ -1,7 +1,197 @@
 {
-  "paivitetty": "2026-12-16T01:40",
+  "paivitetty": "2026-12-16T02:05",
   "lists": {
-    "top5": [],
+    "top5": [
+      {
+        "id": "villa-decius-art-of-rebuilding-2027",
+        "nimi": "The Art of Rebuilding – residenssi Villa Deciuksessa (Re:Create Europe)",
+        "deadline": "2027-01-31T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "Tärkeä",
+        "kalenterissa": false,
+        "linkki": "https://allianceofacademies.eu/open-calls/",
+        "tiedot": [
+          [
+            "Lista",
+            "Residenssit ja apurahat"
+          ],
+          [
+            "Miksi",
+            "Merkitty tärkeäksi; kuukauden residenssi lähellä, musiikki mukana."
+          ],
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Krakova, Puola"
+          ],
+          [
+            "Raha",
+            "Palkkio 1 000 € brutto + matkat enintään 350 € (+150 € vihreä matka) + materiaalit; 31.3.–30.4.2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Musiikki mukana. Epävarma: suunnattu uran alkuvaiheen taiteilijoille (n. 2–5 v. ammattikokemusta)."
+          ]
+        ]
+      },
+      {
+        "id": "ligeti-zentrum-residency-2027",
+        "nimi": "ligeti zentrum Artists and Scientists in Residency 2027 (HfMT Hamburg)",
+        "deadline": "2027-01-10T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ligeti-zentrum.de/residency-2027",
+        "tiedot": [
+          [
+            "Lista",
+            "Residenssit ja apurahat"
+          ],
+          [
+            "Miksi",
+            "Hyvä kuukausistipendi ja asunto Hampurissa, sound art -painotus."
+          ],
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Hamburg, Saksa"
+          ],
+          [
+            "Raha",
+            "1 200 € netto/kk, 3 kk (huhti–kesäkuu 2027) + asunto"
+          ],
+          [
+            "Kelpoisuus",
+            "Avoin kaikille maille, ei ikärajaa; vain yksittäiset hakijat. Läsnäolo Hampurissa säännöllisesti."
+          ]
+        ]
+      },
+      {
+        "id": "berlin-arbeits-recherchestipendien-neue-musik-2027",
+        "nimi": "Arbeits- und Recherchestipendien Neue Musik / Klangkunst 2027 (Berliinin kulttuurihallinto)",
+        "deadline": "2027-01-12T14:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/musik/artikel.82427.php",
+        "tiedot": [
+          [
+            "Lista",
+            "Residenssit ja apurahat"
+          ],
+          [
+            "Miksi",
+            "Iso summa (12 000 €) Berliinissä; kelpoisuus riippuu asuinpaikasta."
+          ],
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Senatsverwaltung für Kultur, Berliini"
+          ],
+          [
+            "Raha",
+            "Työskentelyapuraha 12 000 €, tutkimusapuraha 8 000 €; ei hakumaksua"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vaatii päävakituisen asunnon (Hauptwohnsitz) Berliinissä koko apurahakauden. Yliopistoon kirjoilla olevat ja professorit eivät voi hakea."
+          ]
+        ]
+      },
+      {
+        "id": "muk-dozentur-komposition-neue-medien-2027",
+        "nimi": "Dozentur für Komposition – Schwerpunkt Neue Medien/Elektronik, MUK Wien",
+        "deadline": "2027-01-22",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://kupf.at/kulturjobs/dozentur-fuer-komposition-%E2%80%95-schwerpunkt-neue-medien-elektronik/",
+        "tiedot": [
+          [
+            "Lista",
+            "Professuurit"
+          ],
+          [
+            "Miksi",
+            "Pysyvä sävellyksen opetuspaikka Wienissä, elektroniikkapainotus."
+          ],
+          [
+            "Maa ja kaupunki",
+            "Wien, Itävalta"
+          ],
+          [
+            "Palkka",
+            "40 % opetusvelvollisuus (8 h/vko), vähintään 21 503 €/v brutto"
+          ],
+          [
+            "Kieli",
+            "ei mainittu (saksankielinen ilmoitus)"
+          ],
+          [
+            "Kelpoisuus",
+            "Pysyvä, alkaen lukuvuonna 2027/28. Elektroakustinen ja tietokoneavusteinen sävellys, live-elektroniikka toivottu. Haku sähköpostilla bewerbung@muk.ac.at. Epävarma: linkki on ilmoituksen julkaisusivu, ei MUK:n oma sivu."
+          ]
+        ]
+      },
+      {
+        "id": "via-nova-orchester-2027",
+        "nimi": "via nova – Internationaler Kompositionswettbewerb 2027: Orchester (Jenaer Philharmonie)",
+        "deadline": "2027-01-30T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://via-nova-ev.de/?p=4999",
+        "tiedot": [
+          [
+            "Lista",
+            "Kilpailut"
+          ],
+          [
+            "Miksi",
+            "Orkesteriesitys Weimarissa, lähellä Berliiniä; ei maksua ilman finaalipaikkaa."
+          ],
+          [
+            "Maa ja kaupunki",
+            "Weimar, Saksa"
+          ],
+          [
+            "Kokoonpano",
+            "orkesteri, enint. 2.2.2.2 – 4.2.3.0 – 2 lyömäsoitinta – jouset 6.4.4.3.2; ei harppua, pianoa eikä elektroniikkaa; enint. 8 min"
+          ],
+          [
+            "Osallistumismaksu",
+            "100 € vain finalisteilta"
+          ],
+          [
+            "Palkinto",
+            "yhteensä vähintään 7 000 € (molemmat kilpailut, jaettavissa)"
+          ],
+          [
+            "Kelpoisuus",
+            "Kansainvälinen, ikä- tai kansallisuusrajoja ei mainita. Finalistien läsnäolo Weimarissa 10.–13.6.2027."
+          ]
+        ]
+      }
+    ],
     "residenssit": [
       {
         "id": "ligeti-zentrum-residency-2027",
@@ -9,7 +199,7 @@
         "deadline": "2027-01-10T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://ligeti-zentrum.de/residency-2027",
@@ -38,7 +228,7 @@
         "deadline": "2027-01-12T14:00",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/musik/artikel.82427.php",
@@ -67,7 +257,7 @@
         "deadline": "2027-01-10T23:00",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/",
@@ -96,7 +286,7 @@
         "deadline": "2027-01-16T07:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://ucrossfoundation.submittable.com/",
@@ -125,7 +315,7 @@
         "deadline": "2027-01-31T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://allianceofacademies.eu/open-calls/",
@@ -149,7 +339,232 @@
         ]
       }
     ],
-    "professuurit": [],
-    "kilpailut": []
+    "professuurit": [
+      {
+        "id": "ucc-lecturer-composition-experimental-2027",
+        "nimi": "Lecturer in Music Composition (Experimental Music & Sound Art), University College Cork",
+        "deadline": "2027-01-12T13:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://my.corehr.com/pls/uccrecruit/erq_jobspec_details_form.jobspec?p_id=098695",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Cork, Irlanti"
+          ],
+          [
+            "Palkka",
+            "ei ilmoitettu (Lecturer Below the Bar -palkkataso)"
+          ],
+          [
+            "Kieli",
+            "englanti"
+          ],
+          [
+            "Kelpoisuus",
+            "Kokoaikainen lehtori, painopiste kokeellinen musiikki ja sound art. Alkuperäinen aika klo 12 Irlannin aikaa. Epävarma: tarkista työlupa- ja tutkintovaatimukset virallisesta ilmoituksesta."
+          ]
+        ]
+      },
+      {
+        "id": "muk-dozentur-komposition-neue-medien-2027",
+        "nimi": "Dozentur für Komposition – Schwerpunkt Neue Medien/Elektronik, MUK Wien",
+        "deadline": "2027-01-22",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://kupf.at/kulturjobs/dozentur-fuer-komposition-%E2%80%95-schwerpunkt-neue-medien-elektronik/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Wien, Itävalta"
+          ],
+          [
+            "Palkka",
+            "40 % opetusvelvollisuus (8 h/vko), vähintään 21 503 €/v brutto"
+          ],
+          [
+            "Kieli",
+            "ei mainittu (saksankielinen ilmoitus)"
+          ],
+          [
+            "Kelpoisuus",
+            "Pysyvä, alkaen lukuvuonna 2027/28. Elektroakustinen ja tietokoneavusteinen sävellys, live-elektroniikka toivottu. Haku sähköpostilla bewerbung@muk.ac.at. Epävarma: linkki on ilmoituksen julkaisusivu, ei MUK:n oma sivu."
+          ]
+        ]
+      }
+    ],
+    "kilpailut": [
+      {
+        "id": "lowell-chamber-orchestra-call-2027",
+        "nimi": "Lowell Chamber Orchestra 2027 Call for Scores",
+        "deadline": "2027-01-04T05:59",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://lowellchamberorchestra.org/2027-call-for-scores",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Lowell, Massachusetts, USA"
+          ],
+          [
+            "Kokoonpano",
+            "8–26 soittajaa annetusta kokoonpanosta, kesto 8–20 min"
+          ],
+          [
+            "Osallistumismaksu",
+            "ei mainittu"
+          ],
+          [
+            "Palkinto",
+            "teoksen esitys"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki kansallisuudet ja iät. Alkuperäinen aika 3.1. klo 23.59 (UTC−5)."
+          ]
+        ]
+      },
+      {
+        "id": "ram-queens-new-music-festival-2027",
+        "nimi": "Random Access Music – Queens New Music Festival 2027 Composition Competition",
+        "deadline": "2027-01-15",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.ram-nyc.org/composition-competition-qnmf-2026",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Kokoonpano",
+            "RAM-yhtyeen kokoonpano (tarkista sivulta)"
+          ],
+          [
+            "Osallistumismaksu",
+            "ei maksua"
+          ],
+          [
+            "Palkinto",
+            "esitys Queens New Music Festivalilla toukokuussa 2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Anonyymi arviointi. Epävarma: kelpoisuusehdot ja aikavyöhyke tarkistettava sivulta."
+          ]
+        ]
+      },
+      {
+        "id": "via-nova-orchester-2027",
+        "nimi": "via nova – Internationaler Kompositionswettbewerb 2027: Orchester (Jenaer Philharmonie)",
+        "deadline": "2027-01-30T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://via-nova-ev.de/?p=4999",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Weimar, Saksa"
+          ],
+          [
+            "Kokoonpano",
+            "orkesteri, enint. 2.2.2.2 – 4.2.3.0 – 2 lyömäsoitinta – jouset 6.4.4.3.2; ei harppua, pianoa eikä elektroniikkaa; enint. 8 min"
+          ],
+          [
+            "Osallistumismaksu",
+            "100 € vain finalisteilta"
+          ],
+          [
+            "Palkinto",
+            "yhteensä vähintään 7 000 € (molemmat kilpailut, jaettavissa)"
+          ],
+          [
+            "Kelpoisuus",
+            "Kansainvälinen, ikä- tai kansallisuusrajoja ei mainita. Finalistien läsnäolo Weimarissa 10.–13.6.2027."
+          ]
+        ]
+      },
+      {
+        "id": "via-nova-geistliche-musik-2027",
+        "nimi": "via nova – Internationaler Kompositionswettbewerb 2027: Geistliche Musik",
+        "deadline": "2027-01-30T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://via-nova-ev.de/?p=4999",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Weimar, Saksa"
+          ],
+          [
+            "Kokoonpano",
+            "tenori, sello ja urut; teksti Psalmi 103:1–13; enint. 8 min"
+          ],
+          [
+            "Osallistumismaksu",
+            "100 € vain finalisteilta"
+          ],
+          [
+            "Palkinto",
+            "yhteensä vähintään 7 000 € (molemmat kilpailut, jaettavissa)"
+          ],
+          [
+            "Kelpoisuus",
+            "Kansainvälinen, ikä- tai kansallisuusrajoja ei mainita."
+          ]
+        ]
+      },
+      {
+        "id": "ise-shima-composition-competition-7",
+        "nimi": "7th Ise-Shima International Composition Competition",
+        "deadline": "2027-02-01T00:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://en.iseshimaart.com/international-composition-competiti",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Japani (verkkokilpailu)"
+          ],
+          [
+            "Kokoonpano",
+            "vapaa; partituuri tai äänite"
+          ],
+          [
+            "Osallistumismaksu",
+            "5 000 JPY/teos (7 000 JPY viimeisinä 14 päivänä, 18.1. alkaen)"
+          ],
+          [
+            "Palkinto",
+            "Grand Prix yhteensä 100 000 JPY"
+          ],
+          [
+            "Kelpoisuus",
+            "Ei ikä- tai kansallisuusrajoja. Alkuperäinen aika 31.1. klo 23.59 GMT."
+          ]
+        ]
+      }
+    ]
   }
 }

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ise-shima-composition-competition-7@hakuagentti
+DTSTAMP:20261216T005400Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:DL 1.2. 7th Ise-Shima International Composition Competition
+DESCRIPTION:Deadline 1.2.2027 klo 00.59 (Berliinin aikaa)\nMaa ja kaupunk
+ i: Japani (verkkokilpailu)\nKokoonpano: vapaa\; partituuri tai äänite\n
+ Osallistumismaksu: 5 000 JPY/teos (7 000 JPY viimeisinä 14 päivänä\, 
+ 18.1. alkaen)\nPalkinto: Grand Prix yhteensä 100 000 JPY\nKelpoisuus: Ei
+  ikä- tai kansallisuusrajoja. Alkuperäinen aika 31.1. klo 23.59 GMT.\nh
+ ttps://en.iseshimaart.com/international-composition-competiti
+URL:https://en.iseshimaart.com/international-composition-competiti
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: 7th Ise-Shima International Composition C
+ ompetition
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
