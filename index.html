@@ -36,6 +36,7 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
 a{color:var(--teal);font-weight:600}
 .acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .acts button{font:600 14px "Libre Franklin",sans-serif;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.acts a.cal{display:inline-flex;align-items:center;font:600 14px "Libre Franklin",sans-serif;min-height:44px;padding:8px 14px;border-radius:8px;background:var(--teal);color:#fff;text-decoration:none}
 .acts button.on{background:var(--ink);color:var(--card)}
 .sec{font-size:13px;font-weight:800;color:var(--mute);margin:22px 0 8px}
 .empty{color:var(--mute);padding:20px 0}
@@ -61,7 +62,7 @@ function card(i){const m=mark(i),cls=[i.kiire&&!i.mennyt?"k":"",m==="Tärkeä"?"
 return`<article class="it ${cls}"><div class="top"><span class="dl">${i.kiire&&!i.mennyt?"🔴 ":""}${esc(fmt(i.deadline))}</span>${i.uusi?'<span class="tag">UUSI</span>':""}${m==="Tärkeä"?'<span class="tag r">TÄRKEÄ</span>':""}${i.mennyt?'<span class="tag" style="background:var(--mute)">MENNYT</span>':""}${i.kalenterissa?'<span class="tag" style="background:var(--mute)">kalenterissa</span>':""}</div>
 <div class="nm">${esc(i.nimi)}</div><dl>${(i.tiedot||[]).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
 ${i.linkki?`<p style="margin:8px 0 0"><a href="${esc(i.linkki)}">Hakusivu ↗</a></p>`:""}
-<div class="acts"><button data-id="${esc(i.id)}" data-m="Tärkeä" class="${m==="Tärkeä"?"on":""}">Tärkeä</button><button data-id="${esc(i.id)}" data-m="Tarpeeton" class="${m==="Tarpeeton"?"on":""}">Tarpeeton</button></div></article>`}
+<div class="acts"><a class="cal" href="ics/${esc(String(i.id).replace(/[^A-Za-z0-9_-]/g,"-"))}.ics">📅 Lisää kalenteriin</a><button data-id="${esc(i.id)}" data-m="Tärkeä" class="${m==="Tärkeä"?"on":""}">Tärkeä</button><button data-id="${esc(i.id)}" data-m="Tarpeeton" class="${m==="Tarpeeton"?"on":""}">Tarpeeton</button></div></article>`}
 function render(){tabs();const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999";
 const a=xs.filter(i=>!i.mennyt&&mark(i)!=="Tarpeeton"&&(i.kiire||mark(i)==="Tärkeä")).sort((p,q)=>dk(p)<dk(q)?-1:1),
 b=xs.filter(i=>!i.mennyt&&mark(i)!=="Tarpeeton"&&!(i.kiire||mark(i)==="Tärkeä")).sort((p,q)=>dk(p)<dk(q)?-1:1),

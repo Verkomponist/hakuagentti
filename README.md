@@ -2,7 +2,7 @@
 
 Sivu: https://verkomponist.github.io/hakuagentti/
 
-Ajastetut tehtävät päivittävät vain tiedoston `data.json`. Muoto:
+Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jälkeen `python3 build_ics.py` ennen committia (luo kansion `ics/` kalenteritiedostot "Lisää kalenteriin" -napeille). Muoto:
 
 ```
 {

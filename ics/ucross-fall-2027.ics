@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ucross-fall-2027@hakuagentti
+DTSTAMP:20261216T002702Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:DL 16.1. Ucross General Studio Residency\, syksy 2027
+DESCRIPTION:Deadline 16.1.2027 klo 07.59 (Berliinin aikaa)\nTyyppi: resid
+ enssi\nMaa ja kaupunki: Ucross\, Wyoming\, Yhdysvallat\nRaha: Hakumaksu 4
+ 0 $\; ei residenssimaksua\, 1 500 $ matkastipendi\; 2–6 viikkoa elo–j
+ oulukuu 2027\nKelpoisuus: Säveltäjät mukana\, avoin kansainvälisesti.
+  Alkuperäinen aika 15.1. klo 23.59 MT.\nhttps://ucrossfoundation.submitt
+ able.com/
+URL:https://ucrossfoundation.submittable.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Ucross General Studio Residency\, syksy 2
+ 027
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

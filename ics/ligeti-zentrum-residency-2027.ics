@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ligeti-zentrum-residency-2027@hakuagentti
+DTSTAMP:20261216T002702Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 10.1. ligeti zentrum Artists and Scientists in Residency 2027 
+ (HfMT Hamburg)
+DESCRIPTION:Deadline 10.1.2027 klo 23.59 (Berliinin aikaa)\nTyyppi: resid
+ enssi\nMaa ja kaupunki: Hamburg\, Saksa\nRaha: 1 200 € netto/kk\, 3 kk 
+ (huhti–kesäkuu 2027) + asunto\nKelpoisuus: Avoin kaikille maille\, ei 
+ ikärajaa\; vain yksittäiset hakijat. Läsnäolo Hampurissa säännölli
+ sesti.\nhttps://ligeti-zentrum.de/residency-2027
+URL:https://ligeti-zentrum.de/residency-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ligeti zentrum Artists and Scientists in 
+ Residency 2027 (HfMT Hamburg)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

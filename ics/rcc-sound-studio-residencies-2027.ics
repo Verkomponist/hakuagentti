@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rcc-sound-studio-residencies-2027@hakuagentti
+DTSTAMP:20261216T002702Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 10.1. RCC Sound Studio Residencies 2027 (Regional Cultural Cen
+ tre)
+DESCRIPTION:Deadline 10.1.2027 klo 23.00 (Berliinin aikaa)\nTyyppi: resid
+ enssi\nMaa ja kaupunki: Letterkenny\, Irlanti\nRaha: Taiteilijapalkkio 50
+ 0–1 000 € + vapaa studiokäyttö 2027\nKelpoisuus: Säveltäjät\, so
+ und artistit\, elektroninen musiikki\; haku sähköpostilla. Alkuperäine
+ n aika klo 22 Irlannin aikaa.\nhttps://regionalculturalcentre.com/open-ca
+ ll-rcc-sound-studio-residencies-2027/
+URL:https://regionalculturalcentre.com/open-call-rcc-sound-studio-residen
+ cies-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: RCC Sound Studio Residencies 2027 (Region
+ al Cultural Centre)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
