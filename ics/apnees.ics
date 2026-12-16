@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:apnees@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:DL 11.1. APNÉES
 DESCRIPTION:Deadline 11.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Gren
- oble\, Ranska\nRaha: matka\, majoitus\, ruoka katetaan\nKelpoisuus: Lähd
- e: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps:/
- /apnees.wordpress.com/2026/12/04/appel-a-candidatures-residences-de-creat
- ion-2027/
+ oble\, Ranska\nRaha: matka\, majoitus\, ruoka katetaan\nKelpoisuus: Epäv
+ arma: hakua ei löytynyt.\nhttps://apnees.wordpress.com/2026/12/04/appel-
+ a-candidatures-residences-de-creation-2027/
 URL:https://apnees.wordpress.com/2026/12/04/appel-a-candidatures-residenc
  es-de-creation-2027/
 TRANSP:TRANSPARENT

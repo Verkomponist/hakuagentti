@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:kucku-residence@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:DL 11.1. KUCKU Residence
 DESCRIPTION:Deadline 11.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Lovi
  isa\, Suomi\nRaha: 800 €/kk + materiaalit 200 € + matkat 400 €\nKel
- poisuus: Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähtee
- stä.\nhttps://kucku.fi/english/kucku-residence-open-call-2027-2028/
+ poisuus: Tarkistettu: DL 11.1.2027\, avoin kaikille maille.\nhttps://kuck
+ u.fi/english/kucku-residence-open-call-2027-2028/
 URL:https://kucku.fi/english/kucku-residence-open-call-2027-2028/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

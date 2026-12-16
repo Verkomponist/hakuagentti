@@ -5,15 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:villa-albertine-classical-music@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:DL 21.1. Villa Albertine Classical Music
 DESCRIPTION:Deadline 21.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: USA\
- nRaha: n. $110/pv + matka ja majoitus\nKelpoisuus: Epävarma: kelpoisuus 
- tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta l
- ähteestä.\nhttps://villa-albertine.org/va/professionals/appel-a-candida
- tures-pour-des-residences-en-musique-classique-aux-etats-unis/
+ nRaha: matkat\, asuminen\, päivärahat ja vakuutus\nKelpoisuus: Epävarm
+ a: klassisen musiikin erillishakua 2028 ei vahvistettu (edellinen päätt
+ yi 29.1.2026). Yleishaku 2028: 21.1.2027 klo 23.59 Pariisin aikaa\, vaati
+ i ranskalaisen kumppanin tukikirjeen.\nhttps://villa-albertine.org/va/pro
+ fessionals/appel-a-candidatures-pour-des-residences-en-musique-classique-
+ aux-etats-unis/
 URL:https://villa-albertine.org/va/professionals/appel-a-candidatures-pou
  r-des-residences-en-musique-classique-aux-etats-unis/
 TRANSP:TRANSPARENT

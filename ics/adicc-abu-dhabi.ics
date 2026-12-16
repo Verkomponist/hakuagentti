@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:adicc-abu-dhabi@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 31.12. ADICC Abu Dhabi
 DESCRIPTION:Deadline 31.12.2026\nMaa ja kaupunki: Arabiemiirikunnat\nKoko
  onpano\, maksu ja palkinto: orkesteri/soolopiano\, $35 000\nKelpoisuus: L
- ähde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhtt
- ps://adicc.admaf.org/
+ ähde: Musen lista. Merkitty tehdyksi\, joten ei tarkistettu uudelleen.\n
+ https://adicc.admaf.org/
 URL:https://adicc.admaf.org/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

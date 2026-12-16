@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nordicbaltic-mobility-liikkuvuustuki@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DL 4.2. Nordic–Baltic Mobility\, liikkuvuustuki
 DESCRIPTION:Deadline 4.2.2027\nTyyppi: apuraha\nRahoittaja: Pohjoismaat/B
- altia\nRaha: matka + päiväraha\nKelpoisuus: Epävarma: kelpoisuus tarki
- stettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähte
- estä.\nhttps://www.nkk.org/en/mobility-funding/
+ altia\nRaha: matka + päiväraha\nKelpoisuus: Epävarma: 2027 päivää e
+ i vahvistettu (2026 alkuvuoden DL oli 2.2.). Vain matkat Pohjoismaiden ja
+  Baltian sisällä\, enintään 14 päivää.\nhttps://www.nkk.org/en/mob
+ ility-funding/
 URL:https://www.nkk.org/en/mobility-funding/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

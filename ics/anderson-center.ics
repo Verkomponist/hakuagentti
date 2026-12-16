@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:anderson-center@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:DL 12.1. Anderson Center
 DESCRIPTION:Deadline 12.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Red 
- Wing\, USA\nRaha: hakumaksu $30\, majoitus ja ruoka ilmaiseksi\nKelpoisuu
- s: Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\
- nhttps://www.andersoncenter.org/residency-program/
+ Wing\, USA\nRaha: hakumaksu $30\nKelpoisuus: Tarkistettu: DL 12.1.2027 kl
+ o 12 CST. Säveltäjät kelpaavat\, ei osallistumismaksua.\nhttps://www.a
+ ndersoncenter.org/residency-program/
 URL:https://www.andersoncenter.org/residency-program/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

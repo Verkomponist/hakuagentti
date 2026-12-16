@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:rixc-northern-climate-practices@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:DL 31.1. RIXC Northern Climate Practices
 DESCRIPTION:Deadline 31.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Latv
- ia\nRaha: stipendi 3 000 €\nKelpoisuus: Epävarma: kelpoisuus tarkistet
- tava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähteest
- ä.\nhttps://air.rixc.org/open-call/
+ ia\nRaha: stipendi 3 000 €\nKelpoisuus: Epävarma: tämän ohjelman pä
+ ivää ei löytynyt\; RIXC Open AiR on haettavissa ympäri vuoden.\nhttps
+ ://air.rixc.org/open-call/
 URL:https://air.rixc.org/open-call/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

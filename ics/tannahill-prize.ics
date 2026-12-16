@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:tannahill-prize@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 8.1. Tannahill Prize
 DESCRIPTION:Deadline 8.1.2027\nMaa ja kaupunki: Bangor\, Iso-Britannia\nK
  okoonpano\, maksu ja palkinto: orkesteri 6–8 min\, £2 000\nKelpoisuus:
-  Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tar
- kistettu virallisesta lähteestä.\nhttps://www.bangor.ac.uk/sah/tannahil
- l-prize-for-composition
+  Epävarma: hakua ei löytynyt.\nhttps://www.bangor.ac.uk/sah/tannahill-p
+ rize-for-composition
 URL:https://www.bangor.ac.uk/sah/tannahill-prize-for-composition
 TRANSP:TRANSPARENT
 BEGIN:VALARM

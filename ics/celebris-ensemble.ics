@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:celebris-ensemble@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 9.1. Celebris Ensemble
 DESCRIPTION:Deadline 9.1.2027\nMaa ja kaupunki: Michigan\, USA\nKokoonpan
  o\, maksu ja palkinto: SATB-kuoro\, maksu $15\, ei rahapalkintoa\nKelpois
- uus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä
-  tarkistettu virallisesta lähteestä.\nhttps://www.celebris.org/composit
- ion-competition.html
+ uus: Epävarma: hakua ei löytynyt.\nhttps://www.celebris.org/composition
+ -competition.html
 URL:https://www.celebris.org/composition-competition.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM

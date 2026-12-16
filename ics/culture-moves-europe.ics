@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:culture-moves-europe@hakuagentti
-DTSTAMP:20261216T012454Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:DL 31.1. Culture Moves Europe
-DESCRIPTION:Deadline 31.1.2027\nTyyppi: apuraha\nRahoittaja: EU\nRaha: ma
- tka 400/800 € + 85 €/vrk\nKelpoisuus: Lähde: Musen lista\, ei vielä
-  tarkistettu virallisesta lähteestä.\nhttps://www.goethe.de/en/kul/foe/
- cmm.html
+DTSTAMP:20261216T014158Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:DL 30.4. Culture Moves Europe
+DESCRIPTION:Deadline 30.4.2027\nTyyppi: apuraha\nRahoittaja: EU\nRaha: ma
+ tka 400/800 € + 85 €/vrk\nKelpoisuus: Tarkistettu (composers.fi): jat
+ kuva haku 1.10.2026–30.4.2027.\nhttps://www.goethe.de/en/kul/foe/cmm.ht
+ ml
 URL:https://www.goethe.de/en/kul/foe/cmm.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM

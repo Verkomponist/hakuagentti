@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nawat-fes@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:DL 7.1. Nawat Fes
 DESCRIPTION:Deadline 7.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Fès\
- , Marokko\nRaha: stipendi n. $1 200\nKelpoisuus: Lähde: Musen lista\, ei
-  vielä tarkistettu virallisesta lähteestä.\nhttps://www.nawatfes.org/a
- pplications.html
+ , Marokko\nRaha: n. $1 200 stipendi / 2 kk\nKelpoisuus: Tarkistettu: DL 7
+ .1.2027 klo 23.59 Casablancan aikaa. Muusikot ja säveltäjät kelpaavat\
+ ; passin oltava viisumivapaa Marokkoon.\nhttps://www.nawatfes.org/applica
+ tions.html
 URL:https://www.nawatfes.org/applications.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM

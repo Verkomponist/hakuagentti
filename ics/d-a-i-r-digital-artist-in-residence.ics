@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d-a-i-r-digital-artist-in-residence@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:DL 10.1. D.A.I.R. Digital Artist In Residence
 DESCRIPTION:Deadline 10.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Vene
- tsia\, Italia\nRaha: majoitus katetaan\nKelpoisuus: Epävarma: kelpoisuus
-  tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta 
- lähteestä.\nhttps://www.cini.it/en/cini_news/call-for-scholarships-d-a-
- i-r-digital-artist-in-residence/
+ tsia\, Italia\nRaha: majoitus katetaan\nKelpoisuus: Epävarma: 2026 haku 
+ päättyi 8.3.2026\; 2027 hakua ei ole julkaistu. Musen 10.1. on todennä
+ köisesti väärä.\nhttps://www.cini.it/en/cini_news/call-for-scholarshi
+ ps-d-a-i-r-digital-artist-in-residence/
 URL:https://www.cini.it/en/cini_news/call-for-scholarships-d-a-i-r-digita
  l-artist-in-residence/
 TRANSP:TRANSPARENT

@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:weiger-lepke-sims-sacred-music-award@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:DL 31.1. Weiger Lepke-Sims Sacred Music Award
 DESCRIPTION:Deadline 31.1.2027\nMaa ja kaupunki: USA\nKokoonpano\, maksu 
- ja palkinto: harppu + laulajia/soittajia\, $600\nKelpoisuus: Lähde: Muse
- n lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www.ha
- rpsociety.org/weiger-lepke-sims-family-sacred-music-award
+ ja palkinto: harppu + laulajia/soittajia\, $600\nKelpoisuus: Epävarma: p
+ äivää ei vahvistettu. Kirkollista musiikkia harpulle (American Harp So
+ ciety).\nhttps://www.harpsociety.org/weiger-lepke-sims-family-sacred-musi
+ c-award
 URL:https://www.harpsociety.org/weiger-lepke-sims-family-sacred-music-awa
  rd
 TRANSP:TRANSPARENT

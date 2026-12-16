@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:aland-archipelago-guest-artist-residence@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:DL 31.12. Åland Archipelago Guest Artist Residence
 DESCRIPTION:Deadline 31.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Kö
- kar\, Suomi\nRaha: maksu epävarma\nKelpoisuus: Epävarma: kelpoisuus tar
- kistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta läh
- teestä.\nhttps://kokarkultur.wordpress.com/
-URL:https://kokarkultur.wordpress.com/
+ kar\, Suomi\nRaha: maksu epävarma\nKelpoisuus: Tarkistettu: haku auki 31
+ .12.2026 asti\, myös äänitaide. Maksua ei mainita.\nhttps://kokarkultu
+ r.wordpress.com/apply/
+URL:https://kokarkultur.wordpress.com/apply/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:assistant-professor-of-music-composition-james-madison@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:DL 3.2. Assistant Professor of Music\, Composition\, James Madiso
  n
 DESCRIPTION:Deadline 3.2.2027\nMaa ja kaupunki: USA\nPalkka: ei tietoa\nK
- ieli: ei tietoa\nKelpoisuus: Epävarma: deadline vain kolmannen osapuolen
-  tieto. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähtees
- tä.\nhttps://www.jmu.edu/arts/about/cvpa-jobs.shtml
+ ieli: ei tietoa\nKelpoisuus: Lähde: Musen lista. Merkitty tehdyksi\, jot
+ en ei tarkistettu uudelleen.\nhttps://www.jmu.edu/arts/about/cvpa-jobs.sh
+ tml
 URL:https://www.jmu.edu/arts/about/cvpa-jobs.shtml
 TRANSP:TRANSPARENT
 BEGIN:VALARM

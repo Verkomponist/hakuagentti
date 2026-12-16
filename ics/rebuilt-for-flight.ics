@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:rebuilt-for-flight@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:DL 30.12. ΚΟΙΝΩΝΩ Rebuilt for Flight
 DESCRIPTION:Deadline 30.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Tin
- os\, Kreikka\nRaha: majoitus\, matka ja ruoka katetaan\nKelpoisuus: Lähd
- e: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps:/
- /on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-
- greece
+ os\, Kreikka\nRaha: asuminen\, matkat ja ruoka katetaan\nKelpoisuus: Epä
+ varma: päivämäärää (Musen 30.12.) ei vahvistettu. Avoin kaikista ma
+ ista\; 20 päivää lokakuussa 2027 Tinoksella.\nhttps://on-the-move.org/
+ news/koinono-residency-responding-traditional-dovecotes-greece
 URL:https://on-the-move.org/news/koinono-residency-responding-traditional
  -dovecotes-greece
 TRANSP:TRANSPARENT

@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:kordelinin-saatio-suuret-kulttuurihankkeet@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:DL 31.1. Kordelinin säätiö\, suuret kulttuurihankkeet
 DESCRIPTION:Deadline 31.1.2027\nTyyppi: apuraha\nRahoittaja: Helsinki\, S
- uomi\nRaha: 100 000–300 000 €\nKelpoisuus: Epävarma: vain organisaat
- ioille. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähtees
- tä.\nhttps://kordelin.fi/apurahat/tammikuun-haku/suuret-kulttuurihankkee
- t/
+ uomi\nRaha: 100 000–300 000 €\nKelpoisuus: Tarkistettu: hakuaika 15.
+ –31.1.2027\, päätös huhtikuussa.\nhttps://kordelin.fi/apurahat/tammi
+ kuun-haku/suuret-kulttuurihankkeet/
 URL:https://kordelin.fi/apurahat/tammikuun-haku/suuret-kulttuurihankkeet/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

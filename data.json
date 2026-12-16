@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-16T02:40",
+  "paivitetty": "2026-12-16T02:41",
   "lists": {
     "top5": [
       {
@@ -464,7 +464,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: virallista hakua ei löytynyt, päivä vain Musen tieto."
           ]
         ]
       },
@@ -493,7 +493,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: vain Suomessa asuvalle ruotsinkieliselle. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -522,7 +522,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -692,11 +692,11 @@
           ],
           [
             "Raha",
-            "majoitus, matka ja ruoka katetaan"
+            "asuminen, matkat ja ruoka katetaan"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: päivämäärää (Musen 30.12.) ei vahvistettu. Avoin kaikista maista; 20 päivää lokakuussa 2027 Tinoksella."
           ]
         ]
       },
@@ -705,7 +705,7 @@
         "nimi": "airWG",
         "deadline": "2026-12-31",
         "kiire": false,
-        "mennyt": false,
+        "mennyt": true,
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
@@ -725,7 +725,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Musen 31.12. oli vanhentunut: viimeisin haku päättyi 30.11.2025. Vain kuvataide, esitystaide ja design."
           ]
         ]
       },
@@ -738,7 +738,7 @@
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://kokarkultur.wordpress.com/",
+        "linkki": "https://kokarkultur.wordpress.com/apply/",
         "tiedot": [
           [
             "Tyyppi",
@@ -754,7 +754,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: haku auki 31.12.2026 asti, myös äänitaide. Maksua ei mainita."
           ]
         ]
       },
@@ -808,11 +808,11 @@
           ],
           [
             "Raha",
-            "tuettu residenssi, maksu katetaan"
+            "maksullinen 900 €/2 vk tai 1500 €/kk; kaksi tuettua kuukauden paikkaa"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: palkintohaun DL 2.1.2027."
           ]
         ]
       },
@@ -821,7 +821,7 @@
         "nimi": "exploratorium berlin Monday Residency",
         "deadline": "2027-01-03",
         "kiire": false,
-        "mennyt": false,
+        "mennyt": true,
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
@@ -841,7 +841,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: vain berliiniläisille yhtyeille. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Musen päivä oli väärä: haku päättyi 15.6.2026."
           ]
         ]
       },
@@ -850,7 +850,7 @@
         "nimi": "BEK Studio Residencies",
         "deadline": "2027-01-03",
         "kiire": false,
-        "mennyt": false,
+        "mennyt": true,
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
@@ -870,14 +870,14 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Musen päivä oli väärä: kevään 2027 haku päättyi elokuussa 2026."
           ]
         ]
       },
       {
         "id": "mudhouse-full-fellowship",
         "nimi": "Mudhouse Full Fellowship",
-        "deadline": "2027-01-05",
+        "deadline": "2027-01-15",
         "kiire": false,
         "mennyt": false,
         "uusi": true,
@@ -899,7 +899,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: full fellowship -päivää (Musen 5.1.) ei löytynyt. Varhainen haku päättyy 15.1.2027, hakumaksu $10."
           ]
         ]
       },
@@ -924,11 +924,11 @@
           ],
           [
             "Raha",
-            "maksullinen 1 950 €"
+            "maksullinen 1950 € (tuettu paikka 1350 €)"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 7.1.2027. Ikä vähintään 23."
           ]
         ]
       },
@@ -982,11 +982,11 @@
           ],
           [
             "Raha",
-            "stipendi n. $1 200"
+            "n. $1 200 stipendi / 2 kk"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 7.1.2027 klo 23.59 Casablancan aikaa. Muusikot ja säveltäjät kelpaavat; passin oltava viisumivapaa Marokkoon."
           ]
         ]
       },
@@ -1015,7 +1015,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: vuoden 2027 hakua ei löytynyt."
           ]
         ]
       },
@@ -1044,14 +1044,14 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2026 haku päättyi 8.3.2026; 2027 hakua ei ole julkaistu. Musen 10.1. on todennäköisesti väärä."
           ]
         ]
       },
       {
         "id": "paradise-air-repair",
         "nimi": "PARADISE AIR RePAIR",
-        "deadline": "2027-01-10",
+        "deadline": "2026-12-31",
         "kiire": false,
         "mennyt": false,
         "uusi": true,
@@ -1069,11 +1069,11 @@
           ],
           [
             "Raha",
-            "maksullinen 420 000 JPY"
+            "maksullinen residenssi"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: hakuaika 27.6.–31.12.2026 (Musen 10.1. oli väärä)."
           ]
         ]
       },
@@ -1160,7 +1160,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: hakua ei löytynyt."
           ]
         ]
       },
@@ -1189,7 +1189,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 11.1.2027, avoin kaikille maille."
           ]
         ]
       },
@@ -1214,11 +1214,11 @@
           ],
           [
             "Raha",
-            "hakumaksu $30, majoitus ja ruoka ilmaiseksi"
+            "hakumaksu $30"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 12.1.2027 klo 12 CST. Säveltäjät kelpaavat, ei osallistumismaksua."
           ]
         ]
       },
@@ -1243,11 +1243,11 @@
           ],
           [
             "Raha",
-            "stipendi $500 + asunto"
+            "$500 stipendi; hakumaksu $35"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 12.1.2027 klo 23.59. Säveltäjät kelpaavat."
           ]
         ]
       },
@@ -1301,11 +1301,11 @@
           ],
           [
             "Raha",
-            "maksullinen $4 450"
+            "lukukausimaksu $4 450"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 13.1.2027 (early bird 15.12.). Ikä 21+."
           ]
         ]
       },
@@ -1330,11 +1330,11 @@
           ],
           [
             "Raha",
-            "maksullinen £600"
+            "osallistumismaksu n. £480 (2026 hinta; Muse sanoi £600)"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 13.1.2027 klo 12 GMT."
           ]
         ]
       },
@@ -1359,11 +1359,11 @@
           ],
           [
             "Raha",
-            "hakumaksu $30 + 300 $/vk"
+            "$250/viikko, hakumaksu $30"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: kevään 2027 päivää ei vahvistettu."
           ]
         ]
       },
@@ -1372,7 +1372,7 @@
         "nimi": "Neuwerk Lake Residency",
         "deadline": "2027-01-15",
         "kiire": false,
-        "mennyt": false,
+        "mennyt": true,
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
@@ -1392,7 +1392,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Musen päivä oli väärä: haku päättyi 31.10.2026."
           ]
         ]
       },
@@ -1417,11 +1417,11 @@
           ],
           [
             "Raha",
-            "hakumaksu $30, oleskelu $105/pv"
+            "hakumaksu $30"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 15.1.2027. Säveltäjät kelpaavat."
           ]
         ]
       },
@@ -1457,7 +1457,7 @@
       {
         "id": "aiav-fellowship",
         "nimi": "AIAV Fellowship",
-        "deadline": "2027-01-17",
+        "deadline": "2027-02-01",
         "kiire": false,
         "mennyt": false,
         "uusi": true,
@@ -1479,7 +1479,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: rahoitus/suosituskirje vaaditaan. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2027-hakua ei ole vielä julkaistu. Edellinen haku päättyi 1.2.; Musen 17.1. ei vahvistettu."
           ]
         ]
       },
@@ -1508,7 +1508,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: Open Residency -ohjelman päivää ei löytynyt."
           ]
         ]
       },
@@ -1537,7 +1537,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2027–28 hakua ei vielä vahvistettu; edellinen 2–12-haku päättyi 18.1.2026. Avoin myös muusikoille."
           ]
         ]
       },
@@ -1562,11 +1562,11 @@
           ],
           [
             "Raha",
-            "hakumaksu $30, vuokraton asunto"
+            "hakumaksu $30"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 18.1.2027 klo 23.59 MT. Residenssit vuonna 2028."
           ]
         ]
       },
@@ -1595,7 +1595,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: omaehtoinen residenssi, päivää ei löytynyt."
           ]
         ]
       },
@@ -1620,11 +1620,11 @@
           ],
           [
             "Raha",
-            "n. $110/pv + matka ja majoitus"
+            "matkat, asuminen, päivärahat ja vakuutus"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: klassisen musiikin erillishakua 2028 ei vahvistettu (edellinen päättyi 29.1.2026). Yleishaku 2028: 21.1.2027 klo 23.59 Pariisin aikaa, vaatii ranskalaisen kumppanin tukikirjeen."
           ]
         ]
       },
@@ -1649,11 +1649,11 @@
           ],
           [
             "Raha",
-            "rahoitetut paikat ilmaiseksi"
+            "täysin rahoitettuja paikkoja; muuten maksullinen"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 24.1.2027. Residenssi 17.–22.4.2027 Helford Riverillä."
           ]
         ]
       },
@@ -1682,7 +1682,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: hakua ei löytynyt."
           ]
         ]
       },
@@ -1711,7 +1711,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 29.1.2027. Monitaiteinen, myös muusikot. Haku sähköpostilla."
           ]
         ]
       },
@@ -1740,14 +1740,14 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: vain organisaatioille. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: hakuaika 15.–31.1.2027, päätös huhtikuussa."
           ]
         ]
       },
       {
         "id": "culture-moves-europe",
         "nimi": "Culture Moves Europe",
-        "deadline": "2027-01-31",
+        "deadline": "2027-04-30",
         "kiire": false,
         "mennyt": false,
         "uusi": true,
@@ -1769,7 +1769,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu (composers.fi): jatkuva haku 1.10.2026–30.4.2027."
           ]
         ]
       },
@@ -1798,7 +1798,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu (composers.fi): hakukierros 1.–31.1.2027."
           ]
         ]
       },
@@ -1827,7 +1827,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: tämän ohjelman päivää ei löytynyt; RIXC Open AiR on haettavissa ympäri vuoden."
           ]
         ]
       },
@@ -1852,11 +1852,11 @@
           ],
           [
             "Raha",
-            "ilmainen"
+            "ei maksuja; tarveharkintaisia $250/$500 apurahoja"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: hakuaika 6.11.2026–31.1.2027. Säveltäjät kelpaavat, ei maksuja."
           ]
         ]
       },
@@ -1885,7 +1885,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu (composers.fi): hakuaika 2.–31.1.2027."
           ]
         ]
       },
@@ -1910,11 +1910,11 @@
           ],
           [
             "Raha",
-            "enint. 2 000–3 000 €"
+            "enintään 2 000 € (isot hankkeet 3 000 €)"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu (composers.fi): hakuaika 2.–31.1.2027."
           ]
         ]
       },
@@ -1968,11 +1968,11 @@
           ],
           [
             "Raha",
-            "hakumaksu $25, huone ja ruoka ilmaiseksi"
+            "residenssi maksuton; hakumaksu $25"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: haku auki 1.12.2026 alkaen, DL 1.2.2027."
           ]
         ]
       },
@@ -2001,7 +2001,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: hakuaika 1.1.–1.2.2027. Kuvataiteilijoille, säveltäjälle heikko sopivuus."
           ]
         ]
       },
@@ -2030,7 +2030,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2027 päivää ei vahvistettu (2026 alkuvuoden DL oli 2.2.). Vain matkat Pohjoismaiden ja Baltian sisällä, enintään 14 päivää."
           ]
         ]
       },
@@ -2055,11 +2055,11 @@
           ],
           [
             "Raha",
-            "hakumaksu $30"
+            "hakumaksu n. $35"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: hakuaika 5.1.–5.2.2027."
           ]
         ]
       },
@@ -2084,18 +2084,18 @@
           ],
           [
             "Raha",
-            "2 500 €/kk + asumistuki enint. 5 000 €"
+            "2 500 €/kk"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 7.2.2027. Musiikki kelpaa. Tarkoitettu ulkomailla asuville tai vasta Saksaan muuttaneille; residenssi 4–6 kk vuoden 2027 puolivälistä."
           ]
         ]
       },
       {
         "id": "casa-cine",
         "nimi": "CASA CINE",
-        "deadline": "2027-02-08",
+        "deadline": "2027-02-15",
         "kiire": false,
         "mennyt": false,
         "uusi": true,
@@ -2113,11 +2113,11 @@
           ],
           [
             "Raha",
-            "majoitus puolihoitoineen"
+            "hakumaksu"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: säveltäjäresidenssin haku avautuu 15.1.2027; päättymispäivää ei vahvistettu (2026: 15.1.–15.2.). Elokuvasäveltäjille."
           ]
         ]
       },
@@ -2142,11 +2142,11 @@
           ],
           [
             "Raha",
-            "enint. 100 000 €"
+            "enintään 100 000 € / 3 v, max 50 %"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2027 hakupäivät julkaistaan myöhemmin."
           ]
         ]
       },
@@ -2171,11 +2171,11 @@
           ],
           [
             "Raha",
-            "enint. 20 000 €"
+            "enintään 20 000 € / 1 v, max 70 %"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: hakuaika 11.1.–8.2.2027."
           ]
         ]
       },
@@ -2204,7 +2204,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: yleishaku on portaalissa, mutta 31.3. ei vahvistettu. Residenssi 6–12 viikkoa."
           ]
         ]
       }
@@ -2385,7 +2385,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: pooli, ei varmaa paikkaa. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2414,7 +2414,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2443,7 +2443,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: deadline ristiriitainen, portaali sanoi \"not available\". Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2472,7 +2472,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2501,7 +2501,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2617,7 +2617,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: ehdollinen rahoitukselle. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2646,7 +2646,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: deadline vain kolmannen osapuolen tieto. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2873,7 +2873,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2898,7 +2898,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -2989,7 +2989,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -3014,7 +3014,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -3039,7 +3039,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -3064,7 +3064,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -3122,7 +3122,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: hakua ei löytynyt."
           ]
         ]
       },
@@ -3147,7 +3147,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2027 hakua ei löytynyt. Aiemmin vain Yhdysvaltain kansalaisille tai asukkaille."
           ]
         ]
       },
@@ -3172,7 +3172,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -3197,7 +3197,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ]
       },
@@ -3222,7 +3222,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: hakua ei löytynyt."
           ]
         ]
       },
@@ -3280,7 +3280,11 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2027 päivää ei vahvistettu (aiemmin 15.1.). Ikäraja 18–30."
+          ],
+          [
+            "Raha",
+            "$2 500 (David Baker Prize)"
           ]
         ]
       },
@@ -3305,7 +3309,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: hakua ei löytynyt."
           ]
         ]
       },
@@ -3330,7 +3334,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: hakua ei löytynyt."
           ]
         ]
       },
@@ -3388,7 +3392,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: postileima viimeistään 15.1.2027. Uusia pianoteoksia vuosien 2028–29 kilpailuihin."
           ]
         ]
       },
@@ -3413,7 +3417,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 5. kilpailua ei löytynyt; aiemmat DL:t olivat helmikuussa."
           ]
         ]
       },
@@ -3504,7 +3508,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: hakua ei löytynyt."
           ]
         ]
       },
@@ -3529,7 +3533,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: päivää ei vahvistettu. Kirkollista musiikkia harpulle (American Harp Society)."
           ]
         ]
       },
@@ -3554,7 +3558,11 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 31.1.2027. Sävelletään tilattu, julkaisematon runo."
+          ],
+          [
+            "Raha",
+            "5 000 €"
           ]
         ]
       },
@@ -3612,7 +3620,11 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Tarkistettu: DL 31.1.2027 (Orfeó Català / FCEC). Kantaesitys 26.3.2028."
+          ],
+          [
+            "Raha",
+            "Maria Font de Carulla -palkinto 2 500 €"
           ]
         ]
       },
@@ -3670,7 +3682,7 @@
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+            "Epävarma: 2027 säveltäjäkilpailua ei löytynyt (2025 DL oli 9.2.)."
           ]
         ]
       }

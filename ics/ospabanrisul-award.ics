@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ospabanrisul-award@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 4.1. OSPA–Banrisul Award
 DESCRIPTION:Deadline 4.1.2027\nMaa ja kaupunki: Porto Alegre\, Brasilia\n
  Kokoonpano\, maksu ja palkinto: sinfoninen 25–30 min\, ei maksua\, $10 
- 000\nKelpoisuus: Lähde: Musen lista\, ei vielä tarkistettu virallisesta
-  lähteestä.\nhttps://ospa.rs.gov.br/1-premio-internacional-de-composica
- o-ospa-banrisul
+ 000\nKelpoisuus: Epävarma: hakua ei löytynyt.\nhttps://ospa.rs.gov.br/1
+ -premio-internacional-de-composicao-ospa-banrisul
 URL:https://ospa.rs.gov.br/1-premio-internacional-de-composicao-ospa-banr
  isul
 TRANSP:TRANSPARENT

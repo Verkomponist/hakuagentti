@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:blue-mountain-center@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:DL 1.2. Blue Mountain Center
 DESCRIPTION:Deadline 1.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: New Y
- ork\, USA\nRaha: hakumaksu $25\, huone ja ruoka ilmaiseksi\nKelpoisuus: L
- ähde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhtt
- ps://www.bluemountaincenter.org/dates-and-guidelines
+ ork\, USA\nRaha: residenssi maksuton\; hakumaksu $25\nKelpoisuus: Tarkist
+ ettu: haku auki 1.12.2026 alkaen\, DL 1.2.2027.\nhttps://www.bluemountain
+ center.org/dates-and-guidelines
 URL:https://www.bluemountaincenter.org/dates-and-guidelines
 TRANSP:TRANSPARENT
 BEGIN:VALARM

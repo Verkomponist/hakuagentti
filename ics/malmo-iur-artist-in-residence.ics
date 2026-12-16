@@ -5,14 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:malmo-iur-artist-in-residence@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:DL 29.1. Malmö IUR Artist in Residence
 DESCRIPTION:Deadline 29.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Malm
- ö\, Ruotsi\nRaha: stipendi 40 000 SEK\nKelpoisuus: Epävarma: kelpoisuus
-  tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta 
- lähteestä.\nhttps://iuresearch.se/visitors/call-artist-in-residence/
+ ö\, Ruotsi\nRaha: stipendi 40 000 SEK\nKelpoisuus: Epävarma: hakua ei l
+ öytynyt.\nhttps://iuresearch.se/visitors/call-artist-in-residence/
 URL:https://iuresearch.se/visitors/call-artist-in-residence/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

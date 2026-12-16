@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:loadbang-competition@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 1.1. loadbang Competition
 DESCRIPTION:Deadline 1.1.2027\nMaa ja kaupunki: New York\, USA\nKokoonpan
  o\, maksu ja palkinto: kamari 2–7 soittajaa\, ei maksua\, $1 000 tilaus
- \nKelpoisuus: Lähde: Musen lista\, ei vielä tarkistettu virallisesta l
- ähteestä.\nhttps://www.loadbang.com/commission-competition.html
+ \nKelpoisuus: Epävarma: 2027 hakua ei löytynyt. Aiemmin vain Yhdysvalta
+ in kansalaisille tai asukkaille.\nhttps://www.loadbang.com/commission-com
+ petition.html
 URL:https://www.loadbang.com/commission-competition.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM

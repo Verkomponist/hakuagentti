@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ravinia-bridges@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 8.1. Ravinia Bridges
 DESCRIPTION:Deadline 8.1.2027\nMaa ja kaupunki: Highland Park\, USA\nKoko
  onpano\, maksu ja palkinto: jousikvartetti + jazz-combo\, enint. 3 × $2 
- 500\nKelpoisuus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista
- \, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www.ravinia.o
- rg/programs/steans/for-fellows
+ 500\nKelpoisuus: Epävarma: 2027 päivää ei vahvistettu (aiemmin 15.1.)
+ . Ikäraja 18–30.\nRaha: $2 500 (David Baker Prize)\nhttps://www.ravini
+ a.org/programs/steans/for-fellows
 URL:https://www.ravinia.org/programs/steans/for-fellows
 TRANSP:TRANSPARENT
 BEGIN:VALARM

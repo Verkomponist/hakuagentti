@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ica-composition-competitions@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 20.12. ICA Composition Competitions
 DESCRIPTION:Deadline 20.12.2026\nMaa ja kaupunki: Salt Lake City\, USA\nK
  okoonpano\, maksu ja palkinto: klarinetti\, ei maksua\, $1 000/kategoria\
- nKelpoisuus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, e
- i vielä tarkistettu virallisesta lähteestä.\nhttps://clarinet.org/comp
- etitions/composition-competition/
+ nKelpoisuus: Lähde: Musen lista. Merkitty tehdyksi\, joten ei tarkistett
+ u uudelleen.\nhttps://clarinet.org/competitions/composition-competition/
 URL:https://clarinet.org/competitions/composition-competition/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

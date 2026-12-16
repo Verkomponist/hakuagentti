@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bang-on-a-can-summer-festival@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:DL 13.1. Bang on a Can Summer Festival
 DESCRIPTION:Deadline 13.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Nort
- h Adams\, USA\nRaha: maksullinen $4 450\nKelpoisuus: Epävarma: kelpoisuu
- s tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta
-  lähteestä.\nhttps://bangonacan.org/summer_festival/info_for_applicants
- /
+ h Adams\, USA\nRaha: lukukausimaksu $4 450\nKelpoisuus: Tarkistettu: DL 1
+ 3.1.2027 (early bird 15.12.). Ikä 21+.\nhttps://bangonacan.org/summer_fe
+ stival/info_for_applicants/
 URL:https://bangonacan.org/summer_festival/info_for_applicants/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

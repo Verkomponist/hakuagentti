@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cite-internationale-des-arts-212@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:DL 18.1. Cité internationale des arts 2–12
 DESCRIPTION:Deadline 18.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Pari
- isi\, Ranska\nRaha: maksullinen alk. 635 €/kk\nKelpoisuus: Epävarma: k
- elpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu vira
- llisesta lähteestä.\nhttps://www.citeinternationaledesarts.fr/en/progra
- mme-de-residence/2-12/
+ isi\, Ranska\nRaha: maksullinen alk. 635 €/kk\nKelpoisuus: Epävarma: 2
+ 027–28 hakua ei vielä vahvistettu\; edellinen 2–12-haku päättyi 18
+ .1.2026. Avoin myös muusikoille.\nhttps://www.citeinternationaledesarts.
+ fr/en/programme-de-residence/2-12/
 URL:https://www.citeinternationaledesarts.fr/en/programme-de-residence/2-
  12/
 TRANSP:TRANSPARENT

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:paradise-air-repair@hakuagentti
-DTSTAMP:20261216T012454Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:DL 10.1. PARADISE AIR RePAIR
-DESCRIPTION:Deadline 10.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Mats
- udo\, Japani\nRaha: maksullinen 420 000 JPY\nKelpoisuus: Lähde: Musen li
- sta\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www.paradi
- seair.info/en/opencall/artist-residency/repair-program/
+DTSTAMP:20261216T014158Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:DL 31.12. PARADISE AIR RePAIR
+DESCRIPTION:Deadline 31.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Mat
+ sudo\, Japani\nRaha: maksullinen residenssi\nKelpoisuus: Tarkistettu: hak
+ uaika 27.6.–31.12.2026 (Musen 10.1. oli väärä).\nhttps://www.paradis
+ eair.info/en/opencall/artist-residency/repair-program/
 URL:https://www.paradiseair.info/en/opencall/artist-residency/repair-prog
  ram/
 TRANSP:TRANSPARENT

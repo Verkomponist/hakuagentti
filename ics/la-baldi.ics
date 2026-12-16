@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:la-baldi@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:DL 2.1. La Baldi
 DESCRIPTION:Deadline 2.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Monte
- giovi\, Italia\nRaha: tuettu residenssi\, maksu katetaan\nKelpoisuus: Lä
- hde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps
- ://www.cultivateprojects.net/labaldi
+ giovi\, Italia\nRaha: maksullinen 900 €/2 vk tai 1500 €/kk\; kaksi tu
+ ettua kuukauden paikkaa\nKelpoisuus: Tarkistettu: palkintohaun DL 2.1.202
+ 7.\nhttps://www.cultivateprojects.net/labaldi
 URL:https://www.cultivateprojects.net/labaldi
 TRANSP:TRANSPARENT
 BEGIN:VALARM

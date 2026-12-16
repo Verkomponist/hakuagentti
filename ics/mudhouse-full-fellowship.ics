@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mudhouse-full-fellowship@hakuagentti
-DTSTAMP:20261216T012454Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:DL 5.1. Mudhouse Full Fellowship
-DESCRIPTION:Deadline 5.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Kreet
- a\, Kreikka\nRaha: hakumaksu $10\, fellowship ilmainen\nKelpoisuus: Epäv
- arma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistet
- tu virallisesta lähteestä.\nhttps://www.mudhouseresidency.com/apply
+DTSTAMP:20261216T014158Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:DL 15.1. Mudhouse Full Fellowship
+DESCRIPTION:Deadline 15.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Kree
+ ta\, Kreikka\nRaha: hakumaksu $10\, fellowship ilmainen\nKelpoisuus: Epä
+ varma: full fellowship -päivää (Musen 5.1.) ei löytynyt. Varhainen ha
+ ku päättyy 15.1.2027\, hakumaksu $10.\nhttps://www.mudhouseresidency.co
+ m/apply
 URL:https://www.mudhouseresidency.com/apply
 TRANSP:TRANSPARENT
 BEGIN:VALARM

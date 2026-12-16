@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:good-hart@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:DL 12.1. Good Hart
 DESCRIPTION:Deadline 12.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Mich
- igan\, USA\nRaha: stipendi $500 + asunto\nKelpoisuus: Epävarma: kelpoisu
- us tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisest
- a lähteestä.\nhttps://goodhartartistresidency.org/apply-now/
+ igan\, USA\nRaha: $500 stipendi\; hakumaksu $35\nKelpoisuus: Tarkistettu:
+  DL 12.1.2027 klo 23.59. Säveltäjät kelpaavat.\nhttps://goodhartartist
+ residency.org/apply-now/
 URL:https://goodhartartistresidency.org/apply-now/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

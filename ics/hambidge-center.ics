@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:hambidge-center@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:DL 15.1. Hambidge Center
 DESCRIPTION:Deadline 15.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Geor
- gia\, USA\nRaha: hakumaksu $30 + 300 $/vk\nKelpoisuus: Epävarma: kelpois
- uus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallises
- ta lähteestä.\nhttps://www.hambidge.org/guidelines-apply
+ gia\, USA\nRaha: $250/viikko\, hakumaksu $30\nKelpoisuus: Epävarma: kev
+ ään 2027 päivää ei vahvistettu.\nhttps://www.hambidge.org/guidelines
+ -apply
 URL:https://www.hambidge.org/guidelines-apply
 TRANSP:TRANSPARENT
 BEGIN:VALARM

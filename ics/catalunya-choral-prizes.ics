@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:catalunya-choral-prizes@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:DL 31.1. Catalunya Choral Prizes
 DESCRIPTION:Deadline 31.1.2027\nMaa ja kaupunki: Barcelona\, Espanja\nKok
  oonpano\, maksu ja palkinto: kuoro\, ei maksua\, 1 000 €/kategoria\nKel
- poisuus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vi
- elä tarkistettu virallisesta lähteestä.\nhttps://www.fcec.cat/_files/u
- gd/112602_4d4e8020899c422093d31871715f3730.pdf
+ poisuus: Tarkistettu: DL 31.1.2027 (Orfeó Català / FCEC). Kantaesitys 2
+ 6.3.2028.\nRaha: Maria Font de Carulla -palkinto 2 500 €\nhttps://www.f
+ cec.cat/_files/ugd/112602_4d4e8020899c422093d31871715f3730.pdf
 URL:https://www.fcec.cat/_files/ugd/112602_4d4e8020899c422093d31871715f37
  30.pdf
 TRANSP:TRANSPARENT

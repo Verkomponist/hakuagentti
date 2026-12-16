@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:iannis-xenakis-electronic-music@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 1.1. Iannis Xenakis Electronic Music
 DESCRIPTION:Deadline 1.1.2027\nMaa ja kaupunki: Thessaloniki\, Kreikka\nK
  okoonpano\, maksu ja palkinto: elektroakustinen\, maksu 15 €\, potti 1 
- 300 €\nKelpoisuus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen l
- ista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://xenakis.w
- eb.auth.gr/rules/
+ 300 €\nKelpoisuus: Lähde: Musen lista. Merkitty tehdyksi\, joten ei ta
+ rkistettu uudelleen.\nhttps://xenakis.web.auth.gr/rules/
 URL:https://xenakis.web.auth.gr/rules/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

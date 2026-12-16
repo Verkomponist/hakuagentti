@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:soaring-gardens@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:DL 31.1. Soaring Gardens
 DESCRIPTION:Deadline 31.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Penn
- sylvania\, USA\nRaha: ilmainen\nKelpoisuus: Lähde: Musen lista\, ei viel
- ä tarkistettu virallisesta lähteestä.\nhttps://www.oralermantrust.com/
- apply
+ sylvania\, USA\nRaha: ei maksuja\; tarveharkintaisia $250/$500 apurahoja\
+ nKelpoisuus: Tarkistettu: hakuaika 6.11.2026–31.1.2027. Säveltäjät k
+ elpaavat\, ei maksuja.\nhttps://www.oralermantrust.com/apply
 URL:https://www.oralermantrust.com/apply
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:exploratorium-berlin-monday-residency@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:DL 3.1. exploratorium berlin Monday Residency
 DESCRIPTION:Deadline 3.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Berli
- ini\, Saksa\nRaha: ilmainen tila\nKelpoisuus: Epävarma: vain berliinilä
- isille yhtyeille. Lähde: Musen lista\, ei vielä tarkistettu virallisest
- a lähteestä.\nhttps://exploratorium-berlin.de/en/aktuelles/open-call-mo
- nday-residency-at-exploratorium-27/
+ ini\, Saksa\nRaha: ilmainen tila\nKelpoisuus: Musen päivä oli väärä:
+  haku päättyi 15.6.2026.\nhttps://exploratorium-berlin.de/en/aktuelles/
+ open-call-monday-residency-at-exploratorium-27/
 URL:https://exploratorium-berlin.de/en/aktuelles/open-call-monday-residen
  cy-at-exploratorium-27/
 TRANSP:TRANSPARENT

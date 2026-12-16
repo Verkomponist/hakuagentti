@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:associate-professor-composition-and-creative-practice-nus@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:DL 31.12. Associate Professor\, Composition and Creative Practice
  \, NUS
 DESCRIPTION:Deadline 31.12.2026\nMaa ja kaupunki: Singapore\nPalkka: palk
- kaa ei ilmoitettu\nKieli: ei tietoa\nKelpoisuus: Epävarma: deadline rist
- iriitainen\, portaali sanoi "not available". Lähde: Musen lista\, ei vie
- lä tarkistettu virallisesta lähteestä.\nhttps://www.nus.edu.sg/careers
- /
+ kaa ei ilmoitettu\nKieli: ei tietoa\nKelpoisuus: Lähde: Musen lista. Mer
+ kitty tehdyksi\, joten ei tarkistettu uudelleen.\nhttps://www.nus.edu.sg/
+ careers/
 URL:https://www.nus.edu.sg/careers/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

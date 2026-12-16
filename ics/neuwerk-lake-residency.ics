@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:neuwerk-lake-residency@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:DL 15.1. Neuwerk Lake Residency
 DESCRIPTION:Deadline 15.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Kons
- tanz\, Saksa\nRaha: ilmainen studio + 1 000 €\nKelpoisuus: Epävarma: k
- elpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu vira
- llisesta lähteestä.\nhttps://hfbk-hamburg.de/en/information/funding-opp
- ortunities/open-calls/neuwerk-lake-residency-open-call-2
+ tanz\, Saksa\nRaha: ilmainen studio + 1 000 €\nKelpoisuus: Musen päiv
+ ä oli väärä: haku päättyi 31.10.2026.\nhttps://hfbk-hamburg.de/en/i
+ nformation/funding-opportunities/open-calls/neuwerk-lake-residency-open-c
+ all-2
 URL:https://hfbk-hamburg.de/en/information/funding-opportunities/open-cal
  ls/neuwerk-lake-residency-open-call-2
 TRANSP:TRANSPARENT

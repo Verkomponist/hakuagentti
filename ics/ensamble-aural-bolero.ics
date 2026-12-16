@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ensamble-aural-bolero@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:DL 31.1. Ensamble Aural/Boléro
 DESCRIPTION:Deadline 31.1.2027\nMaa ja kaupunki: Mar del Plata\, Argentii
  na\nKokoonpano\, maksu ja palkinto: yhtye 4–7\, maksu $15\, ei rahapalk
- intoa\nKelpoisuus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lis
- ta\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://ulysses-pla
- tform.eu/opportunity/2027-international-call-scores-ensamble-auralbolero
+ intoa\nKelpoisuus: Epävarma: hakua ei löytynyt.\nhttps://ulysses-platfo
+ rm.eu/opportunity/2027-international-call-scores-ensamble-auralbolero
 URL:https://ulysses-platform.eu/opportunity/2027-international-call-score
  s-ensamble-auralbolero
 TRANSP:TRANSPARENT

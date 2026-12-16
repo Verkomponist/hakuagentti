@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:casa-cine@hakuagentti
-DTSTAMP:20261216T012454Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:DL 8.2. CASA CINE
-DESCRIPTION:Deadline 8.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: La Na
- poule\, Ranska\nRaha: majoitus puolihoitoineen\nKelpoisuus: Epävarma: ke
- lpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu viral
- lisesta lähteestä.\nhttps://www.lnaf.org/residencies/application-proces
- s/
+DTSTAMP:20261216T014158Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:DL 15.2. CASA CINE
+DESCRIPTION:Deadline 15.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: La N
+ apoule\, Ranska\nRaha: hakumaksu\nKelpoisuus: Epävarma: säveltäjäresi
+ denssin haku avautuu 15.1.2027\; päättymispäivää ei vahvistettu (202
+ 6: 15.1.–15.2.). Elokuvasäveltäjille.\nhttps://www.lnaf.org/residenci
+ es/application-process/
 URL:https://www.lnaf.org/residencies/application-process/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

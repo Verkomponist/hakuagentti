@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:simc-call-for-scores@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 31.12. SIMC Call for Scores
 DESCRIPTION:Deadline 31.12.2026\nMaa ja kaupunki: Italia\nKokoonpano\, ma
- ksu ja palkinto: soolokontrabasso\, maksu 25 €\nKelpoisuus: Epävarma: 
- kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu vir
- allisesta lähteestä.\nhttps://ulysses-platform.eu/opportunity/call-scor
- es-2027-solo-double-bass
+ ksu ja palkinto: soolokontrabasso\, maksu 25 €\nKelpoisuus: Lähde: Mus
+ en lista. Merkitty tehdyksi\, joten ei tarkistettu uudelleen.\nhttps://ul
+ ysses-platform.eu/opportunity/call-scores-2027-solo-double-bass
 URL:https://ulysses-platform.eu/opportunity/call-scores-2027-solo-double-
  bass
 TRANSP:TRANSPARENT

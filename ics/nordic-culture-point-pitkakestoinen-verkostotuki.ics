@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nordic-culture-point-pitkakestoinen-verkostotuki@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:DL 8.2. Nordic Culture Point\, pitkäkestoinen verkostotuki
 DESCRIPTION:Deadline 8.2.2027\nTyyppi: apuraha\nRahoittaja: \nRaha: enint
- . 100 000 €\nKelpoisuus: Epävarma: kelpoisuus tarkistettava. Lähde: M
- usen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www
- .nkk.org/en/long-term-network-funding/
+ ään 100 000 € / 3 v\, max 50 %\nKelpoisuus: Epävarma: 2027 hakupäiv
+ ät julkaistaan myöhemmin.\nhttps://www.nkk.org/en/long-term-network-fun
+ ding/
 URL:https://www.nkk.org/en/long-term-network-funding/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

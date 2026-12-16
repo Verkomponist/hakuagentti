@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:suomen-saveltajat-savellyskonserttituet@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:DL 31.1. Suomen Säveltäjät\, sävellyskonserttituet
 DESCRIPTION:Deadline 31.1.2027\nTyyppi: apuraha\nRahoittaja: Suomi\nRaha:
-  enint. 2 000–3 000 €\nKelpoisuus: Lähde: Musen lista\, ei vielä ta
- rkistettu virallisesta lähteestä.\nhttps://composers.fi/en/composition-
- concert-grants/
+  enintään 2 000 € (isot hankkeet 3 000 €)\nKelpoisuus: Tarkistettu 
+ (composers.fi): hakuaika 2.–31.1.2027.\nhttps://composers.fi/en/composi
+ tion-concert-grants/
 URL:https://composers.fi/en/composition-concert-grants/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

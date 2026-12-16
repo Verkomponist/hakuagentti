@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cow-house-studios@hakuagentti
-DTSTAMP:20261216T012454Z
+DTSTAMP:20261216T014158Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:DL 17.1. Cow House Studios
 DESCRIPTION:Deadline 17.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Wexf
- ord\, Irlanti\nRaha: maksullinen 575 €/vk\nKelpoisuus: Lähde: Musen li
- sta\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://cowhousest
- udios.com/residencies/open-residency-program-2027
+ ord\, Irlanti\nRaha: maksullinen 575 €/vk\nKelpoisuus: Epävarma: Open 
+ Residency -ohjelman päivää ei löytynyt.\nhttps://cowhousestudios.com/
+ residencies/open-residency-program-2027
 URL:https://cowhousestudios.com/residencies/open-residency-program-2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
