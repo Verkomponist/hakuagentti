@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Luo ics/<id>.ics jokaiselle data.json-kohteelle. Aja ennen committia."""
 import json, os, datetime, re
-IKKUNA = {"residenssit": 7, "professuurit": 14, "kilpailut": 28, "deadlinevahti": 7}
+IKKUNA = {"residenssit": 7, "professuurit": 14, "kilpailut": 28}
 d = json.load(open("data.json", encoding="utf-8"))
 os.makedirs("ics", exist_ok=True)
 def esc(s): return str(s).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
@@ -20,7 +20,7 @@ for lista, xs in d["lists"].items():
         koti = lista
         for k, v in i.get("tiedot", []):
             if k == "Lista":
-                koti = {"Residenssit ja apurahat": "residenssit", "Professuurit": "professuurit", "Kilpailut": "kilpailut", "Deadline-vahti": "deadlinevahti"}.get(v, koti)
+                koti = {"Residenssit ja apurahat": "residenssit", "Professuurit": "professuurit", "Kilpailut": "kilpailut"}.get(v, koti)
         dl = datetime.datetime.fromisoformat(i["deadline"][:16] if len(i["deadline"]) > 10 else i["deadline"] + "T23:59")
         paiva = dl.date() - datetime.timedelta(days=IKKUNA.get(koti, 7))
         if paiva < datetime.date.today(): paiva = datetime.date.today()

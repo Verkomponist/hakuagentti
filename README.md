@@ -8,7 +8,7 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
 {
   "paivitetty": "2026-12-21T12:55",            // Berliinin aikaa
   "lists": {
-    "top5" | "residenssit" | "professuurit" | "kilpailut" | "deadlinevahti": [
+    "top5" | "residenssit" | "professuurit" | "kilpailut": [
       {
         "id": "pysyva-tunniste",                 // sama id joka päivityksessä
         "nimi": "Kohteen nimi",
