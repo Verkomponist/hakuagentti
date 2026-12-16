@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rose-alley-piano@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.12. Rose Alley Piano
+DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Lontoo\, Iso-Britannia\
+ nTiedot: maksu £35\, ei rahapalkintoa\nKelpoisuus: Lähde: Musen lista.\
+ nhttps://www.rosealleystudio.com/RoseAlleyCompetition/2026/index.html
+URL:https://www.rosealleystudio.com/RoseAlleyCompetition/2026/index.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Rose Alley Piano
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

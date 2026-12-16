@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:precept-concept-percept-xxii@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.12. precept.concept.percept XXII
+DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Bled\, Slovenia\nTiedot
+ : maksullinen\nKelpoisuus: Lähde: Musen lista.\nhttps://tally.so/r/MeZ75
+ k
+URL:https://tally.so/r/MeZ75k
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: precept.concept.percept XXII
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

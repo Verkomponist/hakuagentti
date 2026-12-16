@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:humboldt-oceanic-horizons@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 14.12. Humboldt Oceanic Horizons
+DESCRIPTION:Deadline 14.12.2026\nMaa ja kaupunki: Berliini\, Saksa   (ei 
+ kelpaa Saksassa asuvalle)\nTiedot: –\nKelpoisuus: Lähde: Musen lista.\
+ nhttps://www.on-the-move.org/news/alexander-von-humboldt-foundation-humbo
+ ldt-residency-programme-2027-germany
+URL:https://www.on-the-move.org/news/alexander-von-humboldt-foundation-hu
+ mboldt-residency-programme-2027-germany
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Humboldt Oceanic Horizons
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

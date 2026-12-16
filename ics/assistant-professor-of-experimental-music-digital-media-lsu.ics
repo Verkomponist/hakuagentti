@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:assistant-professor-of-experimental-music-digital-media-lsu@hakuagent
+ ti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 14.12. Assistant Professor of Experimental Music & Digital Med
+ ia\, LSU
+DESCRIPTION:Deadline 14.12.2026\nMaa ja kaupunki: USA\nTiedot: $66 000\nK
+ elpoisuus: Lähde: Musen lista.\nhttps://lsu.wd1.myworkdayjobs.com/en-US/
+ LSU/job/0102-Music-School-Building/Assistant-Professor-of-Experimental-Mu
+ sic---Digital-Media_R00122220-1
+URL:https://lsu.wd1.myworkdayjobs.com/en-US/LSU/job/0102-Music-School-Bui
+ lding/Assistant-Professor-of-Experimental-Music---Digital-Media_R00122220
+ -1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Assistant Professor of Experimental Music
+  & Digital Media\, LSU
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

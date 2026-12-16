@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kylemore-music-residency@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.12. Kylemore Music Residency
+DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Irlanti\nTiedot: –\nK
+ elpoisuus: Lähde: Musen lista.\nhttps://kylemore.nd.edu/programs/residen
+ cy-programs/kylemore-music-residency/
+URL:https://kylemore.nd.edu/programs/residency-programs/kylemore-music-re
+ sidency/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Kylemore Music Residency
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ita-composition-competition@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 14.12. ITA Composition Competition
+DESCRIPTION:Deadline 14.12.2026\nMaa ja kaupunki: USA\nTiedot: pasuunakva
+ rtetti/oktetti\, ei rahapalkintoa\nKelpoisuus: Lähde: Musen lista.\nhttp
+ ://trombone.net/2027-composition-competition/
+URL:http://trombone.net/2027-composition-competition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ITA Composition Competition
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

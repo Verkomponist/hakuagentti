@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hub-feenix@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 14.12. Hub Feenix
+DESCRIPTION:Deadline 14.12.2026\nMaa ja kaupunki: Meltola\, Suomi\nTiedot
+ : 800 €/kk\nKelpoisuus: Lähde: Musen lista.\nhttps://resartis.org/open
+ -call/hub-feenix-artist-residency-2026-27/
+URL:https://resartis.org/open-call/hub-feenix-artist-residency-2026-27/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Hub Feenix
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

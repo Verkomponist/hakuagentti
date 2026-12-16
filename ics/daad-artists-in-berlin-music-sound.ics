@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:daad-artists-in-berlin-music-sound@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.12. DAAD Artists-in-Berlin\, Music & Sound
+DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Berliini\, Saksa\nTiedo
+ t: stipendi + asunto    (ei kelpaa Saksassa asuvalle)\nKelpoisuus: Lähde
+ : Musen lista.\nhttps://www.berliner-kuenstlerprogramm.de/en/application/
+URL:https://www.berliner-kuenstlerprogramm.de/en/application/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: DAAD Artists-in-Berlin\, Music & Sound
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

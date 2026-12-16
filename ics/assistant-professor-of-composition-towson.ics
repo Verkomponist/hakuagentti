@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:assistant-professor-of-composition-towson@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.11. Assistant Professor of Composition\, Towson
+DESCRIPTION:Deadline 15.11.2026\nMaa ja kaupunki: USA\nTiedot: $68 000–
+ 70 000\nKelpoisuus: Lähde: Musen lista.\nhttps://www.towson.edu/provost/
+ prospective/openpositions.html
+URL:https://www.towson.edu/provost/prospective/openpositions.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Assistant Professor of Composition\, Tows
+ on
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agerup-air@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.12. Agerup AIR
+DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Tanska\nTiedot: maksull
+ inen n. 350 €/vk\nKelpoisuus: Lähde: Musen lista.\nhttps://callopen.ar
+ t/open-calls/7a18e0f5-ab43-4440-b459-eb636b7971e4
+URL:https://callopen.art/open-calls/7a18e0f5-ab43-4440-b459-eb636b7971e4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Agerup AIR
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

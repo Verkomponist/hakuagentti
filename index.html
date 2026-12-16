@@ -131,10 +131,10 @@ const kel=String(t["Kelpoisuus"]||"");
 const pills=(m==="Tehty"?'<span class="pl u">✓ Tehty</span>':"")+(/ep[äa]varm/i.test(kel)?'<span class="pl e">Epävarma</span>':"")+(i.uusi?'<span class="pl u">Uusi</span>':"")+(i.kiire&&!i.mennyt?'<span class="pl k">Kiire</span>':"")+(i.mennyt?'<span class="pl m">Mennyt</span>':"");
 const sub=SUB.map(k=>t[k]).filter(Boolean).map(esc).join(" · ");
 const time=d&&i.deadline.length>10?"klo "+d.toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"}):"";
-const dtxt=n==null?"jatkuva haku":n<0?"päättynyt":n===0?"tänään":n===1?"huomenna":n+" päivää";
+const dtxt=n==null?(i.mennyt?"ei deadlinea":"jatkuva haku"):n<0?"päättynyt":n===0?"tänään":n===1?"huomenna":n+" päivää";
 const raha=t["Raha"]||t["Palkka"]||t["Palkinto"]||t["Summa"]||"";
 const rows=(i.tiedot||[]).filter(([a])=>!SUB.includes(a)).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("");
-return`<div class="row" style="--c:${c}"><div class="date">${d?`<span class="bub"><b>${d.getDate()}.${d.getMonth()+1}.</b><i>${VK[d.getDay()]}</i></span>`:`<span class="bub"><b>∞</b><i>jatkuva</i></span>`}</div>
+return`<div class="row" style="--c:${c}"><div class="date">${d?`<span class="bub"><b>${d.getDate()}.${d.getMonth()+1}.</b><i>${VK[d.getDay()]}</i></span>`:i.mennyt?`<span class="bub"><b>–</b></span>`:`<span class="bub"><b>∞</b><i>jatkuva</i></span>`}</div>
 <article class="card ${m==="Tärkeä"?"t":""} ${m==="Tehty"?"done":""} ${(m==="Tarpeeton"||i.mennyt)&&m!=="Tehty"?"x":""} ${isOpen?"open":""}" data-open="${esc(i.id)}" tabindex="0" aria-expanded="${isOpen}">
 <button class="close" data-close aria-label="Sulje">×</button>
 <div class="top"><div><h2 class="ti">${esc(i.nimi)}</h2>${pills}
@@ -144,14 +144,14 @@ ${raha&&!isOpen?`<div class="raha">${esc(raha)}</div>`:""}</div>${buttons(i,fals
 <div class="big"><b>${d?`Deadline ${VK[d.getDay()]} ${dstr(d)}`:"Jatkuva haku – ei deadlinea"}</b><span>${time}${time&&dtxt?" · ":""}${dtxt}</span></div>
 <dl>${rows}</dl>${buttons(i,true)}</div></div></article></div>`}
 function render(){tabs();if(cur==="tilastot"){stats();return}const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999",s=(p,q)=>dk(p)<dk(q)?-1:1;
-const gone=i=>i.mennyt||mark(i)==="Tarpeeton"||mark(i)==="Tehty";const act=xs.filter(i=>!gone(i)).sort(s),rest=xs.filter(gone).sort((p,q)=>(mark(q)==="Tehty")-(mark(p)==="Tehty")||s(p,q));
+const gone=i=>i.mennyt||mark(i)==="Tarpeeton"||mark(i)==="Tehty";const act=xs.filter(i=>!gone(i)).sort(s),done=xs.filter(i=>mark(i)==="Tehty").sort(s),rest=xs.filter(i=>gone(i)&&mark(i)!=="Tehty").sort(s);
 let h="",lw="";for(const i of act){const d=pd(i.deadline);const w=d?`Viikko ${week(d)} · ${KK[d.getMonth()]}`:"Jatkuva haku";if(w!==lw){h+=`<div class="wk">${w}</div>`;lw=w}h+=card(i)}
-if(rest.length)h+=`<div class="wk">Tehdyt, tarpeettomat ja menneet</div>`+rest.map(card).join("");
+if(done.length)h+=`<div class="wk">Tehdyt</div>`+done.map(card).join("");if(rest.length)h+=`<div class="wk">Tarpeettomat ja menneet</div>`+rest.map(card).join("");
 document.getElementById("list").innerHTML=xs.length?`<div class="tl">${h}</div>`:'<p class="empty">Ei kohteita tällä hetkellä ☀️</p>'}
 function stats(){
 const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["top5","Top 5"]];
 const seen=new Set(),all=[];for(const [k,n] of LS)for(const i of (D.lists[k]||[])){if(!seen.has(i.id)){seen.add(i.id);all.push([i,n])}}
-const groups=[["Tärkeä","imp",x=>mark(x)==="Tärkeä"],["Tehty","dn",x=>mark(x)==="Tehty"],["Kalenterissa","cal",x=>!!cal(x)],["Tarpeeton","no",x=>mark(x)==="Tarpeeton"],["Kiireelliset","imp",x=>x.kiire&&!x.mennyt],["Uudet","dn",x=>x.uusi],["Epävarmat","no",x=>/ep[äa]varm/i.test(String(tiedot(x)["Kelpoisuus"]||""))],["Menneet","no",x=>x.mennyt]];
+const groups=[["Tärkeä","imp",x=>mark(x)==="Tärkeä"],["Tehty","dn",x=>mark(x)==="Tehty"],["Kalenterissa","cal",x=>!!cal(x)],["Tarpeeton","no",x=>mark(x)==="Tarpeeton"],["Kiireelliset","imp",x=>x.kiire&&!x.mennyt&&!mark(x)],["Uudet","dn",x=>x.uusi],["Epävarmat","no",x=>/ep[äa]varm/i.test(String(tiedot(x)["Kelpoisuus"]||""))],["Menneet (ei merkintää)","no",x=>x.mennyt&&!mark(x)]];
 const box=(title,items)=>{const chips=groups.map(([g,c,f])=>`<div class="chip ${c}"><b>${items.filter(([x])=>f(x)).length}</b><span>${g}</span></div>`).join("");
 const det=groups.slice(0,4).map(([g,c,f])=>{const l=items.filter(([x])=>f(x));return l.length?`<details><summary>${g} (${l.length})</summary><ul>${l.map(([x,n])=>`<li>${x.linkki?`<a href="${esc(x.linkki)}" target="_blank" rel="noopener">${esc(x.nimi)}</a>`:esc(x.nimi)} <span style="color:var(--mute)">· ${esc(n)}${x.deadline?" · "+dstr(pd(x.deadline)):""}</span></li>`).join("")}</ul></details>`:""}).join("");
 return`<section class="sbox"><h2>${title} <span style="font:500 15px Inter;color:var(--mute)">${items.length} kohdetta</span></h2><div class="chips">${chips}</div>${det}</section>`};

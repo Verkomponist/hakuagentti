@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:assistant-professor-of-composition-ut-austin@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 1.12. Assistant Professor of Composition\, UT Austin
+DESCRIPTION:Deadline 1.12.2026\nMaa ja kaupunki: USA\nTiedot: –\nKelpoi
+ suus: Lähde: Musen lista.\nhttps://faculty.utexas.edu/career/192814
+URL:https://faculty.utexas.edu/career/192814
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Assistant Professor of Composition\, UT A
+ ustin
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

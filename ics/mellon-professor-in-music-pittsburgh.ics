@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mellon-professor-in-music-pittsburgh@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 7.12. Mellon Professor in Music\, Pittsburgh
+DESCRIPTION:Deadline 7.12.2026\nMaa ja kaupunki: USA\nTiedot: –\nKelpoi
+ suus: Lähde: Musen lista.\nhttps://cfopitt.taleo.net/careersection/pitt_
+ faculty_external/jobdetail.ftl?job=26006857
+URL:https://cfopitt.taleo.net/careersection/pitt_faculty_external/jobdeta
+ il.ftl?job=26006857
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Mellon Professor in Music\, Pittsburgh
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

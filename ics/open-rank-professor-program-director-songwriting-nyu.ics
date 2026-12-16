@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:open-rank-professor-program-director-songwriting-nyu@hakuagentti
-DTSTAMP:20261216T011433Z
+DTSTAMP:20261216T012454Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:DL 4.1. Open Rank Professor & Program Director\, Songwriting\, NY

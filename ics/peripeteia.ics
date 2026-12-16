@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:peripeteia@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.12. Peripeteia
+DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Seinäjoki\, Suomi\nTie
+ dot: –\nKelpoisuus: Lähde: Musen lista.\nhttps://opencall.guru/en/open
+ calls/623f35c7-593b-4989-8bff-be85b43ee45a
+URL:https://opencall.guru/en/opencalls/623f35c7-593b-4989-8bff-be85b43ee4
+ 5a
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Peripeteia
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

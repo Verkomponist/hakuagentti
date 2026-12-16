@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:kulturakademie-tarabya@hakuagentti
-DTSTAMP:20261216T011433Z
+DTSTAMP:20261216T012454Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 21.12. Kulturakademie Tarabya
@@ -13,10 +13,10 @@ DESCRIPTION:Deadline 21.12.2026\nLista: Residenssit ja apurahat\nMiksi: K
  iire (21.12.)\; Saksassa asuvalle tarkoitettu fellowship Istanbulissa\, k
  uukausistipendi.\nTyyppi: residenssi\nMaa ja kaupunki: Istanbul\, Turkki\
  nRaha: Kuukausistipendi (Musen mukaan 2 500 €/kk × 5 + asunto\; summaa
-  ei ilmoitusssivulla)\nKelpoisuus: Vaatii asuinpaikan ja pääasiallisen 
- työpaikan Saksassa. Säveltäjä mainitaan esimerkkinä tandem-hakijasta
- . Opiskelijat eivät voi hakea.\nhttps://kulturakademie-tarabya.de/en/blo
- g_posts/fellowships-for-2027-28-and-2028-29/
+  ei ilmoitussivulla)\nKelpoisuus: Vaatii asuinpaikan ja pääasiallisen t
+ yöpaikan Saksassa. Säveltäjä mainitaan esimerkkinä tandem-hakijasta.
+  Opiskelijat eivät voi hakea.\nhttps://kulturakademie-tarabya.de/en/blog
+ _posts/fellowships-for-2027-28-and-2028-29/
 URL:https://kulturakademie-tarabya.de/en/blog_posts/fellowships-for-2027-
  28-and-2028-29/
 TRANSP:TRANSPARENT

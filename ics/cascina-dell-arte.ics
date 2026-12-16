@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cascina-dell-arte@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 10.12. Cascina dell'Arte
+DESCRIPTION:Deadline 10.12.2026\nMaa ja kaupunki: Italia\nTiedot: maksull
+ inen 750 €/kk\nKelpoisuus: Lähde: Musen lista.\nhttps://callopen.art/o
+ pen-calls/f5bacf1e-de7a-431d-b9ba-96158eeb90c6
+URL:https://callopen.art/open-calls/f5bacf1e-de7a-431d-b9ba-96158eeb90c6
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Cascina dell'Arte
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

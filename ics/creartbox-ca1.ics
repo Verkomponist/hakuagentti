@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:creartbox-ca1@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.12. CreArtBox CA1
+DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: New York\, USA\nTiedot:
+  maksu $20\, ei rahapalkintoa\nKelpoisuus: Lähde: Musen lista.\nhttps://
+ creartbox.nyc/news/calls-for-scores-2027-28.html
+URL:https://creartbox.nyc/news/calls-for-scores-2027-28.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: CreArtBox CA1
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

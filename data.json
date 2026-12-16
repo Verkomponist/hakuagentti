@@ -186,6 +186,231 @@
     ],
     "residenssit": [
       {
+        "id": "cascina-dell-arte",
+        "nimi": "Cascina dell'Arte",
+        "deadline": "2026-12-10",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://callopen.art/open-calls/f5bacf1e-de7a-431d-b9ba-96158eeb90c6",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Italia"
+          ],
+          [
+            "Tiedot",
+            "maksullinen 750 €/kk"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "hub-feenix",
+        "nimi": "Hub Feenix",
+        "deadline": "2026-12-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://resartis.org/open-call/hub-feenix-artist-residency-2026-27/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Meltola, Suomi"
+          ],
+          [
+            "Tiedot",
+            "800 €/kk"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "humboldt-oceanic-horizons",
+        "nimi": "Humboldt Oceanic Horizons",
+        "deadline": "2026-12-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://www.on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Berliini, Saksa   (ei kelpaa Saksassa asuvalle)"
+          ],
+          [
+            "Tiedot",
+            "–"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "kunstlerstadt-kalbe-wintercampus",
+        "nimi": "Künstlerstadt Kalbe Wintercampus",
+        "deadline": "2026-12-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": true,
+        "linkki": "https://kuenstlerstadt-kalbe.de/residenz/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Kalbe, Saksa"
+          ],
+          [
+            "Tiedot",
+            "ilmainen majoitus"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "agerup-air",
+        "nimi": "Agerup AIR",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": true,
+        "linkki": "https://callopen.art/open-calls/7a18e0f5-ab43-4440-b459-eb636b7971e4",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Tanska"
+          ],
+          [
+            "Tiedot",
+            "maksullinen n. 350 €/vk"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "daad-artists-in-berlin-music-sound",
+        "nimi": "DAAD Artists-in-Berlin, Music & Sound",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": true,
+        "linkki": "https://www.berliner-kuenstlerprogramm.de/en/application/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Berliini, Saksa"
+          ],
+          [
+            "Tiedot",
+            "stipendi + asunto    (ei kelpaa Saksassa asuvalle)"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "kylemore-music-residency",
+        "nimi": "Kylemore Music Residency",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://kylemore.nd.edu/programs/residency-programs/kylemore-music-residency/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Irlanti"
+          ],
+          [
+            "Tiedot",
+            "–"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "peripeteia",
+        "nimi": "Peripeteia",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://opencall.guru/en/opencalls/623f35c7-593b-4989-8bff-be85b43ee45a",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Seinäjoki, Suomi"
+          ],
+          [
+            "Tiedot",
+            "–"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "precept-concept-percept-xxii",
+        "nimi": "precept.concept.percept XXII",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": true,
+        "linkki": "https://tally.so/r/MeZ75k",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Bled, Slovenia"
+          ],
+          [
+            "Tiedot",
+            "maksullinen"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
         "id": "arcus-research-residency",
         "nimi": "ARCUS Research Residency",
         "deadline": "2026-12-16T15:59",
@@ -250,7 +475,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://apply.villakaro.org/apply/pm-sv",
         "tiedot": [
@@ -279,7 +504,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://yaddo.org/apply/",
         "tiedot": [
@@ -1986,13 +2211,163 @@
     ],
     "professuurit": [
       {
+        "id": "assistant-professor-of-composition-towson",
+        "nimi": "Assistant Professor of Composition, Towson",
+        "deadline": "2026-11-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://www.towson.edu/provost/prospective/openpositions.html",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Tiedot",
+            "$68 000–70 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "assistant-professor-of-composition-ut-austin",
+        "nimi": "Assistant Professor of Composition, UT Austin",
+        "deadline": "2026-12-01",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://faculty.utexas.edu/career/192814",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Tiedot",
+            "–"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "mellon-professor-in-music-pittsburgh",
+        "nimi": "Mellon Professor in Music, Pittsburgh",
+        "deadline": "2026-12-07",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://cfopitt.taleo.net/careersection/pitt_faculty_external/jobdetail.ftl?job=26006857",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Tiedot",
+            "–"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "assistant-professor-of-experimental-music-digital-media-lsu",
+        "nimi": "Assistant Professor of Experimental Music & Digital Media, LSU",
+        "deadline": "2026-12-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://lsu.wd1.myworkdayjobs.com/en-US/LSU/job/0102-Music-School-Building/Assistant-Professor-of-Experimental-Music---Digital-Media_R00122220-1",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Tiedot",
+            "$66 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "assistant-professor-of-music-technology-and-composition-uncs",
+        "nimi": "Assistant Professor of Music Technology and Composition, UNCSA",
+        "deadline": "2026-12-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://employment.uncsa.edu/postings/11028",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Tiedot",
+            "–"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "open-rank-faculty-music-for-new-media-peabody",
+        "nimi": "Open Rank Faculty, Music for New Media, Peabody",
+        "deadline": "2026-12-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://jobs.chronicle.com/job/38046138/open-rank-faculty-music-for-new-media/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Baltimore, USA"
+          ],
+          [
+            "Tiedot",
+            "$65 000–95 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
         "id": "adjunct-instructor-pooli-cincinnati",
         "nimi": "Adjunct Instructor -pooli, Cincinnati",
         "deadline": "2026-12-28",
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.academicjobs.com/university-jobs/adjunct-instructor-composition-musicology-and-theory-college-conservatory-of-music-cincinnati-ohio/924782",
         "tiedot": [
@@ -2021,7 +2396,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://muk.ac.at/fileadmin/mediafiles/documents/Stellenangebote/Ausschreibung_Jazz-Komposition.pdf",
         "tiedot": [
@@ -2050,7 +2425,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.nus.edu.sg/careers/",
         "tiedot": [
@@ -2079,7 +2454,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://apply.interfolio.com/197848",
         "tiedot": [
@@ -2108,7 +2483,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.kuleuven.be/personeel/jobsite/jobs/60690514?lang=en",
         "tiedot": [
@@ -2224,7 +2599,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.aus.edu/node/133431",
         "tiedot": [
@@ -2253,7 +2628,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.jmu.edu/arts/about/cvpa-jobs.shtml",
         "tiedot": [
@@ -2274,9 +2649,209 @@
             "Epävarma: deadline vain kolmannen osapuolen tieto. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
           ]
         ]
+      },
+      {
+        "id": "full-time-faculty-game-and-interactive-media-scoring-berklee",
+        "nimi": "Full-time Faculty, Game and Interactive Media Scoring, Berklee",
+        "deadline": null,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": true,
+        "linkki": "https://berklee.wd1.myworkdayjobs.com/en-US/BerkleeCareers/job/Full-time-Faculty--Game-and-Interactive-Media-Scoring--GAIMS-_R0011793-1",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Boston, USA"
+          ],
+          [
+            "Palkka",
+            "$67 027–111 500"
+          ],
+          [
+            "Kelpoisuus",
+            "Ei deadlinea. Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "professor-faculty-of-innovation-and-design-city-university-o",
+        "nimi": "Professor, Faculty of Innovation and Design, City University of Macau",
+        "deadline": null,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://www.timeshighereducation.com/unijobs/listing/416263/professor-associate-professor-assistant-professor-faculty-of-innovation-and-design",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Macao, Kiina"
+          ],
+          [
+            "Palkka",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Ei deadlinea. Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "professur-f-r-komposition-w3-hfm-saar",
+        "nimi": "Professur für Komposition W3, HfM Saar",
+        "deadline": null,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://fuchsjobs.de/de-de/job/stellenangebote--professur-fur-komposition-w3-saarbrucken-hochschule-fur-musik-saar-saarbrucken-939a62",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Saarbrücken, Saksa"
+          ],
+          [
+            "Palkka",
+            "W3"
+          ],
+          [
+            "Kelpoisuus",
+            "deadline ja virallinen ilmoitus vahvistamatta. Ei deadlinea. Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "slee-professor-of-music-buffalo",
+        "nimi": "Slee Professor of Music, Buffalo",
+        "deadline": null,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://www.ubjobs.buffalo.edu/postings/65541",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA   (open until filled)"
+          ],
+          [
+            "Palkka",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Ei deadlinea. Lähde: Musen lista."
+          ]
+        ]
       }
     ],
     "kilpailut": [
+      {
+        "id": "ita-composition-competition",
+        "nimi": "ITA Composition Competition",
+        "deadline": "2026-12-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "http://trombone.net/2027-composition-competition/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Tiedot",
+            "pasuunakvartetti/oktetti, ei rahapalkintoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "creartbox-ca1",
+        "nimi": "CreArtBox CA1",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://creartbox.nyc/news/calls-for-scores-2027-28.html",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Tiedot",
+            "maksu $20, ei rahapalkintoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "pegasus-call-for-works",
+        "nimi": "Pegasus Call for Works",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://ulysses-platform.eu/opportunity/pegasus-orchestra-2nd-international-call-works",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Tiedot",
+            "orkesteri, ei maksua, $1 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
+      {
+        "id": "rose-alley-piano",
+        "nimi": "Rose Alley Piano",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
+        "merkinta": "Tehty",
+        "kalenterissa": false,
+        "linkki": "https://www.rosealleystudio.com/RoseAlleyCompetition/2026/index.html",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Lontoo, Iso-Britannia"
+          ],
+          [
+            "Tiedot",
+            "maksu £35, ei rahapalkintoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista."
+          ]
+        ]
+      },
       {
         "id": "concorso-smareglia",
         "nimi": "Concorso Smareglia",
@@ -2284,7 +2859,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://accademiaricci.uniud.it",
         "tiedot": [
@@ -2309,7 +2884,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://clarinet.org/competitions/composition-competition/",
         "tiedot": [
@@ -2400,7 +2975,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://adicc.admaf.org/",
         "tiedot": [
@@ -2425,7 +3000,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.choralfoundation.org/programs/choral-creativity",
         "tiedot": [
@@ -2450,7 +3025,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.grantgigs.music/opportunity/premis-castellitx-2027-13e-premi-musical-de-composicions-per-a-banda-de-musica",
         "tiedot": [
@@ -2475,7 +3050,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://ulysses-platform.eu/opportunity/call-scores-2027-solo-double-bass",
         "tiedot": [
@@ -2583,7 +3158,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.schulhoffcompetition.com/terms-and-conditions/",
         "tiedot": [
@@ -2608,7 +3183,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://xenakis.web.auth.gr/rules/",
         "tiedot": [
@@ -2658,7 +3233,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tarpeeton",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://lowellchamberorchestra.org/2027-call-for-scores",
         "tiedot": [

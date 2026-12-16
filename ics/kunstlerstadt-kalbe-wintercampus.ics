@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kunstlerstadt-kalbe-wintercampus@hakuagentti
+DTSTAMP:20261216T012454Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 14.12. Künstlerstadt Kalbe Wintercampus
+DESCRIPTION:Deadline 14.12.2026\nMaa ja kaupunki: Kalbe\, Saksa\nTiedot: 
+ ilmainen majoitus\nKelpoisuus: Lähde: Musen lista.\nhttps://kuenstlersta
+ dt-kalbe.de/residenz/
+URL:https://kuenstlerstadt-kalbe.de/residenz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Künstlerstadt Kalbe Wintercampus
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
