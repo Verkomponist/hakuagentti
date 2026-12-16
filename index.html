@@ -27,6 +27,7 @@ nav .n{margin-left:7px;font-size:13px;font-weight:600;background:var(--sun);colo
 main{max-width:1100px;margin:auto;padding:10px 24px 60px;position:relative}
 .tl{position:relative;padding-left:96px}
 .tl::before{content:"";position:absolute;left:44px;top:10px;bottom:10px;width:3px;border-radius:3px;background:#eee3d6}
+.tl>.wk{position:relative}.tl>.wk::before{content:"";position:absolute;left:-52px;top:-14px;bottom:-14px;width:3px;background:var(--c)}
 .tl .row::before{content:"";position:absolute;left:-52px;top:0;bottom:-16px;width:3px;background:var(--c);z-index:0}.tl .date{z-index:1}
 .fold{margin:30px 0 14px;position:relative}
 .fold>summary{cursor:pointer;list-style:none;position:relative;z-index:3;display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:20px;color:#fff;font-weight:700;background:linear-gradient(120deg,#ffb84a,#ff6b57 60%,#ff4f8b);box-shadow:0 10px 24px -10px rgba(255,90,90,.6);transition:transform .2s}
@@ -117,13 +118,13 @@ dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
 .card.open .close{display:block}
 .empty{color:var(--mute);padding:40px 0;text-align:center;font-size:17px}
 footer{max-width:1100px;margin:auto;padding:0 24px 40px;font-size:13px;color:var(--mute)}
-nav button.tk-residenssit{--k:#2fbf9b}nav button.tk-kilpailut{--k:#8c6cff}nav button.tk-professuurit{--k:#4f8cff}
-nav button[class^=tk-residenssit],nav button.tk-kilpailut,nav button.tk-professuurit{border-color:var(--k);color:var(--k);font-weight:600}
-nav button.tk-residenssit .n,nav button.tk-kilpailut .n,nav button.tk-professuurit .n{background:var(--k);color:#fff}
-nav button.tk-residenssit[aria-pressed=true],nav button.tk-kilpailut[aria-pressed=true],nav button.tk-professuurit[aria-pressed=true]{background:var(--k);border-color:var(--k);color:#fff}
-nav button.tk-residenssit[aria-pressed=true] .n,nav button.tk-kilpailut[aria-pressed=true] .n,nav button.tk-professuurit[aria-pressed=true] .n{background:#fff;color:var(--k)}
+nav button.tk-top5{--k:#e5484d}nav button.tk-residenssit{--k:#2fbf9b}nav button.tk-kilpailut{--k:#8c6cff}nav button.tk-professuurit{--k:#4f8cff}
+nav button.tk-top5,nav button.tk-residenssit,nav button.tk-kilpailut,nav button.tk-professuurit{border-color:var(--k);color:var(--k);font-weight:600}
+nav button.tk-top5 .n,nav button.tk-residenssit .n,nav button.tk-kilpailut .n,nav button.tk-professuurit .n{background:var(--k);color:#fff}
+nav button.tk-top5[aria-pressed=true],nav button.tk-residenssit[aria-pressed=true],nav button.tk-kilpailut[aria-pressed=true],nav button.tk-professuurit[aria-pressed=true]{background:var(--k);border-color:var(--k);color:#fff}
+nav button.tk-top5[aria-pressed=true] .n,nav button.tk-residenssit[aria-pressed=true] .n,nav button.tk-kilpailut[aria-pressed=true] .n,nav button.tk-professuurit[aria-pressed=true] .n{background:#fff;color:var(--k)}
 @media (max-width:700px){
-.tl .row::before{display:none}
+.tl .row::before,.tl>.wk::before{display:none}
  .tl{padding-left:0}.tl::before{display:none}
  .date{position:static;width:auto;text-align:left;margin:0 0 8px}
  .bub{flex-direction:row;width:auto;height:auto;border-radius:999px;padding:4px 14px;gap:8px}
@@ -200,7 +201,7 @@ function fold(key,title,sub,xs){const k=cur+":"+key,o=FO[k]||xs.some(i=>i.id===o
 function render(){tabs();if(cur==="tilastot"){stats();return}const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999",s=(p,q)=>dk(p)<dk(q)?-1:1;
 const all=xs.filter(i=>!gone(i)).sort(s),act=all.filter(i=>!later(cur,i)),lat=all.filter(i=>later(cur,i)),rest=xs.filter(gone).sort(s);
 const wl=i=>{const d=pd(i.deadline);return d?`Viikko ${week(d)} · ${KK[d.getMonth()]}`:"Jatkuva haku"},wc={};for(const i of act)wc[wl(i)]=(wc[wl(i)]||0)+1;
-const td=new Date();let h=act.length?`<div class="today">Tänään · ${VK[td.getDay()]} ${td.getDate()}.${td.getMonth()+1}.</div>`:"",lw="";for(const i of act){const w=wl(i);if(w!==lw){h+=`<div class="wk">${w}<span class="wkc">${wc[w]} ${wc[w]==1?"haku":"hakua"}</span></div>`;lw=w}h+=card(i)}
+const td=new Date();let h=act.length?`<div class="today">Tänään · ${VK[td.getDay()]} ${td.getDate()}.${td.getMonth()+1}.</div>`:"",lw="";for(const i of act){const w=wl(i);if(w!==lw){const dn=pd(i.deadline);h+=`<div class="wk" style="--c:${col(dn?daysTo(dn):null)}">${w}<span class="wkc">${wc[w]} ${wc[w]==1?"haku":"hakua"}</span></div>`;lw=w}h+=card(i)}
 if(lat.length)h+=fold("later","Myöhemmin","Takaraja yli 30 päivän päästä",lat);
 if(rest.length)h+=fold("rest","Tehdyt, tarpeettomat ja menneet","Ei toimenpiteitä",rest);
 document.getElementById("list").innerHTML=xs.length?`<div class="tl">${h}</div>`:'<p class="empty">Ei kohteita tällä hetkellä ☀️</p>'}
