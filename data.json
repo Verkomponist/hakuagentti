@@ -4514,7 +4514,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://orpheusinstituut.be/en/news/the-transformative-nature-of-playing-with",
         "pisteet": 7,
@@ -4543,7 +4543,9 @@
             "Kelpoisuus",
             "Abstrakti enint. 300 sanaa + bio 150 sanaa Airtable-lomakkeella. Formaatit: esitelmä 20 min, lecture-performance 30 min, taiteellinen demonstraatio, work in progress. Säveltäjät mainittu kohderyhmänä. Päätökset 4.1.2027."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:22:50Z"
       },
       {
         "id": "am-journal-liminal-vocality",
@@ -4552,7 +4554,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://fmkjournals.fmk.edu.rs/index.php/AM/announcement/view/23",
         "pisteet": 7,
@@ -4581,7 +4583,9 @@
             "Kelpoisuus",
             "Kokonainen artikkeli lehden ohjeiden mukaan 30.4.2027 mennessä; erillistä abstraktivaihetta ei mainita."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:22:50Z"
       },
       {
         "id": "forum-plus-solidarity",
