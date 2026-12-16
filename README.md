@@ -2,6 +2,8 @@
 
 Sivu: https://verkomponist.github.io/hakuagentti/
 
+Ennen jokaista hakua lue ja noudata tiedostoa `HAKUOHJE.md`.
+
 Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jälkeen `python3 build_ics.py` ennen committia (luo kansion `ics/` kalenteritiedostot "Lisää kalenteriin" -napeille). Muoto:
 
 ```

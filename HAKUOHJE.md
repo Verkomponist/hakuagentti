@@ -1,0 +1,49 @@
+# Hakuohje (pakollinen kaikille hakuajoille)
+
+Tämä ohje täydentää hakuagentin sääntöjä. Lue se ennen jokaista hakua ja noudata sitä. Testiajo 16.12.2026 löysi alle kymmenesosan siitä, mitä Musen agentti löysi, koska hakuja oli liian vähän ja ne olivat liian yleisiä. Alla olevat kohdat korjaavat sen.
+
+## 1. Aikaikkuna kuukausi kerrallaan
+
+Ikkuna alkaa tästä päivästä ja päättyy 8 viikon päähän. Hae jokaiselle ikkunaan osuvalle kuukaudelle erikseen, myös kuluvalle kuukaudelle (esim. "deadline December 2026", "Bewerbungsschluss Dezember 2026", "hakuaika joulukuu"). Pelkkä "ensi kuu" -haku jättää lähimmät, kiireellisimmät haut löytymättä.
+
+## 2. Kokoojasivut käydään läpi järjestelmällisesti
+
+Kokoojasivuja käytetään löytämiseen (tiedot tarkistetaan aina virallisesta lähteestä). Avaa listaussivut WebFetchillä ja käy ne läpi, älä tyydy hakutuloksen katkelmaan.
+
+Residenssit ja apurahat:
+- resartis.org/open-calls, transartists.org, on-the-move.org/news, callopen.art (myös /open-calls/medium/soundart), artconnect.com, xhbt.org/open-calls, e-flux.com/announcements, artistcommunities.org/directory/open-calls, kunst-stipendium.de/stipendien/disziplin/musik, ulysses-platform.eu/opportunities, opencall.guru
+- Suomi: composers.fi (Suomen Säveltäjät: matka-avustukset, sävellyskonserttituet, Madetoja-säätiö, tapahtumat), artists.fi, taike.fi, skr.fi (myös liikkuvuusapurahat, joita haetaan ympäri vuoden), koneensaatio.fi, kordelin.fi, wihurinrahasto.fi, villakaro.org, Suomen residenssit (Arteles, KUCKU, Kökar, Saari, HIAP)
+- Pohjoismaat ja EU: nkk.org (Nordic Culture Point: liikkuvuus- ja verkostotuet), Culture Moves Europe (goethe.de), Creative Europe
+- Saksa: initiative-musik.de, musikfonds.de, berlin.de/sen/kultur (antragsfristen), Kulturstiftung des Bundes, osavaltioiden ja kaupunkien portaalit, miz.org, komponist-innenverband.de/ausschreibungen, Kulturakademie Tarabya, Villa Aurora, Auslandsstipendien
+
+Professuurit:
+- academicjobs.fandom.com/wiki/Music_Studies_2026-2027 (päivitä vuosi), wissenschaftsstellen.de, akademische-jobs.de, academics.de (Zeit), jobs.ac.uk, jobs.chronicle.com, higheredjobs.com, musicalchairs.info/teaching-jobs, aec-music.eu (vacancies), musikforschung.de/stellenangebote, kupf.at/kulturjobs
+- Pohjoismaiset akatemiat suoraan: Uniarts Helsinki, KMH, NMH, Göteborg, Malmö, DKDM, RAMA, Grieg-akademiet, Sibelius-Akatemia
+- Saksankieliset Musikhochschulen suoraan (Stellenangebote-sivut)
+
+Kilpailut:
+- musicalchairs.info/composer/competitions, composers.fi (tapahtumat, kilpailut), komponist-innenverband.de/ausschreibungen, ulysses-platform.eu, cmccanada.org (opportunities), waldenschool.org (competitions), grantgigs.music, newmusicusa.org, composersite.com, prxludes.net/opportunities
+
+## 3. Kielet
+
+Hae vähintään suomeksi, ruotsiksi, saksaksi ja englanniksi. Lisää ranska, espanja/katalaani ja italia kilpailuihin ja residensseihin (esim. "concours de composition 2027", "premio de composición 2027", "concorso di composizione 2027", "appel à candidatures résidence 2027").
+
+## 4. Syvyys
+
+- Tavoite: residenssit ja apurahat vähintään 30 kohdetta, kilpailut vähintään 15, professuurit kaikki löytyvät.
+- Jatka hakemista, kunnes kaksi peräkkäistä uutta hakua tai lähdettä ei tuo uusia kohteita.
+- Käy kokoojasivuilla seuraavatkin sivut (pagination), älä vain ensimmäistä.
+
+## 5. Mitä otetaan mukaan
+
+- Maksulliset residenssit mukaan; maksu kirjataan Raha-kenttään.
+- Pelkkää tilaa tarjoavat residenssit (ei stipendiä) mukaan.
+- Yhdysvaltain professuurit kuuluvat Professuurit-listalle (vain Top 5 jättää ne pois).
+- Kuoro-, laulu-, puhallin- ja soolokilpailut mukaan; laulunkirjoituskilpailut pois.
+- Rajausehto (asuinpaikka, kansalaisuus, ikä) suljetaan pois vain, jos se selvästi sulkee Miikan ulos. Saksassa asuvaa koskevat rajoitukset (esim. DAAD Artists-in-Berlin, Humboldt) mainitaan.
+
+## 6. Tarkistus
+
+- Avaa jokaisen kohteen virallinen sivu. Älä kirjoita "ei mainittu" maksusta, palkinnosta tai palkasta lukematta sivua.
+- Linkki on virallinen sivu, ei kokoojasivu eikä uudelleenohjauslinkki.
+- Älä lisää samaa hakua kahdesti (yhdistä saman haun eri lähteet yhdeksi kohteeksi).
