@@ -2,6 +2,10 @@
 
 Tämä ohje täydentää hakuagentin sääntöjä. Lue se ennen jokaista hakua ja noudata sitä. Testiajo 16.12.2026 löysi alle kymmenesosan siitä, mitä Musen agentti löysi, koska hakuja oli liian vähän ja ne olivat liian yleisiä. Alla olevat kohdat korjaavat sen.
 
+## −1. Ensin: Miikan lähettämät merkinnät (vain ajo 1/5 Residenssit ja apurahat, sekä kun Miika sanoo ”hae merkinnät”)
+
+Ennen hakua aja `python3 apply_marks.py`. Se kirjaa avoimet `merkinnat`-issuet data.json-tiedostoon ja tulostaa issuenumerot. Jos numeroita tuli, aja `python3 build_ics.py`, commitoi ja pushaa, ja aja sitten `python3 apply_marks.py --close <numerot>`. Jos gh api ei toimi, lue issuet osoitteesta https://github.com/Verkomponist/hakuagentti/issues?q=label%3Amerkinnat+is%3Aopen ja kirjaa JSON-lohkon kentät (merkinta, merkitty, kalenterissa) käsin.
+
 ## 0. Ensisijaiset lähteet (tarkistetaan joka ajossa)
 
 Nämä kaksi lähdettä käydään läpi ensimmäisinä ja kokonaan, jokaisessa ajossa:
