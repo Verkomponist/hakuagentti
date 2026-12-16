@@ -15,17 +15,23 @@ d = json.load(open("data.json"))
 idx = {}
 for xs in d["lists"].values():
     for i in xs: idx.setdefault(i["id"], []).append(i)
-done = []
+done, recs = [], []
 for iss in sorted(issues, key=lambda x: x["number"]):
     m = re.search(r"```json\s*(.*?)```", iss.get("body") or "", re.S)
     if not m: continue
-    for r in json.loads(m.group(1)):
-        for i in idx.get(r.get("id"), []):
-            if "merkinta" in r:
-                i["merkinta"] = r["merkinta"]
-                if r["merkinta"] in ("Tehty", "Tarpeeton"): i["merkitty"] = r.get("merkitty") or i.get("merkitty")
-                else: i.pop("merkitty", None)
-            if "kalenterissa" in r: i["kalenterissa"] = bool(r["kalenterissa"])
+    try: rows = json.loads(m.group(1))
+    except Exception: continue
+    for k, r in enumerate(rows): recs.append((r.get("aika") or "", iss["number"], k, r))
     done.append(iss["number"])
+for _, _, _, r in sorted(recs):
+    t = r.get("aika") or ""
+    for i in idx.get(r.get("id"), []):
+        if t and i.get("muutettu", "") > t: continue  # uudempi tieto jo kirjattu
+        if "merkinta" in r:
+            i["merkinta"] = r["merkinta"]
+            if r["merkinta"] in ("Tehty", "Tarpeeton"): i["merkitty"] = r.get("merkitty") or i.get("merkitty") or t[:10]
+            else: i.pop("merkitty", None)
+        if "kalenterissa" in r: i["kalenterissa"] = bool(r["kalenterissa"])
+        if t: i["muutettu"] = t
 json.dump(d, open("data.json", "w"), ensure_ascii=False, indent=2)
 print(" ".join(map(str, done)))

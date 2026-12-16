@@ -83,7 +83,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": true,
         "linkki": "https://composers.fi/tapahtuma/19048/",
         "tiedot": [
@@ -192,7 +192,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://callopen.art/open-calls/f5bacf1e-de7a-431d-b9ba-96158eeb90c6",
         "tiedot": [
@@ -208,8 +208,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "hub-feenix",
@@ -218,7 +217,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://resartis.org/open-call/hub-feenix-artist-residency-2026-27/",
         "tiedot": [
@@ -322,7 +321,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": true,
         "linkki": "https://www.berliner-kuenstlerprogramm.de/en/application/",
         "tiedot": [
@@ -338,8 +337,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "kylemore-music-residency",
@@ -374,7 +372,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://opencall.guru/en/opencalls/623f35c7-593b-4989-8bff-be85b43ee45a",
         "tiedot": [
@@ -400,7 +398,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": true,
         "linkki": "https://tally.so/r/MeZ75k",
         "tiedot": [
@@ -484,7 +482,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://apply.villakaro.org/apply/pm-sv",
         "tiedot": [
@@ -514,7 +512,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://yaddo.org/apply/",
         "tiedot": [
@@ -534,8 +532,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "kulturakademie-tarabya",
@@ -834,7 +831,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://exploratorium-berlin.de/en/aktuelles/open-call-monday-residency-at-exploratorium-27/",
         "tiedot": [
@@ -854,7 +851,8 @@
             "Kelpoisuus",
             "Musen päivä oli väärä: haku päättyi 15.6.2026."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-15"
       },
       {
         "id": "bek-studio-residencies",
@@ -921,7 +919,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.arteles.fi/back_to_basics_residency.html",
         "tiedot": [
@@ -941,7 +939,8 @@
             "Kelpoisuus",
             "Tarkistettu: DL 7.1.2027. Ikä vähintään 23."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-15"
       },
       {
         "id": "initiative-musik-kunstler-innenforderung",
@@ -1444,7 +1443,7 @@
         "mennyt": false,
         "uusi": false,
         "merkinta": "",
-        "kalenterissa": false,
+        "kalenterissa": true,
         "linkki": "https://ucrossfoundation.submittable.com/",
         "tiedot": [
           [
@@ -1936,7 +1935,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": false,
-        "merkinta": "Tärkeä",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://allianceofacademies.eu/open-calls/",
         "tiedot": [
@@ -2197,7 +2196,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tärkeä",
+        "merkinta": "",
         "kalenterissa": true,
         "linkki": "https://apply.villakaro.org/apply/general",
         "tiedot": [
@@ -2228,7 +2227,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.towson.edu/provost/prospective/openpositions.html",
         "tiedot": [
@@ -2244,8 +2243,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "assistant-professor-of-composition-ut-austin",
@@ -2254,7 +2252,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://faculty.utexas.edu/career/192814",
         "tiedot": [
@@ -2280,7 +2278,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://cfopitt.taleo.net/careersection/pitt_faculty_external/jobdetail.ftl?job=26006857",
         "tiedot": [
@@ -2296,8 +2294,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "assistant-professor-of-experimental-music-digital-media-lsu",
@@ -2306,7 +2303,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://lsu.wd1.myworkdayjobs.com/en-US/LSU/job/0102-Music-School-Building/Assistant-Professor-of-Experimental-Music---Digital-Media_R00122220-1",
         "tiedot": [
@@ -2322,8 +2319,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "assistant-professor-of-music-technology-and-composition-uncs",
@@ -2332,7 +2328,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://employment.uncsa.edu/postings/11028",
         "tiedot": [
@@ -2348,8 +2344,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "open-rank-faculty-music-for-new-media-peabody",
@@ -2358,7 +2353,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://jobs.chronicle.com/job/38046138/open-rank-faculty-music-for-new-media/",
         "tiedot": [
@@ -2374,8 +2369,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "adjunct-instructor-pooli-cincinnati",
@@ -2384,7 +2378,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.academicjobs.com/university-jobs/adjunct-instructor-composition-musicology-and-theory-college-conservatory-of-music-cincinnati-ohio/924782",
         "tiedot": [
@@ -2404,8 +2398,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "professur-fur-jazz-komposition-und-arrangement-muk",
@@ -2414,7 +2407,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://muk.ac.at/fileadmin/mediafiles/documents/Stellenangebote/Ausschreibung_Jazz-Komposition.pdf",
         "tiedot": [
@@ -2444,7 +2437,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.nus.edu.sg/careers/",
         "tiedot": [
@@ -2464,8 +2457,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "open-rank-professor-program-director-songwriting-nyu",
@@ -2474,7 +2466,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://apply.interfolio.com/197848",
         "tiedot": [
@@ -2504,7 +2496,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.kuleuven.be/personeel/jobsite/jobs/60690514?lang=en",
         "tiedot": [
@@ -2621,7 +2613,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.aus.edu/node/133431",
         "tiedot": [
@@ -2651,7 +2643,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.jmu.edu/arts/about/cvpa-jobs.shtml",
         "tiedot": [
@@ -2671,8 +2663,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "full-time-faculty-game-and-interactive-media-scoring-berklee",
@@ -2681,7 +2672,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": true,
         "linkki": "https://berklee.wd1.myworkdayjobs.com/en-US/BerkleeCareers/job/Full-time-Faculty--Game-and-Interactive-Media-Scoring--GAIMS-_R0011793-1",
         "tiedot": [
@@ -2707,7 +2698,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.timeshighereducation.com/unijobs/listing/416263/professor-associate-professor-assistant-professor-faculty-of-innovation-and-design",
         "tiedot": [
@@ -2733,7 +2724,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://fuchsjobs.de/de-de/job/stellenangebote--professur-fur-komposition-w3-saarbrucken-hochschule-fur-musik-saar-saarbrucken-939a62",
         "tiedot": [
@@ -2749,8 +2740,7 @@
             "Kelpoisuus",
             "deadline ja virallinen ilmoitus vahvistamatta. Ei deadlinea. Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "slee-professor-of-music-buffalo",
@@ -2759,7 +2749,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.ubjobs.buffalo.edu/postings/65541",
         "tiedot": [
@@ -2775,8 +2765,7 @@
             "Kelpoisuus",
             "Ei deadlinea. Lähde: Musen lista."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       }
     ],
     "kilpailut": [
@@ -2891,7 +2880,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://accademiaricci.uniud.it",
         "tiedot": [
@@ -2907,8 +2896,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "ica-composition-competitions",
@@ -2917,7 +2905,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://clarinet.org/competitions/composition-competition/",
         "tiedot": [
@@ -2933,8 +2921,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "portus-apostoli-2026",
@@ -2976,7 +2963,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": true,
         "linkki": "https://composers.fi/tapahtuma/19048/",
         "tiedot": [
@@ -3009,7 +2996,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://adicc.admaf.org/",
         "tiedot": [
@@ -3025,8 +3012,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "institute-for-choral-creativity",
@@ -3035,7 +3021,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.choralfoundation.org/programs/choral-creativity",
         "tiedot": [
@@ -3051,8 +3037,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "premis-castellitx",
@@ -3061,7 +3046,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.grantgigs.music/opportunity/premis-castellitx-2027-13e-premi-musical-de-composicions-per-a-banda-de-musica",
         "tiedot": [
@@ -3077,8 +3062,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "simc-call-for-scores",
@@ -3087,7 +3071,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://ulysses-platform.eu/opportunity/call-scores-2027-solo-double-bass",
         "tiedot": [
@@ -3103,8 +3087,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "allmanna-sangen-anders-wall-2027",
@@ -3196,7 +3179,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.schulhoffcompetition.com/terms-and-conditions/",
         "tiedot": [
@@ -3212,8 +3195,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "iannis-xenakis-electronic-music",
@@ -3222,7 +3204,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://xenakis.web.auth.gr/rules/",
         "tiedot": [
@@ -3238,8 +3220,7 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "ospabanrisul-award",
@@ -3273,7 +3254,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tehty",
+        "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://lowellchamberorchestra.org/2027-call-for-scores",
         "tiedot": [
@@ -3297,8 +3278,7 @@
             "Kelpoisuus",
             "Kaikki kansallisuudet ja iät. Alkuperäinen aika 3.1. klo 23.59 (UTC−5)."
           ]
-        ],
-        "merkitty": "2026-12-15"
+        ]
       },
       {
         "id": "ravinia-bridges",

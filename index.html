@@ -65,7 +65,8 @@ main{max-width:1100px;margin:auto;padding:10px 24px 60px;position:relative}
 .acts .dn{border-color:var(--mint);color:#178a6d}
 .acts .dn.on{background:var(--mint);color:#fff}
 .stats{display:grid;gap:18px}
-.send p{margin:6px 0 14px;color:var(--mute)}.send .hint{margin:10px 0 0;font-size:13px}.send button{font:600 16px Inter,system-ui,sans-serif;color:#fff;border:0;border-radius:99px;padding:13px 22px;cursor:pointer;background:linear-gradient(120deg,#2fbf9b,#1f9e80);box-shadow:0 10px 22px -10px rgba(31,158,128,.7)}.send button:hover{transform:translateY(-1px)}
+.send p{margin:6px 0 14px;color:var(--mute)}.send .hint{margin:10px 0 0;font-size:13px}.send details{margin-top:12px}.steps{margin:10px 0 14px;padding-left:20px;line-height:1.6}.tokrow{display:flex;gap:10px;flex-wrap:wrap}.tokrow input{flex:1;min-width:200px;font:15px Inter,system-ui,sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px}.send .ghost{background:#fff!important;color:var(--ink)!important;border:1.5px solid var(--line)!important;box-shadow:none!important}
+.send button{font:600 16px Inter,system-ui,sans-serif;color:#fff;border:0;border-radius:99px;padding:13px 22px;cursor:pointer;background:linear-gradient(120deg,#2fbf9b,#1f9e80);box-shadow:0 10px 22px -10px rgba(31,158,128,.7)}.send button:hover{transform:translateY(-1px)}
 .trend svg{width:100%;height:auto;display:block;margin-top:6px;font:12px Inter,system-ui,sans-serif;fill:#7a6f86}.trend .lb{font-weight:700;font-size:13px}
 .sbox{background:#fff;border-radius:22px;padding:22px 26px;box-shadow:0 10px 30px -12px rgba(43,35,64,.18)}
 .sbox h2{font:700 22px Fraunces,Georgia,serif;margin:0 0 12px}
@@ -135,14 +136,20 @@ const SUB=["Maa ja kaupunki","Rahoittaja","Tyyppi","Lista"];
 const VK=["su","ma","ti","ke","to","pe","la"],KK=["tammikuu","helmikuu","maaliskuu","huhtikuu","toukokuu","kesäkuu","heinäkuu","elokuu","syyskuu","lokakuu","marraskuu","joulukuu"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let D={lists:{}},cur=(location.hash.slice(1)||"top5"),M={},C={},open=null;
-let MD={};
-try{M=JSON.parse(localStorage.getItem("hk-marks")||"{}");C=JSON.parse(localStorage.getItem("hk-cal")||"{}");MD=JSON.parse(localStorage.getItem("hk-markdates")||"{}")}catch(e){}
-const save=()=>{try{localStorage.setItem("hk-marks",JSON.stringify(M));localStorage.setItem("hk-cal",JSON.stringify(C));localStorage.setItem("hk-markdates",JSON.stringify(MD))}catch(e){}};
+let MD={},LT={},CT={},Q=[],R={},TOK="",SYNC={last:null,err:""};
+const LS_=k=>{try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}};
+M=LS_("hk-marks")||{};C=LS_("hk-cal")||{};MD=LS_("hk-markdates")||{};LT=LS_("hk-marktimes")||{};CT=LS_("hk-caltimes")||{};Q=LS_("hk-queue")||[];try{TOK=localStorage.getItem("hk-token")||""}catch(e){}
+const save=()=>{try{for(const [k,v] of [["hk-marks",M],["hk-cal",C],["hk-markdates",MD],["hk-marktimes",LT],["hk-caltimes",CT],["hk-queue",Q]])localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const isoD=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const ALKU="2026-12-14",VANHA="2026-12-15";
 const orig={},origD={};
-const mark=i=>M[i.id]??i.merkinta??"";
-const cal=i=>C[i.id]??i.kalenterissa;
+const LEG="2026-12-15T12:00:00Z";
+function effM(i){let best={v:i.merkinta||"",d:i.merkitty||null,t:i.muutettu||""};const r=R[i.id];if(r&&r.m!==undefined&&r.mt>best.t)best={v:r.m,d:r.md||null,t:r.mt};
+ if(M[i.id]!==undefined){const t=LT[i.id]||LEG;if(t>best.t)best={v:M[i.id],d:MD[i.id]||null,t}}return best}
+function effC(i){let best={v:!!i.kalenterissa,t:i.muutettu||""};const r=R[i.id];if(r&&r.c!==undefined&&r.ct>best.t)best={v:r.c,t:r.ct};
+ if(C[i.id]!==undefined){const t=CT[i.id]||LEG;if(t>best.t)best={v:!!C[i.id],t}}return best.v}
+const mark=i=>effM(i).v;
+const cal=i=>effC(i);
 const pd=s=>{if(!s)return null;const d=new Date(s.length>10?s:s+"T23:59");return isNaN(d)?null:d};
 const dstr=d=>`${d.getDate()}.${d.getMonth()+1}.${d.getFullYear()}`;
 const tiedot=i=>Object.fromEntries((i.tiedot||[]).map(([a,b])=>[a,b]));
@@ -183,7 +190,7 @@ let h="",lw="";for(const i of act){const d=pd(i.deadline);const w=d?`Viikko ${we
 if(lat.length)h+=fold("later","Myöhemmin","Takaraja yli 30 päivän päästä",lat);
 if(rest.length)h+=fold("rest","Tehdyt, tarpeettomat ja menneet","Ei toimenpiteitä",rest);
 document.getElementById("list").innerHTML=xs.length?`<div class="tl">${h}</div>`:'<p class="empty">Ei kohteita tällä hetkellä ☀️</p>'}
-function markDate(i){const m=mark(i);if(m!=="Tehty"&&m!=="Tarpeeton")return null;if(M[i.id]!==undefined&&M[i.id]!==(orig[i.id]||""))return MD[i.id]||VANHA;return MD[i.id]||origD[i.id]||VANHA}
+function markDate(i){const e=effM(i);if(e.v!=="Tehty"&&e.v!=="Tarpeeton")return null;return e.d||VANHA}
 function niceMax(v){const raw=Math.max(v,4)/4,p=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/p,st=(f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p;return 4*Math.max(1,Math.round(st))}
 function trend(all){
 const start=new Date(ALKU+"T12:00"),today=new Date();today.setHours(12,0,0,0);
@@ -205,14 +212,34 @@ return`<section class="sbox trend"><h2>Merkinnät ajan myötä <span style="font
 <path d="${path(A)}" fill="none" stroke="#2fbf9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="${X(n)}" cy="${Y(B[n])}" r="4" fill="#8c7fa3"/><circle cx="${X(n)}" cy="${Y(A[n])}" r="4" fill="#2fbf9b"/>
 <text class="lb" x="${X(n)+10}" y="${ly1+4}" fill="#8c7fa3">Tarpeeton ${B[n]}</text><text class="lb" x="${X(n)+10}" y="${ly2+4}" fill="#1f9e80">Tehty ${A[n]}</text>${xl}</svg></section>`}
-function sendMarks(){const ids=new Set([...Object.keys(M),...Object.keys(C)]);const rows=[];
-const byId={};for(const k in D.lists)for(const i of D.lists[k])byId[i.id]=i;
-for(const id of ids){const i=byId[id];if(!i)continue;const m=M[id]!==undefined?M[id]:(orig[id]||"");const mo=m!==(orig[id]||""),co=C[id]!==undefined&&!!C[id]!==!!i.kalenterissa;if(!mo&&!co)continue;
-const r={id,merkinta:m};if(m==="Tehty"||m==="Tarpeeton")r.merkitty=MD[id]||VANHA;if(C[id]!==undefined)r.kalenterissa=!!C[id];rows.push(r)}
-if(!rows.length){alert("Tällä laitteella ei ole uusia merkintöjä lähetettäväksi.");return}
-const body="Sivulta lähetetyt merkinnät ("+rows.length+" kpl). Claude kirjaa nämä data.json-tiedostoon ja sulkee issuen.\n\n```json\n"+JSON.stringify(rows,null,1)+"\n```";
-const u="https://github.com/Verkomponist/hakuagentti/issues/new?labels=merkinnat&title="+encodeURIComponent("Merkinnät "+isoD(new Date())+" ("+rows.length+")")+"&body="+encodeURIComponent(body);
-window.open(u,"_blank","noopener")}
+const API="https://api.github.com/repos/Verkomponist/hakuagentti";
+const byId=id=>{for(const k in D.lists)for(const i of D.lists[k])if(i.id===id)return i;return null};
+const hdr=()=>{const h={"Accept":"application/vnd.github+json"};if(TOK)h.Authorization="Bearer "+TOK;return h};
+let FT=null,FLY=null;
+function queueFlush(){clearTimeout(FT);FT=setTimeout(()=>flush(),2500)}
+function flush(beacon){if(!TOK||!Q.length)return Promise.resolve();if(FLY)return FLY;const rows=Q.slice();
+ const body={title:"Merkinnät "+isoD(new Date())+" ("+rows.length+")",labels:["merkinnat"],body:"Sivulta automaattisesti lähetetyt merkinnät. Claude kirjaa nämä data.json-tiedostoon ja sulkee issuen.\n\n```json\n"+JSON.stringify(rows,null,1)+"\n```"};
+ FLY=fetch(API+"/issues",{method:"POST",headers:{...hdr(),"Content-Type":"application/json"},body:JSON.stringify(body),keepalive:!!beacon}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);
+  Q=Q.slice(rows.length);save();for(const x of rows)addR(x);SYNC.err=""}).catch(e=>{SYNC.err="Lähetys epäonnistui ("+e.message+"). Tarkista avain."}).finally(()=>{FLY=null;if(cur==="tilastot")render()});return FLY}
+function addR(x){const r=R[x.id]||(R[x.id]={});if(x.merkinta!==undefined&&(!r.mt||x.aika>r.mt)){r.m=x.merkinta;r.md=x.merkitty||null;r.mt=x.aika}if(x.kalenterissa!==undefined&&(!r.ct||x.aika>r.ct)){r.c=!!x.kalenterissa;r.ct=x.aika}}
+function pull(){return fetch(API+"/issues?state=open&labels=merkinnat&per_page=100&t="+Date.now(),{headers:hdr(),cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(xs=>{const nr={};R=nr;
+ for(const is of xs.sort((a,b)=>a.number-b.number)){const m=/```json\s*([\s\S]*?)```/.exec(is.body||"");if(!m)continue;try{for(const x of JSON.parse(m[1]))if(x&&x.id&&x.aika)addR(x)}catch(e){}}})}
+function sync(){return flush().then(()=>Promise.all([fetch("data.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(setData),pull()])).then(()=>{SYNC.last=new Date();if(!TOK||!Q.length)SYNC.err=SYNC.err&&TOK?SYNC.err:""}).catch(e=>{SYNC.err="Synkronointi epäonnistui ("+e.message+")."}).finally(render)}
+function syncBox(){const st=TOK?'<b style="color:#1f9e80">Avain asetettu tälle laitteelle ✓</b>':'<b style="color:#e0533f">Tällä laitteella ei ole avainta – merkinnät eivät vielä siirry muille laitteille.</b>';
+ const q=Q.length?`<p>${Q.length} merkintää odottaa lähetystä.</p>`:"";const l=SYNC.last?`<p>Synkronoitu klo ${SYNC.last.toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"})}.</p>`:"";const er=SYNC.err?`<p style="color:#e0533f">${esc(SYNC.err)}</p>`:"";
+ return`<section class="sbox send"><h2>Synkronointi laitteiden välillä</h2><p>${st}</p>${q}${l}${er}
+ <details ${TOK?"":"open"}><summary>${TOK?"Vaihda tai poista avain":"Aseta avain (kerran tälle laitteelle)"}</summary>
+ <ol class="steps"><li>Avaa <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHubin avainsivu ↗</a> (Fine-grained token).</li>
+ <li><b>Token name</b>: esim. <i>hakuagentti-puhelin</i>. <b>Expiration</b>: 1 vuosi.</li>
+ <li><b>Repository access</b>: <i>Only select repositories</i> → <i>Verkomponist/hakuagentti</i>.</li>
+ <li><b>Permissions → Repository permissions → Issues</b>: <i>Read and write</i>. Älä anna muita oikeuksia.</li>
+ <li>Paina <b>Generate token</b>, kopioi avain ja liitä se alle. Älä liitä sitä Claude-keskusteluun.</li></ol>
+ <div class="tokrow"><input id="tokin" type="password" autocomplete="off" placeholder="github_pat_…"><button type="button" id="toksave">Tallenna</button>${TOK?'<button type="button" id="tokdel" class="ghost">Poista avain</button>':""}</div></details></section>`}
+function bindSync(){const sv=document.getElementById("toksave"),dl=document.getElementById("tokdel");
+ if(sv)sv.onclick=()=>{const v=document.getElementById("tokin").value.trim();if(!v)return;fetch(API,{headers:{"Accept":"application/vnd.github+json",Authorization:"Bearer "+v}}).then(r=>{if(!r.ok)throw 0;TOK=v;try{localStorage.setItem("hk-token",v)}catch(e){};SYNC.err="";
+  const ids=new Set([...Object.keys(M),...Object.keys(C)]);for(const id of ids){const it=byId(id);if(!it)continue;if(M[id]!==undefined&&M[id]!==(it.merkinta||"")&&!Q.some(x=>x.id===id&&x.merkinta!==undefined)){const rec={id,merkinta:M[id],aika:LT[id]||LEG};if(MD[id])rec.merkitty=MD[id];else if(M[id]==="Tehty"||M[id]==="Tarpeeton")rec.merkitty=VANHA;Q.push(rec)}
+   if(C[id]!==undefined&&!!C[id]!==!!it.kalenterissa&&!Q.some(x=>x.id===id&&x.kalenterissa!==undefined))Q.push({id,kalenterissa:!!C[id],aika:CT[id]||LEG})}save();return sync()}).catch(()=>{SYNC.err="Avain ei kelpaa tai siltä puuttuu pääsy repoon.";render()})};
+ if(dl)dl.onclick=()=>{TOK="";try{localStorage.removeItem("hk-token")}catch(e){};render()}}
 function stats(){
 const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["top5","Top 5"]];
 const seen=new Set(),all=[];for(const [k,n] of LS)for(const i of (D.lists[k]||[])){if(!seen.has(i.id)){seen.add(i.id);all.push([i,n])}}
@@ -220,13 +247,14 @@ const groups=[["Tärkeä","imp",x=>mark(x)==="Tärkeä"],["Tehty","dn",x=>mark(x
 const box=(title,items)=>{const chips=groups.map(([g,c,f])=>`<div class="chip ${c}"><b>${items.filter(([x])=>f(x)).length}</b><span>${g}</span></div>`).join("");
 const det=groups.slice(0,4).map(([g,c,f])=>{const l=items.filter(([x])=>f(x));return l.length?`<details><summary>${g} (${l.length})</summary><ul>${l.map(([x,n])=>`<li>${x.linkki?`<a href="${esc(x.linkki)}" target="_blank" rel="noopener">${esc(x.nimi)}</a>`:esc(x.nimi)} <span style="color:var(--mute)">· ${esc(n)}${x.deadline?" · "+dstr(pd(x.deadline)):""}</span></li>`).join("")}</ul></details>`:""}).join("");
 return`<section class="sbox"><h2>${title} <span style="font:500 15px Inter;color:var(--mute)">${items.length} kohdetta</span></h2><div class="chips">${chips}</div>${det}</section>`};
-document.getElementById("list").innerHTML=`<div class="stats">${trend(all)}${box("Kaikki listat",all)}${LS.slice(0,3).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}<section class="sbox send"><h2>Merkinnät kaikille laitteille</h2><p>Tällä laitteella klikatut merkinnät näkyvät vain täällä. Lähetä ne Claudelle, niin ne kirjataan yhteisiin tietoihin.</p><button type="button" id="sendm">Lähetä merkinnät Claudelle ↗</button><p class="hint">Avaa GitHubiin valmiin viestin – paina siellä <b>Create</b>.</p></section></div>`;document.getElementById("sendm").onclick=sendMarks}
-document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;open=null;history.replaceState(null,"","#"+cur);render();scrollTo(0,0)});
+document.getElementById("list").innerHTML=`<div class="stats">${trend(all)}${box("Kaikki listat",all)}${LS.slice(0,3).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}${syncBox()}</div>`;bindSync()}
+document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;open=null;history.replaceState(null,"","#"+cur);render();scrollTo(0,0);sync()});
 const L2=document.getElementById("list");
 L2.addEventListener("click",e=>{
- const c=e.target.closest("a[data-cal]");if(c){C[c.dataset.cal]=true;save();setTimeout(render,300);return}
+ const c=e.target.closest("a[data-cal]");if(c){const id=c.dataset.cal,t=new Date().toISOString();C[id]=true;CT[id]=t;Q.push({id,kalenterissa:true,aika:t});save();queueFlush();setTimeout(render,300);return}
  if(e.target.closest("a"))return;
- const b=e.target.closest("button[data-id]");if(b){const id=b.dataset.id;M[id]=(M[id]??orig[id]??"")===b.dataset.m?"":b.dataset.m;if(M[id]==="Tehty"||M[id]==="Tarpeeton")MD[id]=isoD(new Date());else delete MD[id];save();render();return}
+ const b=e.target.closest("button[data-id]");if(b){const id=b.dataset.id,it=byId(id),t=new Date().toISOString();const nv=(it?mark(it):"")===b.dataset.m?"":b.dataset.m;M[id]=nv;LT[id]=t;
+ const rec={id,merkinta:nv,aika:t};if(nv==="Tehty"||nv==="Tarpeeton"){MD[id]=isoD(new Date());rec.merkitty=MD[id]}else delete MD[id];Q.push(rec);save();queueFlush();render();return}
  if(e.target.closest("[data-close]")){open=null;render();return}
  const a=e.target.closest("article[data-open]");if(!a)return;const id=a.dataset.open;if(open===id)return;open=id;render();
  const el=L2.querySelector(`article[data-open="${CSS.escape(id)}"]`);if(el)setTimeout(()=>el.scrollIntoView({block:"nearest",behavior:"smooth"}),50)});
@@ -237,10 +265,13 @@ L2.addEventListener("click",e=>{const sm=e.target.closest("details[data-fold]>su
 L2.addEventListener("toggle",e=>{const f=e.target.closest&&e.target.closest("details[data-fold]");if(f&&e.target===f)FO[f.dataset.fold]=f.open},true);
 L2.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("article[data-open]")){e.preventDefault();e.target.click()}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&open){open=null;render()}});
-fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;for(const k in D.lists)for(const i of D.lists[k])orig[i.id]=i.merkinta||"";if(i.merkitty)origD[i.id]=i.merkitty;
+function setData(j){D=j;for(const k in D.lists)for(const i of D.lists[k]){orig[i.id]=i.merkinta||"";if(i.merkitty)origD[i.id]=i.merkitty}
+ const p=pd(j.paivitetty);document.getElementById("upd").textContent=p?"Päivitetty "+dstr(p)+" klo "+p.toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"}):"Ei vielä päivitetty"}
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{setData(j);
 if(!(D.lists[cur]||[]).length){const f=L.find(([k])=>(D.lists[k]||[]).length);if(f)cur=f[0]}
-const p=pd(j.paivitetty);document.getElementById("upd").textContent=p?"Päivitetty "+dstr(p)+" klo "+p.toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"}):"Ei vielä päivitetty";render()})
+render();sync()})
 .catch(()=>{document.getElementById("upd").textContent="Tietojen lataus epäonnistui. Päivitä sivu.";render()});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flush(true);else sync()});
 }
 </script>
 </body>

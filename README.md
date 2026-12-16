@@ -20,7 +20,7 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
         "mennyt": false,
         "uusi": true,                            // löydetty tällä viikolla
         "merkinta": "Tärkeä" | "Tarpeeton" | "Tehty" | "", // Miikan merkintä, älä muuta
-        "merkitty": "YYYY-MM-DD",   // päivä, jolloin Tehty/Tarpeeton merkittiin (Tilastot-kaavio); aseta kun Miika pyytää merkinnän, älä muuta muuten
+        "merkitty": "YYYY-MM-DD",   "muutettu": "ISO-aika",   // päivä, jolloin Tehty/Tarpeeton merkittiin (Tilastot-kaavio); aseta kun Miika pyytää merkinnän, älä muuta muuten
         "kalenterissa": false,                   // Miikan tieto, älä muuta
         "linkki": "https://virallinen.hakusivu",
         "tiedot": [["Maa ja kaupunki", "Berliini, Saksa"], ["Raha", "1 500 €/kk"]]
@@ -32,10 +32,12 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
 
 ## Sivulta lähetetyt merkinnät
 
-Tilastot-välilehden nappi ”Lähetä merkinnät Claudelle” avaa GitHub-issuen (label `merkinnat`), jossa on JSON-lohko: `[{id, merkinta, merkitty?, kalenterissa?}]`. Kirjaa ne näin:
+Sivu lähettää jokaisen merkinnän (Tärkeä, Tehty, Tarpeeton, Kalenterissa) automaattisesti GitHub-issueksi (label `merkinnat`), kun laitteelle on asetettu avain (Tilastot → Synkronointi). Issuen JSON-lohko: `[{id, merkinta?, merkitty?, kalenterissa?, aika}]`, `aika` = ISO-aikaleima. Sivu lukee avoimet merkintäissuet aina välilehteä vaihdettaessa, joten laitteet synkronoituvat heti. Viimeisin `aika` voittaa.
 
-1. `python3 apply_marks.py` – kirjaa avoimet merkintäissuet data.json-tiedostoon ja tulostaa issuenumerot.
+Kirjaa issuet pysyvästi data.json-tiedostoon (kenttä `muutettu` = viimeisimmän kirjatun merkinnän aika):
+
+1. `python3 apply_marks.py` – kirjaa avoimet merkintäissuet ja tulostaa issuenumerot.
 2. `python3 build_ics.py`, commit ja push.
-3. `python3 apply_marks.py --close <numerot>` – kommentoi ja sulkee issuet.
+3. `python3 apply_marks.py --close <numerot>` – kommentoi ja sulkee issuet (vasta pushin jälkeen).
 
 Ensimmäinen maanantaiajo (Residenssit ja apurahat) tekee tämän aina ennen hakua. Miikan merkintöjä ei muuteta muuten.
