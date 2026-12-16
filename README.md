@@ -19,7 +19,7 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
         "kiire": true,                           // listan kiireikkunan sisällä
         "mennyt": false,
         "uusi": true,                            // löydetty tällä viikolla
-        "merkinta": "Tärkeä" | "Tarpeeton" | "", // Miikan merkintä, älä muuta
+        "merkinta": "Tärkeä" | "Tarpeeton" | "Tehty" | "", // Miikan merkintä, älä muuta
         "kalenterissa": false,                   // Miikan tieto, älä muuta
         "linkki": "https://virallinen.hakusivu",
         "tiedot": [["Maa ja kaupunki", "Berliini, Saksa"], ["Raha", "1 500 €/kk"]]
