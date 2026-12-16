@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:tosc-santiago-2027@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 1.10. Transnational Opera Studies Conference – TOSC@Santiago
   2027
 DESCRIPTION:Deadline 1.10.2026\nTyyppi: Konferenssi\nPaikka ja aika: Sant
  iago\, Chile · 21.–23.7.2027\nAihe: Oopperatutkimus laajasti\, myös l
- ecture recital -muodot\nPisteet: 6/10 – aihe: ooppera +3\, alan johtava
-  konferenssi +3\, kaukana 0\nKelpoisuus: Haku päättyi 1.10.2026 – muk
- ana kalibrointia varten.\nhttps://www.musikforschung.de/call_for_papers/t
- ransnational-opera-studies-conference/
+ ecture recital -muodot\nPisteet: 8/10 – aihe: ooppera +5\, vain abstrak
+ ti +1\, alan johtava konferenssi +2\, Chile 0\nKelpoisuus: Haku päättyi
+  1.10.2026 – mukana kalibrointia varten.\nhttps://www.musikforschung.de
+ /call_for_papers/transnational-opera-studies-conference/
 URL:https://www.musikforschung.de/call_for_papers/transnational-opera-stu
  dies-conference/
 TRANSP:TRANSPARENT

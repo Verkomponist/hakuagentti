@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cms-2027-reykjavik@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 13.5. College Music Society 2027 International Conference
 DESCRIPTION:Deadline 13.5.2026\nTyyppi: Konferenssi\nPaikka ja aika: Reyk
  javík\, Islanti · 6.–12.6.2027\nAihe: Musiikin tekeminen\, esittämin
- en\, tutkimus ja opetus laajasti\nPisteet: 3/10 – Pohjoismaat +2\, laaj
- a aihe +1\, vaatii CMS-jäsenyyden 0\nKelpoisuus: Haku päättyi 13.5.202
- 6 – mukana kalibrointia varten.\nhttps://www.music.org/2027-intl-papers
- -and-demos.html
+ en\, tutkimus ja opetus laajasti\nPisteet: 3/10 – laaja aihe +1\, Pohjo
+ ismaat +2\, vaatii jäsenyyden 0\nKelpoisuus: Haku päättyi 13.5.2026 
+ – mukana kalibrointia varten.\nhttps://www.music.org/2027-intl-papers-a
+ nd-demos.html
 URL:https://www.music.org/2027-intl-papers-and-demos.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM

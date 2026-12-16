@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ncmm-2027-lisbon@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 15.12. NOVA Contemporary Music Meeting 2027: ”Displaced Soun
@@ -13,9 +13,9 @@ SUMMARY:DL 15.12. NOVA Contemporary Music Meeting 2027: ”Displaced Soun
 DESCRIPTION:Deadline 15.12.2026\nTyyppi: Konferenssi\nPaikka ja aika: Lis
  sabon/Mafra\, Portugali · 5.–7.5.2027\nAihe: Musiikki ja algoritmit\; 
  mm. graafinen ja kokeellinen notaatio\nPisteet: 8/10 – aihe: algoritmit
- /tekoäly +3\, graafinen notaatio +3\, Eurooppa +1\, keskikokoinen +1\nKe
- lpoisuus: Haku päättyi 15.12.2026 – mukana kalibrointia varten.\nhttp
- s://fabricadesites.fcsh.unl.pt/ncmm/call-for-papers-3/
+ /tekoäly ja graafinen notaatio +5\, vain abstrakti +1\, Eurooppa +1\, +1
+  koko\nKelpoisuus: Haku päättyi 15.12.2026 – mukana kalibrointia vart
+ en.\nhttps://fabricadesites.fcsh.unl.pt/ncmm/call-for-papers-3/
 URL:https://fabricadesites.fcsh.unl.pt/ncmm/call-for-papers-3/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

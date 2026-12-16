@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c21mp-fsu-2027@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 7.7. ”Music and the Extended Mind” (C21MP)
 DESCRIPTION:Deadline 7.7.2026\nTyyppi: Konferenssi\nPaikka ja aika: Flori
  da State University\, USA · 5.–6.5.2027\nAihe: Musiikillinen älykkyys
- \, generatiivinen teknologia\, taiteellinen tutkimus\nPisteet: 3/10 – t
- ekoäly +2\, taiteellinen tutkimus +1\, USA 0\nKelpoisuus: Haku päättyi
-  7.7.2026 – mukana kalibrointia varten.\nhttps://music.fsu.edu/c21mp/
+ \, generatiivinen teknologia\, taiteellinen tutkimus\nPisteet: 5/10 – a
+ ihe: tekoäly ja taiteellinen tutkimus +4\, vain abstrakti +1\, USA 0\nKe
+ lpoisuus: Haku päättyi 7.7.2026 – mukana kalibrointia varten.\nhttps:
+ //music.fsu.edu/c21mp/
 URL:https://music.fsu.edu/c21mp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

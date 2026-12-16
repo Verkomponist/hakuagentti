@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sysmus27-helsinki@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:DL 7.2. SysMus27 – International Conference of Students of Syst
@@ -13,10 +13,10 @@ SUMMARY:DL 7.2. SysMus27 – International Conference of Students of Syst
 DESCRIPTION:Deadline 7.2.2027\nTyyppi: Konferenssi\nPaikka ja aika: Helsi
  ngin yliopisto · 2027 (päivät eivät näkyneet hakusivulla)\nAihe: Mus
  iikin havaitseminen\, kognitio\, psykologia\, musiikkiterapia\, mallinnus
- \nPisteet: 2/10 – Pohjoismaat +2\, aihe ei osu (systemaattinen musiikki
- tiede)\, opiskelijakonferenssi 0\nKelpoisuus: Epävarma: tarkoitettu opis
- kelijoille ja varhaisen uran tutkijoille.\nhttps://www.helsinki.fi/en/con
- ferences/sysmus27/call-abstracts
+ \nPisteet: 1/10 – aihe ei osu (kognitio) 0\, vain abstrakti +1\, Pohjoi
+ smaat +2\, opiskelijakonferenssi −2\nKelpoisuus: Epävarma: tarkoitettu
+  opiskelijoille ja varhaisen uran tutkijoille.\nhttps://www.helsinki.fi/e
+ n/conferences/sysmus27/call-abstracts
 URL:https://www.helsinki.fi/en/conferences/sysmus27/call-abstracts
 TRANSP:TRANSPARENT
 BEGIN:VALARM

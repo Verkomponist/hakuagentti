@@ -424,7 +424,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.arcus-project.com/en/open-call/",
         "tiedot": [
@@ -444,7 +444,9 @@
             "Kelpoisuus",
             "Ei kansallisuus-, asuin- tai ikärajoja. Epävarma: säveltäjiä ei mainita erikseen. Alkuperäinen aika 16.12. klo 23.59 JST."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T14:21:31.290Z"
       },
       {
         "id": "toulon-la-passerelle",
@@ -512,7 +514,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://yaddo.org/apply/",
         "tiedot": [
@@ -532,7 +534,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T03:00:47.016Z"
       },
       {
         "id": "kulturakademie-tarabya",
@@ -1529,7 +1533,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://www.citeinternationaledesarts.fr/en/programme-de-residence/2-12/",
         "tiedot": [
@@ -1549,7 +1553,8 @@
             "Kelpoisuus",
             "Epävarma: 2027–28 hakua ei vielä vahvistettu; edellinen 2–12-haku päättyi 18.1.2026. Avoin myös muusikoille."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T03:01:37.294Z"
       },
       {
         "id": "helene-wurlitzer-foundation",
@@ -2643,7 +2648,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.jmu.edu/arts/about/cvpa-jobs.shtml",
         "tiedot": [
@@ -2663,7 +2668,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:39:23.750Z"
       },
       {
         "id": "full-time-faculty-game-and-interactive-media-scoring-berklee",
@@ -2776,7 +2783,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "http://trombone.net/2027-composition-competition/",
         "tiedot": [
@@ -2793,7 +2800,8 @@
             "Lähde: Musen lista."
           ]
         ],
-        "merkitty": "2026-12-15"
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:57:05.310Z"
       },
       {
         "id": "creartbox-ca1",
@@ -2802,7 +2810,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://creartbox.nyc/news/calls-for-scores-2027-28.html",
         "tiedot": [
@@ -2819,7 +2827,8 @@
             "Lähde: Musen lista."
           ]
         ],
-        "merkitty": "2026-12-15"
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:57:03.076Z"
       },
       {
         "id": "pegasus-call-for-works",
@@ -2828,7 +2837,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://ulysses-platform.eu/opportunity/pegasus-orchestra-2nd-international-call-works",
         "tiedot": [
@@ -2845,7 +2854,8 @@
             "Lähde: Musen lista."
           ]
         ],
-        "merkitty": "2026-12-15"
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:57:00.598Z"
       },
       {
         "id": "rose-alley-piano",
@@ -2854,7 +2864,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tehty",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.rosealleystudio.com/RoseAlleyCompetition/2026/index.html",
         "tiedot": [
@@ -2871,7 +2881,8 @@
             "Lähde: Musen lista."
           ]
         ],
-        "merkitty": "2026-12-15"
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:56:56.930Z"
       },
       {
         "id": "concorso-smareglia",
@@ -2880,7 +2891,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://accademiaricci.uniud.it",
         "tiedot": [
@@ -2896,7 +2907,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:54:58.166Z"
       },
       {
         "id": "ica-composition-competitions",
@@ -2905,7 +2918,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://clarinet.org/competitions/composition-competition/",
         "tiedot": [
@@ -2921,7 +2934,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:55:06.098Z"
       },
       {
         "id": "portus-apostoli-2026",
@@ -2930,7 +2945,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://noiaharpfest.gal/wp-content/uploads/2026/06/Rules-English-V.pdf",
         "tiedot": [
@@ -2954,7 +2969,9 @@
             "Kelpoisuus",
             "Kaikki kansallisuudet, ei ikärajaa; esittämätön ja palkitsematon teos."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T02:55:19.557Z"
       },
       {
         "id": "sallskapet-mm-150-vuotta",
@@ -3716,10 +3733,10 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://www.surrey.ac.uk/news/theatrical-voice-research-centre-conference-2027-call-papers",
-        "pisteet": 7,
+        "pisteet": 8,
         "tiedot": [
           [
             "Tyyppi",
@@ -3735,13 +3752,14 @@
           ],
           [
             "Pisteet",
-            "7/10 – aihe: ääni ja musiikkiteatteri +4, Eurooppa +1, keskikokoinen verkosto +1, lecture recital -muoto +1"
+            "8/10 – aihe: ääni, musiikkiteatteri ja laulupedagogiikka +5, vain abstrakti +1, Eurooppa +1, verkoston vuosikonferenssi +1"
           ],
           [
             "Kelpoisuus",
             "Abstrakti 250 sanaa + bio 120 sanaa sähköpostilla; avoin myös taiteilijoille ja ammattilaisille. Osallistumismaksua ei mainita."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:01:33.938Z"
       },
       {
         "id": "cmj-ai-aesthetics",
@@ -3750,10 +3768,10 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://groups.google.com/g/musicalmetacreation/c/GQFVNhzH9HI",
-        "pisteet": 7,
+        "pisteet": 8,
         "tiedot": [
           [
             "Tyyppi",
@@ -3769,13 +3787,14 @@
           ],
           [
             "Pisteet",
-            "7/10 – aihe: tekoäly musiikissa +4, arvostettu lehti +3"
+            "8/10 – aihe: tekoäly musiikissa +5, abstrakti riittää alkuun +1, arvostettu lehti +2"
           ],
           [
             "Kelpoisuus",
             "Abstrakti vapaaehtoinen 1.2.2027 (palautetta varten); koko artikkeli 1.8.2027. Linkki on toimittajien julkaisema kutsu postituslistalla."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:01:48.038Z"
       },
       {
         "id": "gfm-2027-regensburg",
@@ -3787,7 +3806,7 @@
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.uni-regensburg.de/philosophie-kunst-geschichte-gesellschaft/institut-fuer-musikwissenschaft/aktuelles/gfm-tagung-2027",
-        "pisteet": 5,
+        "pisteet": 6,
         "tiedot": [
           [
             "Tyyppi",
@@ -3803,13 +3822,14 @@
           ],
           [
             "Pisteet",
-            "5/10 – Keski-Eurooppa +2, iso saksalainen musiikintutkimuksen vuosikokous +2, aihe osin (kokeellisuus, näyttämö) +1"
+            "6/10 – aihe sivuaa (kokeellisuus, näyttämö) +1, vain abstrakti +1, Keski-Eurooppa +2, iso vuosikokous +2"
           ],
           [
             "Kelpoisuus",
             "Abstrakti 250 sanaa + bio ConfTool-järjestelmään; saksa tai englanti. Haku avautui 15.12.2026."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:02:52.819Z"
       },
       {
         "id": "organised-sound-32-3",
@@ -3818,7 +3838,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs",
         "pisteet": 3,
@@ -3837,13 +3857,15 @@
           ],
           [
             "Pisteet",
-            "3/10 – arvostettu lehti +2, aihe sivuaa (sävellystyö) +1"
+            "3/10 – aihe: elektroakustinen +1, vaatii koko artikkelin 0, arvostettu lehti +2"
           ],
           [
             "Kelpoisuus",
             "Koko artikkeli 15.1.2027. Linkki on toimittajien kutsu postituslistalla."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:05:16.019Z"
       },
       {
         "id": "mdpi-arts-theatre-symptoms",
@@ -3852,10 +3874,10 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.mdpi.com/journal/arts/special_issues/Z5EO3BY07V",
-        "pisteet": 3,
+        "pisteet": 2,
         "tiedot": [
           [
             "Tyyppi",
@@ -3871,13 +3893,15 @@
           ],
           [
             "Pisteet",
-            "3/10 – kokeellinen teatteri +2, tekoäly +2, julkaisumaksu −1"
+            "2/10 – tekoäly teatterissa +2, ei musiikkia 0, koko artikkeli 0, julkaisumaksu −1, (+1 avantgarde)"
           ],
           [
             "Kelpoisuus",
             "Avoin taiteilijoille ja tutkijoille. MDPI perii julkaisumaksun (APC); summaa ei tarkistettu."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:05:08.264Z"
       },
       {
         "id": "sysmus27-helsinki",
@@ -3886,10 +3910,10 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.helsinki.fi/en/conferences/sysmus27/call-abstracts",
-        "pisteet": 2,
+        "pisteet": 1,
         "tiedot": [
           [
             "Tyyppi",
@@ -3905,13 +3929,15 @@
           ],
           [
             "Pisteet",
-            "2/10 – Pohjoismaat +2, aihe ei osu (systemaattinen musiikkitiede), opiskelijakonferenssi 0"
+            "1/10 – aihe ei osu (kognitio) 0, vain abstrakti +1, Pohjoismaat +2, opiskelijakonferenssi −2"
           ],
           [
             "Kelpoisuus",
             "Epävarma: tarkoitettu opiskelijoille ja varhaisen uran tutkijoille."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:06:32.194Z"
       },
       {
         "id": "issme-2027-munich",
@@ -3920,10 +3946,10 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.lmu.de/kunstwissenschaften/de/aktuelles/newsuebersicht/news/call-for-papers-issme-2027-8cd66891.html",
-        "pisteet": 2,
+        "pisteet": 3,
         "tiedot": [
           [
             "Tyyppi",
@@ -3939,13 +3965,15 @@
           ],
           [
             "Pisteet",
-            "2/10 – Keski-Eurooppa +2, aihe ei osu 0"
+            "3/10 – aihe ei osu (musiikkikasvatus) 0, vain abstrakti +1, Keski-Eurooppa +2"
           ],
           [
             "Kelpoisuus",
             "Esitelmä- ja paneeliehdotukset; kieli englanti."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:05:44.419Z"
       },
       {
         "id": "public-humanities-postcolonial",
@@ -3954,7 +3982,7 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://call-for-papers.sas.upenn.edu/cfp/2026/07/17/musical-commemorations-and-contestations-in-postcolonial-contexts",
         "pisteet": 1,
@@ -3973,13 +4001,15 @@
           ],
           [
             "Pisteet",
-            "1/10 – aihe ei osu, avoin lehti +1"
+            "1/10 – aihe ei osu 0, avoin lehti +1"
           ],
           [
             "Kelpoisuus",
             "Open access -lehti."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:06:11.647Z"
       },
       {
         "id": "anats-amplify-2027",
@@ -3988,10 +4018,10 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://form.jotform.com/262383380341858",
-        "pisteet": 1,
+        "pisteet": 4,
         "tiedot": [
           [
             "Tyyppi",
@@ -4007,13 +4037,15 @@
           ],
           [
             "Pisteet",
-            "1/10 – laulu +1, kaukana −1, pedagogiikka 0"
+            "4/10 – aihe: laulupedagogiikka (yleinen, ei klassinen/nykymusiikki) +3, vain abstrakti +1, Australia 0"
           ],
           [
             "Kelpoisuus",
             "Esitelmä, lecture recital tai työpaja."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:05:31.794Z"
       },
       {
         "id": "stage-reimagined-2027",
@@ -4022,10 +4054,10 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://call-for-papers.sas.upenn.edu/node/109077",
-        "pisteet": 1,
+        "pisteet": 0,
         "tiedot": [
           [
             "Tyyppi",
@@ -4041,13 +4073,15 @@
           ],
           [
             "Pisteet",
-            "1/10 – teatteri +1, kaupallinen järjestäjä −1, laaja aihe 0"
+            "0/10 – teatteri ilman musiikkia 0, vain abstrakti +1, kaupallinen järjestäjä −2 (vähintään 0)"
           ],
           [
             "Kelpoisuus",
             "Epävarma: kaupallinen konferenssijärjestäjä, osallistumismaksu todennäköinen; ei tarkistettu."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:05:59.689Z"
       },
       {
         "id": "tenor-2027-ghent",
@@ -4056,10 +4090,10 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://orpheusinstituut.be/en/news/tenor2027",
-        "pisteet": 9,
+        "pisteet": 10,
         "tiedot": [
           [
             "Tyyppi",
@@ -4075,13 +4109,14 @@
           ],
           [
             "Pisteet",
-            "9/10 – aihe: notaatio +4, Keski-Eurooppa +2, alan tärkein notaatiokonferenssi +3"
+            "10/10 – TENOR – aina listalle. Aihe: notaatio +5, Keski-Eurooppa +2, alan tärkein +2, +1"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 21.11.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:08:47.508Z"
       },
       {
         "id": "ncmm-2027-lisbon",
@@ -4090,7 +4125,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://fabricadesites.fcsh.unl.pt/ncmm/call-for-papers-3/",
         "pisteet": 8,
@@ -4109,13 +4144,14 @@
           ],
           [
             "Pisteet",
-            "8/10 – aihe: algoritmit/tekoäly +3, graafinen notaatio +3, Eurooppa +1, keskikokoinen +1"
+            "8/10 – aihe: algoritmit/tekoäly ja graafinen notaatio +5, vain abstrakti +1, Eurooppa +1, +1 koko"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 15.12.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:09:22.836Z"
       },
       {
         "id": "women-composers-opera-2027",
@@ -4124,10 +4160,10 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://www.fimt.uni-bayreuth.de/pool/dokumente/CfPs/CfP_Komponistinnen_fuer_die_Oper_ENG.pdf",
-        "pisteet": 7,
+        "pisteet": 8,
         "tiedot": [
           [
             "Tyyppi",
@@ -4143,13 +4179,14 @@
           ],
           [
             "Pisteet",
-            "7/10 – aihe: ooppera +3, Keski-Eurooppa +2, teatterin ja tutkimuksen yhteistyö +2"
+            "8/10 – aihe: ooppera +5, vain abstrakti +1, Keski-Eurooppa +2"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 14.6.2026. Järjestäjät aikoivat kattaa matkat ja majoituksen – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:06:56.880Z"
       },
       {
         "id": "composition-crisis-klagenfurt",
@@ -4158,7 +4195,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://srishtimanipalinstitute.in/research_blog/symposium-compostion-crisis_call-for-papers/",
         "pisteet": 6,
@@ -4177,13 +4214,14 @@
           ],
           [
             "Pisteet",
-            "6/10 – aihe: säveltäminen +3, Keski-Eurooppa +2, pieni symposium +1"
+            "6/10 – aihe: säveltäminen +3, vain abstrakti +1, Keski-Eurooppa +2"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 15.9.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:08:14.853Z"
       },
       {
         "id": "tosc-santiago-2027",
@@ -4192,10 +4230,10 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://www.musikforschung.de/call_for_papers/transnational-opera-studies-conference/",
-        "pisteet": 6,
+        "pisteet": 8,
         "tiedot": [
           [
             "Tyyppi",
@@ -4211,13 +4249,14 @@
           ],
           [
             "Pisteet",
-            "6/10 – aihe: ooppera +3, alan johtava konferenssi +3, kaukana 0"
+            "8/10 – aihe: ooppera +5, vain abstrakti +1, alan johtava konferenssi +2, Chile 0"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 1.10.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:08:23.429Z"
       },
       {
         "id": "ims-2027-stavanger",
@@ -4245,7 +4284,7 @@
           ],
           [
             "Pisteet",
-            "6/10 – Pohjoismaat +2, erittäin iso +3, taiteellinen tutkimus mukana +1"
+            "6/10 – aihe: musiikintutkimus, taiteellisen tutkimuksen osio +2, Pohjoismaat +2, erittäin iso +2"
           ],
           [
             "Kelpoisuus",
@@ -4279,7 +4318,7 @@
           ],
           [
             "Pisteet",
-            "5/10 – aihe: tekoäly +4, tekninen painotus −1, sijainti tarkistamatta"
+            "5/10 – aihe: tekoäly +5, tekninen täysi artikkeli 0, sijainti tarkistamatta 0"
           ],
           [
             "Kelpoisuus",
@@ -4294,7 +4333,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://muk.ac.at/fileadmin/mediafiles/documents/Doktorat/MUK_Call_for_Contributions_Artistic_Research_Conference.pdf",
         "pisteet": 5,
@@ -4313,13 +4352,14 @@
           ],
           [
             "Pisteet",
-            "5/10 – taiteellinen tutkimus +2, Keski-Eurooppa +2, väitöskirjatutkijoiden järjestämä +1"
+            "5/10 – aihe: taiteellinen tutkimus +3, vain abstrakti +1, Keski-Eurooppa +2, väitöskirjatutkijoiden järjestämä −1"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 13.9.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:08:08.409Z"
       },
       {
         "id": "sibelius-music-archive-2027",
@@ -4328,7 +4368,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://student.uniarts.fi/articles/news/call-for-papers-music-and-the-archive-fragmentary-and-fragile-histories/",
         "pisteet": 3,
@@ -4347,13 +4387,15 @@
           ],
           [
             "Pisteet",
-            "3/10 – Suomi +2, aihe ei osu, keskikokoinen +1"
+            "3/10 – aihe ei osu (historia) 0, vain abstrakti +1, Suomi +2"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 15.10.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:08:31.120Z"
       },
       {
         "id": "cms-2027-reykjavik",
@@ -4362,7 +4404,7 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.music.org/2027-intl-papers-and-demos.html",
         "pisteet": 3,
@@ -4381,13 +4423,15 @@
           ],
           [
             "Pisteet",
-            "3/10 – Pohjoismaat +2, laaja aihe +1, vaatii CMS-jäsenyyden 0"
+            "3/10 – laaja aihe +1, Pohjoismaat +2, vaatii jäsenyyden 0"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 13.5.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-16",
+        "muutettu": "2026-12-16T22:07:46.420Z"
       },
       {
         "id": "c21mp-fsu-2027",
@@ -4396,10 +4440,10 @@
         "kiire": false,
         "mennyt": true,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://music.fsu.edu/c21mp/",
-        "pisteet": 3,
+        "pisteet": 5,
         "tiedot": [
           [
             "Tyyppi",
@@ -4415,13 +4459,14 @@
           ],
           [
             "Pisteet",
-            "3/10 – tekoäly +2, taiteellinen tutkimus +1, USA 0"
+            "5/10 – aihe: tekoäly ja taiteellinen tutkimus +4, vain abstrakti +1, USA 0"
           ],
           [
             "Kelpoisuus",
             "Haku päättyi 7.7.2026 – mukana kalibrointia varten."
           ]
-        ]
+        ],
+        "muutettu": "2026-12-16T22:07:34.222Z"
       }
     ]
   },

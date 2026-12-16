@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:mdpi-arts-theatre-symptoms@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:DL 5.1. Arts (MDPI): ”Theatre Symptoms – Between Avant-Garde 
  and VR/AI”
 DESCRIPTION:Deadline 5.1.2027\nTyyppi: Julkaisu (CfP)\nPaikka ja aika: Ar
  ts (MDPI)\, erikoisnumero\nAihe: Avantgarde-teatteri\, VR ja tekoäly tea
- tterissa\nPisteet: 3/10 – kokeellinen teatteri +2\, tekoäly +2\, julka
- isumaksu −1\nKelpoisuus: Avoin taiteilijoille ja tutkijoille. MDPI peri
- i julkaisumaksun (APC)\; summaa ei tarkistettu.\nhttps://www.mdpi.com/jou
- rnal/arts/special_issues/Z5EO3BY07V
+ tterissa\nPisteet: 2/10 – tekoäly teatterissa +2\, ei musiikkia 0\, ko
+ ko artikkeli 0\, julkaisumaksu −1\, (+1 avantgarde)\nKelpoisuus: Avoin 
+ taiteilijoille ja tutkijoille. MDPI perii julkaisumaksun (APC)\; summaa e
+ i tarkistettu.\nhttps://www.mdpi.com/journal/arts/special_issues/Z5EO3BY0
+ 7V
 URL:https://www.mdpi.com/journal/arts/special_issues/Z5EO3BY07V
 TRANSP:TRANSPARENT
 BEGIN:VALARM

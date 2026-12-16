@@ -64,3 +64,14 @@ Hae vähintään suomeksi, ruotsiksi, saksaksi ja englanniksi. Lisää ranska, e
 - Avaa jokaisen kohteen virallinen sivu. Älä kirjoita "ei mainittu" maksusta, palkinnosta tai palkasta lukematta sivua.
 - Linkki on virallinen sivu, ei kokoojasivu eikä uudelleenohjauslinkki.
 - Älä lisää samaa hakua kahdesti (yhdistä saman haun eri lähteet yhdeksi kohteeksi).
+
+## Konferenssit ja call for papers -haut (lists.konferenssit)
+
+Pisteet 0–10 (alle 5 näytetään kokoontaitettuna). Kuratoitu Miikan merkintöjen perusteella 16.12.2026.
+
+- **Aihe 0–5:** ydinaiheet +5: laulajan ja säveltäjän kommunikaatio, vokaalimusiikin säveltäminen, notaatio ja graafinen notaatio, tekoäly musiikissa, (kokeellinen) musiikkiteatteri, ooppera, laulupedagogiikka (erityisesti klassinen laulu ja nykymusiikki; yleinen laulupedagogiikka +3). Säveltäminen ja taiteellinen tutkimus +3. Performanssitaide / esitystaide +2. Elektroakustinen tai yleinen musiikki +1. Teatteri ilman musiikkia, musiikkikasvatus, musiikkihistoria, kognitio 0.
+- **Muoto:** jos tässä vaiheessa riittää abstrakti, +1.
+- **Sijainti:** Pohjoismaat ja Keski-Eurooppa +2, muu Eurooppa +1, muualla 0 (aihe painaa sijaintia enemmän: hyvä aihe kelpaa myös Chilessä tai USA:ssa).
+- **Koko ja arvostus:** 0–2.
+- **Miinukset:** opiskelijakonferenssi −2 (väitöskirjatutkijoiden järjestämä mutta kaikille avoin −1), kaupallinen konferenssijärjestäjä −2, julkaisumaksu (APC) −1.
+- **TENOR** (International Conference on Technologies for Music Notation and Representation) otetaan aina listalle, kun siitä tulee tietoa (seuraava kutsu, päivät, paikka), pisteet 10. Tarkista joka ajossa tenor-conference.org ja edellisen järjestäjän sivut.

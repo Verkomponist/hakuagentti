@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ims-2027-stavanger@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 15.6. IMS 2027 ”Musical Ecosystems” – 22nd Quinquennial 
  IMS Congress
 DESCRIPTION:Deadline 15.6.2026\nTyyppi: Konferenssi\nPaikka ja aika: Stav
  anger\, Norja · 2.–6.8.2027\nAihe: Musiikintutkimus laajasti\; oma kat
- egoria taiteelliselle tutkimukselle\nPisteet: 6/10 – Pohjoismaat +2\, e
- rittäin iso +3\, taiteellinen tutkimus mukana +1\nKelpoisuus: Haku pää
- ttyi 15.6.2026 – mukana kalibrointia varten.\nhttps://www.musikforschun
- g.de/call_for_papers/ims2027-musical-ecosystems-22nd-quinquennial-ims-con
- gress/
+ egoria taiteelliselle tutkimukselle\nPisteet: 6/10 – aihe: musiikintutk
+ imus\, taiteellisen tutkimuksen osio +2\, Pohjoismaat +2\, erittäin iso 
+ +2\nKelpoisuus: Haku päättyi 15.6.2026 – mukana kalibrointia varten.\
+ nhttps://www.musikforschung.de/call_for_papers/ims2027-musical-ecosystems
+ -22nd-quinquennial-ims-congress/
 URL:https://www.musikforschung.de/call_for_papers/ims2027-musical-ecosyst
  ems-22nd-quinquennial-ims-congress/
 TRANSP:TRANSPARENT

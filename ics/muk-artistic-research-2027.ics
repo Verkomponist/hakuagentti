@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:muk-artistic-research-2027@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 13.9. MUK Artistic Research Conference ”Back to Practice”
 DESCRIPTION:Deadline 13.9.2026\nTyyppi: Konferenssi\nPaikka ja aika: MUK\
  , Wien\, Itävalta · 18.–20.1.2027\nAihe: Taiteellinen tutkimus\, prak
- tiikka tiedon tuottamisena\nPisteet: 5/10 – taiteellinen tutkimus +2\, 
- Keski-Eurooppa +2\, väitöskirjatutkijoiden järjestämä +1\nKelpoisuus
- : Haku päättyi 13.9.2026 – mukana kalibrointia varten.\nhttps://muk.a
- c.at/fileadmin/mediafiles/documents/Doktorat/MUK_Call_for_Contributions_A
- rtistic_Research_Conference.pdf
+ tiikka tiedon tuottamisena\nPisteet: 5/10 – aihe: taiteellinen tutkimus
+  +3\, vain abstrakti +1\, Keski-Eurooppa +2\, väitöskirjatutkijoiden j
+ ärjestämä −1\nKelpoisuus: Haku päättyi 13.9.2026 – mukana kalibr
+ ointia varten.\nhttps://muk.ac.at/fileadmin/mediafiles/documents/Doktorat
+ /MUK_Call_for_Contributions_Artistic_Research_Conference.pdf
 URL:https://muk.ac.at/fileadmin/mediafiles/documents/Doktorat/MUK_Call_fo
  r_Contributions_Artistic_Research_Conference.pdf
 TRANSP:TRANSPARENT

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cmj-ai-aesthetics@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:DL 1.2. Computer Music Journal: ”Is there an Aesthetic of AI Mu
  sic?”
 DESCRIPTION:Deadline 1.2.2027\nTyyppi: Julkaisu (CfP)\nPaikka ja aika: Co
  mputer Music Journal (MIT Press)\, erikoisnumero\nAihe: Tekoälymusiikin 
- estetiikka\, algoritmin suunnittelu sävellyksenä\nPisteet: 7/10 – aih
- e: tekoäly musiikissa +4\, arvostettu lehti +3\nKelpoisuus: Abstrakti va
- paaehtoinen 1.2.2027 (palautetta varten)\; koko artikkeli 1.8.2027. Linkk
- i on toimittajien julkaisema kutsu postituslistalla.\nhttps://groups.goog
- le.com/g/musicalmetacreation/c/GQFVNhzH9HI
+ estetiikka\, algoritmin suunnittelu sävellyksenä\nPisteet: 8/10 – aih
+ e: tekoäly musiikissa +5\, abstrakti riittää alkuun +1\, arvostettu le
+ hti +2\nKelpoisuus: Abstrakti vapaaehtoinen 1.2.2027 (palautetta varten)\
+ ; koko artikkeli 1.8.2027. Linkki on toimittajien julkaisema kutsu postit
+ uslistalla.\nhttps://groups.google.com/g/musicalmetacreation/c/GQFVNhzH9H
+ I
 URL:https://groups.google.com/g/musicalmetacreation/c/GQFVNhzH9HI
 TRANSP:TRANSPARENT
 BEGIN:VALARM

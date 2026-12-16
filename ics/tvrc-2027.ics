@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:tvrc-2027@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:DL 15.1. Theatrical Voice Research Centre Conference 2027
 DESCRIPTION:Deadline 15.1.2027\nTyyppi: Konferenssi\nPaikka ja aika: Newc
  astle University\, Iso-Britannia · 3.–5.6.2027\nAihe: Teatraalinen ä
  äni: laulu ja puhe\, laulun roolit teatterissa\, äänen pedagogiikka\; 
- myös lecture recital -esitykset\nPisteet: 7/10 – aihe: ääni ja musii
- kkiteatteri +4\, Eurooppa +1\, keskikokoinen verkosto +1\, lecture recita
- l -muoto +1\nKelpoisuus: Abstrakti 250 sanaa + bio 120 sanaa sähköposti
- lla\; avoin myös taiteilijoille ja ammattilaisille. Osallistumismaksua e
- i mainita.\nhttps://www.surrey.ac.uk/news/theatrical-voice-research-centr
- e-conference-2027-call-papers
+ myös lecture recital -esitykset\nPisteet: 8/10 – aihe: ääni\, musiik
+ kiteatteri ja laulupedagogiikka +5\, vain abstrakti +1\, Eurooppa +1\, ve
+ rkoston vuosikonferenssi +1\nKelpoisuus: Abstrakti 250 sanaa + bio 120 sa
+ naa sähköpostilla\; avoin myös taiteilijoille ja ammattilaisille. Osal
+ listumismaksua ei mainita.\nhttps://www.surrey.ac.uk/news/theatrical-voic
+ e-research-centre-conference-2027-call-papers
 URL:https://www.surrey.ac.uk/news/theatrical-voice-research-centre-confer
  ence-2027-call-papers
 TRANSP:TRANSPARENT

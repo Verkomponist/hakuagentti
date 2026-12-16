@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:stage-reimagined-2027@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:DL 15.1. ”The Stage Reimagined” – International Conference 
  on Drama and Theatre
 DESCRIPTION:Deadline 15.1.2027\nTyyppi: Konferenssi\nPaikka ja aika: Lond
  on Centre for Interdisciplinary Research\, Lontoo · 2027\nAihe: Teatteri
- n perinteet ja tulevaisuus\nPisteet: 1/10 – teatteri +1\, kaupallinen j
- ärjestäjä −1\, laaja aihe 0\nKelpoisuus: Epävarma: kaupallinen konf
- erenssijärjestäjä\, osallistumismaksu todennäköinen\; ei tarkistettu
- .\nhttps://call-for-papers.sas.upenn.edu/node/109077
+ n perinteet ja tulevaisuus\nPisteet: 0/10 – teatteri ilman musiikkia 0\
+ , vain abstrakti +1\, kaupallinen järjestäjä −2 (vähintään 0)\nKe
+ lpoisuus: Epävarma: kaupallinen konferenssijärjestäjä\, osallistumism
+ aksu todennäköinen\; ei tarkistettu.\nhttps://call-for-papers.sas.upenn
+ .edu/node/109077
 URL:https://call-for-papers.sas.upenn.edu/node/109077
 TRANSP:TRANSPARENT
 BEGIN:VALARM

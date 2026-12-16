@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:evomusart-2027@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 1.11. EvoMusArt 2027 – AI in Music\, Sound\, Art and Design
 DESCRIPTION:Deadline 1.11.2026\nTyyppi: Konferenssi\nPaikka ja aika: evos
  tar 2027 · 31.3.–2.4.2027\nAihe: Tekoäly ja laskennallinen luovuus ta
- iteessa\nPisteet: 5/10 – aihe: tekoäly +4\, tekninen painotus −1\, s
- ijainti tarkistamatta\nKelpoisuus: Haku päättyi 1.11.2026 – mukana ka
- librointia varten.\nhttps://www.evostar.org/2027/evomusart/
+ iteessa\nPisteet: 5/10 – aihe: tekoäly +5\, tekninen täysi artikkeli 
+ 0\, sijainti tarkistamatta 0\nKelpoisuus: Haku päättyi 1.11.2026 – mu
+ kana kalibrointia varten.\nhttps://www.evostar.org/2027/evomusart/
 URL:https://www.evostar.org/2027/evomusart/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

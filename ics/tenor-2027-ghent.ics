@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:tenor-2027-ghent@hakuagentti
-DTSTAMP:20261216T220034Z
+DTSTAMP:20261216T221103Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:DL 21.11. TENOR 2027 – Technologies for Music Notation and Repr
  esentation
 DESCRIPTION:Deadline 21.11.2026\nTyyppi: Konferenssi\nPaikka ja aika: Orp
  heus Instituut\, Gent\, Belgia · 21.–23.4.2027\nAihe: Notaatio ja repr
- esentaatio\; teema: elektronisen musiikin notaatio\nPisteet: 9/10 – aih
- e: notaatio +4\, Keski-Eurooppa +2\, alan tärkein notaatiokonferenssi +3
- \nKelpoisuus: Haku päättyi 21.11.2026 – mukana kalibrointia varten.\n
- https://orpheusinstituut.be/en/news/tenor2027
+ esentaatio\; teema: elektronisen musiikin notaatio\nPisteet: 10/10 – TE
+ NOR – aina listalle. Aihe: notaatio +5\, Keski-Eurooppa +2\, alan tärk
+ ein +2\, +1\nKelpoisuus: Haku päättyi 21.11.2026 – mukana kalibrointi
+ a varten.\nhttps://orpheusinstituut.be/en/news/tenor2027
 URL:https://orpheusinstituut.be/en/news/tenor2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
