@@ -4,73 +4,113 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#16130f">
 <title>Hakuagentti</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--card:light-dark(#fff,#2a211d);--ink:light-dark(#1a1817,#f3ece8);--mute:light-dark(#6b5f5a,#b3a49d);--teal:light-dark(#0d7680,#4fc3cc);--red:light-dark(#c0262d,#ff6b6b);--line:light-dark(#f0cfc6,#3a2e29)}
+:root{--bg:#16130f;--card:#211d18;--line:#3a332b;--ink:#f3ede4;--mute:#a89d8f;--red:#f0675a;--teal:#6cc4bd;--btn:#f1ece4}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-header{padding:20px 16px 8px;max-width:900px;margin:auto}
-h1{font-weight:800;font-size:clamp(32px,7vw,48px);line-height:1.05;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.serif{font-family:"Source Serif 4",Georgia,serif}
+header{max-width:1180px;margin:auto;padding:28px 20px 6px}
+h1{font:700 clamp(30px,5vw,44px)/1.05 "Source Serif 4",Georgia,serif;margin:0;letter-spacing:-.01em}
 #upd{color:var(--mute);font-size:14px;margin:6px 0 0}
-nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
-nav div{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-width:900px;margin:auto}
-nav button{flex:none;font:600 15px "Libre Franklin",sans-serif;padding:10px 14px;min-height:44px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-nav button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
-nav b{font-weight:800;margin-left:4px}
-main{max-width:900px;margin:auto;padding:12px 16px 48px}
-.it{background:var(--card);border-radius:10px;padding:14px 16px;margin:0 0 10px;border-left:5px solid transparent}
-.it.k{border-left-color:var(--red)}
-.it.t{border-left-color:var(--teal)}
-.it.x{opacity:.5}
-.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.dl{font-weight:800;white-space:nowrap}
-.k .dl{color:var(--red)}
-.nm{font-weight:600;font-size:17px;margin:2px 0 6px}
-.tag{font-size:12px;font-weight:800;padding:2px 8px;border-radius:10px;background:var(--teal);color:#fff}
-.tag.r{background:var(--red)}
-dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 12px;font-size:15px}
-dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
-a{color:var(--teal);font-weight:600}
-.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.acts button{font:600 14px "Libre Franklin",sans-serif;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-.acts a.cal{display:inline-flex;align-items:center;font:600 14px "Libre Franklin",sans-serif;min-height:44px;padding:8px 14px;border-radius:8px;background:var(--teal);color:#fff;text-decoration:none}
-.acts button.on{background:var(--ink);color:var(--card)}
-.sec{font-size:13px;font-weight:800;color:var(--mute);margin:22px 0 8px}
-.empty{color:var(--mute);padding:20px 0}
-footer{font-size:13px;color:var(--mute);max-width:900px;margin:auto;padding:0 16px 32px}
+nav{position:sticky;top:0;z-index:5;background:rgba(22,19,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav div{display:flex;gap:8px;overflow-x:auto;padding:12px 20px;max-width:1180px;margin:auto;scrollbar-width:none}
+nav button{flex:none;font:500 15px Inter,sans-serif;padding:9px 16px;min-height:42px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--btn);color:#16130f;border-color:var(--btn)}
+nav .n{margin-left:6px;color:var(--red);font-weight:600}
+nav button[aria-pressed=true] .n{color:#c0392b}
+main{max-width:1180px;margin:auto;padding:18px 20px 60px}
+.sec{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:22px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 26px 22px}
+.card.x{opacity:.45}
+.card.t{border-color:rgba(240,103,90,.55)}
+.hd{display:flex;gap:14px;align-items:flex-start;justify-content:space-between}
+.ti{font:700 25px/1.2 "Source Serif 4",Georgia,serif;margin:0}
+.pills{display:flex;flex-direction:column;gap:6px;align-items:flex-end;flex:none}
+.pill{font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px;border:1.5px solid var(--red);color:var(--red);white-space:nowrap}
+.pill.uusi{border-color:var(--teal);color:var(--teal)}
+.pill.m{border-color:var(--mute);color:var(--mute)}
+.sub{color:var(--mute);margin:10px 0 0;font-size:16px}
+.dl{margin:18px 0 2px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.dl b{font:700 26px/1.15 "Source Serif 4",Georgia,serif}
+.dl span{font:600 17px "Source Serif 4",Georgia,serif;color:var(--mute)}
+.dl.k b{color:var(--red)}
+dl{margin:14px 0 0}
+dl div{margin:0 0 8px}
+dt{display:inline;color:var(--mute)}
+dt::after{content:": "}
+dd{display:inline;margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.acts a,.acts button{display:inline-flex;align-items:center;gap:6px;font:500 16px Inter,sans-serif;min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none}
+.acts .go{background:var(--btn);border-color:var(--btn);color:#16130f}
+.acts .imp{border-color:var(--red);color:var(--red)}
+.acts .imp.on{background:var(--red);color:#16130f}
+.acts .no{color:var(--mute)}
+.acts .no.on{background:var(--mute);color:#16130f;border-color:var(--mute)}
+.acts .cal.on{border-color:var(--teal);color:var(--teal)}
+.acts a:hover,.acts button:hover{filter:brightness(1.12)}
+.empty{color:var(--mute);padding:30px 0}
+footer{max-width:1180px;margin:auto;padding:0 20px 36px;font-size:13px;color:var(--mute)}
+@media (max-width:560px){.card{padding:22px 18px 18px;border-radius:18px}.ti{font-size:22px}.dl b{font-size:23px}}
 </style>
 </head>
 <body>
 <header><h1>Hakuagentti</h1><p id="upd">Ladataan…</p></header>
 <nav><div id="tabs"></div></nav>
 <main id="list"></main>
-<footer>Napeilla tehdyt merkinnät tallentuvat vain tälle laitteelle. Kaikille laitteille: kirjoita Claudelle esim. ”Residenssit 2 tärkeä”.</footer>
+<footer>Napeilla tehdyt merkinnät tallentuvat tälle laitteelle. Kaikille laitteille: kirjoita Claudelle esim. ”Residenssit 2 tärkeä”.</footer>
 <script>
 {
 const L=[["top5","Top 5"],["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["deadlinevahti","Deadline-vahti"]];
+const IK={residenssit:7,professuurit:14,kilpailut:28,deadlinevahti:7};
+const KOTI={"Residenssit ja apurahat":"residenssit","Professuurit":"professuurit","Kilpailut":"kilpailut","Deadline-vahti":"deadlinevahti"};
+const SUB=["Maa ja kaupunki","Rahoittaja","Tyyppi","Lista"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let D={lists:{}},cur=(location.hash.slice(1)||"top5"),M={};
-try{M=JSON.parse(localStorage.getItem("hk-marks")||"{}")}catch(e){}
-const save=()=>{try{localStorage.setItem("hk-marks",JSON.stringify(M))}catch(e){}};
+const VK=["su","ma","ti","ke","to","pe","la"];
+let D={lists:{}},cur=(location.hash.slice(1)||"top5"),M={},C={};
+try{M=JSON.parse(localStorage.getItem("hk-marks")||"{}");C=JSON.parse(localStorage.getItem("hk-cal")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("hk-marks",JSON.stringify(M));localStorage.setItem("hk-cal",JSON.stringify(C))}catch(e){}};
 const mark=i=>M[i.id]??i.merkinta??"";
-const fmt=s=>{if(!s)return"ei ilmoitettu";const d=new Date(s.length>10?s:s+"T12:00");if(isNaN(d))return s;return d.toLocaleDateString("fi-FI",{day:"numeric",month:"numeric",year:"numeric"})+(s.length>10?" klo "+d.toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"}):"")};
-function tabs(){document.getElementById("tabs").innerHTML=L.map(([k,n])=>{const a=(D.lists[k]||[]).filter(i=>i.kiire&&mark(i)!=="Tarpeeton"&&!i.mennyt).length;return`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}${a?`<b style="color:${k===cur?"#fff":"var(--red)"}">● ${a}</b>`:""}</button>`}).join("")}
-function card(i){const m=mark(i),cls=[i.kiire&&!i.mennyt?"k":"",m==="Tärkeä"?"t":"",m==="Tarpeeton"||i.mennyt?"x":""].join(" ");
-return`<article class="it ${cls}"><div class="top"><span class="dl">${i.kiire&&!i.mennyt?"🔴 ":""}${esc(fmt(i.deadline))}</span>${i.uusi?'<span class="tag">UUSI</span>':""}${m==="Tärkeä"?'<span class="tag r">TÄRKEÄ</span>':""}${i.mennyt?'<span class="tag" style="background:var(--mute)">MENNYT</span>':""}${i.kalenterissa?'<span class="tag" style="background:var(--mute)">kalenterissa</span>':""}</div>
-<div class="nm">${esc(i.nimi)}</div><dl>${(i.tiedot||[]).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
-${i.linkki?`<p style="margin:8px 0 0"><a href="${esc(i.linkki)}">Hakusivu ↗</a></p>`:""}
-<div class="acts"><a class="cal" href="ics/${esc(String(i.id).replace(/[^A-Za-z0-9_-]/g,"-"))}.ics">📅 Lisää kalenteriin</a><button data-id="${esc(i.id)}" data-m="Tärkeä" class="${m==="Tärkeä"?"on":""}">Tärkeä</button><button data-id="${esc(i.id)}" data-m="Tarpeeton" class="${m==="Tarpeeton"?"on":""}">Tarpeeton</button></div></article>`}
-function render(){tabs();const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999";
-const a=xs.filter(i=>!i.mennyt&&mark(i)!=="Tarpeeton"&&(i.kiire||mark(i)==="Tärkeä")).sort((p,q)=>dk(p)<dk(q)?-1:1),
-b=xs.filter(i=>!i.mennyt&&mark(i)!=="Tarpeeton"&&!(i.kiire||mark(i)==="Tärkeä")).sort((p,q)=>dk(p)<dk(q)?-1:1),
-c=xs.filter(i=>i.mennyt||mark(i)==="Tarpeeton").sort((p,q)=>dk(p)<dk(q)?-1:1);
-document.getElementById("list").innerHTML=xs.length?(a.length?`<div class="sec">Tärkeät ja kiireelliset</div>${a.map(card).join("")}`:"")+(b.length?`<div class="sec">Muut</div>${b.map(card).join("")}`:"")+(c.length?`<div class="sec">Tarpeettomat ja menneet</div>${c.map(card).join("")}`:""):'<p class="empty">Ei kohteita tällä hetkellä.</p>'}
+const cal=i=>C[i.id]??i.kalenterissa;
+const pd=s=>{if(!s)return null;const d=new Date(s.length>10?s:s+"T23:59");return isNaN(d)?null:d};
+const dstr=d=>`${d.getDate()}.${d.getMonth()+1}.${d.getFullYear()}`;
+const tiedot=i=>Object.fromEntries((i.tiedot||[]).map(([a,b])=>[a,b]));
+function calDay(i,lista){const d=pd(i.deadline);if(!d)return null;const t=tiedot(i);const k=KOTI[t["Lista"]]||lista;const c=new Date(d);c.setHours(12);c.setDate(c.getDate()-(IK[k]||7));const n=new Date();n.setHours(12,0,0,0);return c<n?n:c}
+function tabs(){document.getElementById("tabs").innerHTML=L.map(([k,n])=>{const a=(D.lists[k]||[]).filter(i=>i.kiire&&!i.mennyt&&mark(i)!=="Tarpeeton").length;const c=(D.lists[k]||[]).length;return`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}${a?`<span class="n">● ${a}</span>`:c?`<span style="margin-left:6px;opacity:.6">${c}</span>`:""}</button>`}).join("")}
+function card(i){
+const m=mark(i),t=tiedot(i),d=pd(i.deadline),cd=calDay(i,cur),fid=String(i.id).replace(/[^A-Za-z0-9_-]/g,"-");
+const days=d?Math.ceil((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(new Date().toDateString()))/864e5):null;
+const kel=String(t["Kelpoisuus"]||"");
+const pills=[];if(/ep[äa]varm/i.test(kel))pills.push('<span class="pill">Epävarma</span>');if(i.uusi)pills.push('<span class="pill uusi">Uusi</span>');if(i.mennyt)pills.push('<span class="pill m">Mennyt</span>');
+const sub=SUB.map(k=>t[k]).filter(Boolean).map(esc).join(" · ");
+const rows=(i.tiedot||[]).filter(([a])=>!SUB.includes(a)).map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("");
+const cls=["card",m==="Tärkeä"?"t":"",m==="Tarpeeton"||i.mennyt?"x":""].join(" ");
+return`<article class="${cls}"><div class="hd"><h2 class="ti">${esc(i.nimi)}</h2>${pills.length?`<div class="pills">${pills.join("")}</div>`:""}</div>
+${sub?`<p class="sub">${sub}</p>`:""}
+<div class="dl ${i.kiire&&!i.mennyt?"k":""}"><b>${d?`Deadline ${VK[d.getDay()]} ${dstr(d)}`:"Deadline ei ilmoitettu"}</b>${d?`<span>${i.deadline.length>10?"klo "+d.toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"})+" · ":""}${days<0?"päättynyt":days===0?"tänään":days===1?"huomenna":days+" päivää"}</span>`:""}</div>
+<dl>${rows}</dl>
+<div class="acts">${i.linkki?`<a class="go" href="${esc(i.linkki)}" target="_blank" rel="noopener">Hakusivu ↗</a>`:""}
+<button class="imp ${m==="Tärkeä"?"on":""}" data-id="${esc(i.id)}" data-m="Tärkeä">★ Tärkeä</button>
+<button class="no ${m==="Tarpeeton"?"on":""}" data-id="${esc(i.id)}" data-m="Tarpeeton">Tarpeeton</button>
+${cd?`<a class="cal ${cal(i)?"on":""}" data-cal="${esc(i.id)}" href="ics/${fid}.ics">${cal(i)?"✓ Kalenterissa":"Lisää kalenteriin "+dstr(cd)}</a>`:""}</div></article>`}
+function render(){tabs();const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999",s=(p,q)=>dk(p)<dk(q)?-1:1;
+const a=xs.filter(i=>!i.mennyt&&mark(i)!=="Tarpeeton"&&(i.kiire||mark(i)==="Tärkeä")).sort(s),
+b=xs.filter(i=>!i.mennyt&&mark(i)!=="Tarpeeton"&&!(i.kiire||mark(i)==="Tärkeä")).sort(s),
+c=xs.filter(i=>i.mennyt||mark(i)==="Tarpeeton").sort(s);
+const g=(h,l)=>l.length?`<div class="sec">${h}</div><div class="grid">${l.map(card).join("")}</div>`:"";
+document.getElementById("list").innerHTML=xs.length?g("Tärkeät ja kiireelliset",a)+g(a.length?"Muut":"Kaikki",b)+g("Tarpeettomat ja menneet",c):'<p class="empty">Ei kohteita tällä hetkellä.</p>'}
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;history.replaceState(null,"","#"+cur);render();scrollTo(0,0)});
-document.getElementById("list").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(!b)return;const id=b.dataset.id;M[id]=(mark({id,merkinta:M[id]})===b.dataset.m)?"":b.dataset.m;save();render()});
-fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;if(!(D.lists[cur]||[]).length){const f=L.find(([k])=>(D.lists[k]||[]).length);if(f)cur=f[0]}document.getElementById("upd").textContent=j.paivitetty?"Päivitetty "+fmt(j.paivitetty):"Ei vielä päivitetty";render()}).catch(()=>{document.getElementById("upd").textContent="Tietojen lataus epäonnistui. Päivitä sivu.";render()});
+document.getElementById("list").addEventListener("click",e=>{const c=e.target.closest("a[data-cal]");if(c){C[c.dataset.cal]=true;save();setTimeout(render,300);return}
+const b=e.target.closest("button[data-id]");if(!b)return;const id=b.dataset.id;M[id]=(M[id]??(D.__m[id]||""))===b.dataset.m?"":b.dataset.m;save();render()});
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;D.__m={};for(const k in D.lists)for(const i of D.lists[k])D.__m[i.id]=i.merkinta||"";
+if(!(D.lists[cur]||[]).length){const f=L.find(([k])=>(D.lists[k]||[]).length);if(f)cur=f[0]}
+const p=pd(j.paivitetty);document.getElementById("upd").textContent=p?"Päivitetty "+dstr(p)+" klo "+p.toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"}):"Ei vielä päivitetty";render()})
+.catch(()=>{document.getElementById("upd").textContent="Tietojen lataus epäonnistui. Päivitä sivu.";render()});
 }
 </script>
 </body>
