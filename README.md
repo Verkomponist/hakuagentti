@@ -20,6 +20,7 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
         "mennyt": false,
         "uusi": true,                            // löydetty tällä viikolla
         "merkinta": "Tärkeä" | "Tarpeeton" | "Tehty" | "", // Miikan merkintä, älä muuta
+        "merkitty": "YYYY-MM-DD",   // päivä, jolloin Tehty/Tarpeeton merkittiin (Tilastot-kaavio); aseta kun Miika pyytää merkinnän, älä muuta muuten
         "kalenterissa": false,                   // Miikan tieto, älä muuta
         "linkki": "https://virallinen.hakusivu",
         "tiedot": [["Maa ja kaupunki", "Berliini, Saksa"], ["Raha", "1 500 €/kk"]]
