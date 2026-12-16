@@ -27,6 +27,7 @@ nav .n{margin-left:7px;font-size:13px;font-weight:600;background:var(--sun);colo
 main{max-width:1100px;margin:auto;padding:10px 24px 60px;position:relative}
 .tl{position:relative;padding-left:96px}
 .tl::before{content:"";position:absolute;left:44px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(var(--coral),var(--sun),var(--mint),var(--sky),var(--lav))}
+.fold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}.fold>summary::-webkit-details-marker{display:none}.fold>summary::before{content:"▸";transition:transform .2s}.fold[open]>summary::before{transform:rotate(90deg)}
 .wk{font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:26px 0 12px}
 .row{position:relative;margin-bottom:16px}
 .date{position:absolute;left:-96px;top:14px;width:90px;text-align:center}
@@ -122,7 +123,7 @@ const daysTo=d=>Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-t
 const col=n=>n==null?"var(--lav)":n<0?"#aaa":n<=7?"var(--coral)":n<=28?"#f39a1e":"var(--mint)";
 function week(d){const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.ceil(((t-y)/864e5+1)/7)}
 function calDay(i){const d=pd(i.deadline);if(!d)return null;const k=KOTI[tiedot(i)["Lista"]]||cur;const c=new Date(d.getFullYear(),d.getMonth(),d.getDate());c.setDate(c.getDate()-(IK[k]||7));return c<today()?today():c}
-function tabs(){document.getElementById("tabs").innerHTML=L.map(([k,n])=>{const c=(D.lists[k]||[]).filter(i=>!i.mennyt&&mark(i)!=="Tarpeeton"&&mark(i)!=="Tehty").length;return`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}${c?`<span class="n">${c}</span>`:""}</button>`}).join("")}
+function tabs(){document.getElementById("tabs").innerHTML=L.map(([k,n])=>{const c=(D.lists[k]||[]).filter(i=>!gone(i)&&!later(k,i)).length;return`<button data-k="${k}" aria-pressed="${k===cur}">${esc(n)}${c?`<span class="n">${c}</span>`:""}</button>`}).join("")}
 function buttons(i,full){const m=mark(i),cd=calDay(i),fid=String(i.id).replace(/[^A-Za-z0-9_-]/g,"-");
 return`<div class="acts">${i.linkki?`<a class="go" href="${esc(i.linkki)}" target="_blank" rel="noopener">Hakusivu ↗</a>`:""}<button class="imp ${m==="Tärkeä"?"on":""}" data-id="${esc(i.id)}" data-m="Tärkeä">★ Tärkeä</button><button class="dn ${m==="Tehty"?"on":""}" data-id="${esc(i.id)}" data-m="Tehty">✓ Tehty</button>${full?`<button class="no ${m==="Tarpeeton"?"on":""}" data-id="${esc(i.id)}" data-m="Tarpeeton">Tarpeeton</button>`:""}${full&&cd?`<a class="cal ${cal(i)?"on":""}" data-cal="${esc(i.id)}" href="ics/${fid}.ics">${cal(i)?"✓ Kalenterissa":"📅 Lisää kalenteriin "+dstr(cd)}</a>`:""}</div>`}
 function card(i){
@@ -143,10 +144,16 @@ ${raha&&!isOpen?`<div class="raha">${esc(raha)}</div>`:""}</div>${buttons(i,fals
 <div class="more"><div>
 <div class="big"><b>${d?`Deadline ${VK[d.getDay()]} ${dstr(d)}`:"Jatkuva haku – ei deadlinea"}</b><span>${time}${time&&dtxt?" · ":""}${dtxt}</span></div>
 <dl>${rows}</dl>${buttons(i,true)}</div></div></article></div>`}
+const gone=i=>i.mennyt||mark(i)==="Tarpeeton"||mark(i)==="Tehty";
+const LATER={residenssit:[7,30]};
+function later(k,i){const r=LATER[k];if(!r||!i.deadline||mark(i)==="Tärkeä")return false;const d=pd(i.deadline);if(!d)return false;const t=new Date();t.setHours(0,0,0,0);return Math.floor((d-t)/864e5)-r[0]>r[1]}
+const FO={};
+function fold(key,title,xs){const k=cur+":"+key,o=FO[k]||xs.some(i=>i.id===open);return`<details class="fold" data-fold="${k}" ${o?"open":""}><summary class="wk">${title}</summary>${xs.map(card).join("")}</details>`}
 function render(){tabs();if(cur==="tilastot"){stats();return}const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999",s=(p,q)=>dk(p)<dk(q)?-1:1;
-const gone=i=>i.mennyt||mark(i)==="Tarpeeton"||mark(i)==="Tehty";const act=xs.filter(i=>!gone(i)).sort(s),rest=xs.filter(gone).sort(s);
+const all=xs.filter(i=>!gone(i)).sort(s),act=all.filter(i=>!later(cur,i)),lat=all.filter(i=>later(cur,i)),rest=xs.filter(gone).sort(s);
 let h="",lw="";for(const i of act){const d=pd(i.deadline);const w=d?`Viikko ${week(d)} · ${KK[d.getMonth()]}`:"Jatkuva haku";if(w!==lw){h+=`<div class="wk">${w}</div>`;lw=w}h+=card(i)}
-if(rest.length)h+=`<div class="wk">Tehdyt, tarpeettomat ja menneet</div>`+rest.map(card).join("");
+if(lat.length)h+=fold("later",`Myöhemmin (${lat.length}) · kiirepäivä yli kuukauden päästä`,lat);
+if(rest.length)h+=fold("rest",`Tehdyt, tarpeettomat ja menneet (${rest.length})`,rest);
 document.getElementById("list").innerHTML=xs.length?`<div class="tl">${h}</div>`:'<p class="empty">Ei kohteita tällä hetkellä ☀️</p>'}
 function stats(){
 const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["top5","Top 5"]];
@@ -165,6 +172,7 @@ L2.addEventListener("click",e=>{
  if(e.target.closest("[data-close]")){open=null;render();return}
  const a=e.target.closest("article[data-open]");if(!a)return;const id=a.dataset.open;if(open===id)return;open=id;render();
  const el=L2.querySelector(`article[data-open="${CSS.escape(id)}"]`);if(el)setTimeout(()=>el.scrollIntoView({block:"nearest",behavior:"smooth"}),50)});
+L2.addEventListener("toggle",e=>{const f=e.target.closest&&e.target.closest("details[data-fold]");if(f&&e.target===f)FO[f.dataset.fold]=f.open},true);
 L2.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("article[data-open]")){e.preventDefault();e.target.click()}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&open){open=null;render()}});
 fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;for(const k in D.lists)for(const i of D.lists[k])orig[i.id]=i.merkinta||"";
