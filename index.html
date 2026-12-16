@@ -69,7 +69,7 @@ c=xs.filter(i=>i.mennyt||mark(i)==="Tarpeeton").sort((p,q)=>dk(p)<dk(q)?-1:1);
 document.getElementById("list").innerHTML=xs.length?(a.length?`<div class="sec">Tärkeät ja kiireelliset</div>${a.map(card).join("")}`:"")+(b.length?`<div class="sec">Muut</div>${b.map(card).join("")}`:"")+(c.length?`<div class="sec">Tarpeettomat ja menneet</div>${c.map(card).join("")}`:""):'<p class="empty">Ei kohteita tällä hetkellä.</p>'}
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;history.replaceState(null,"","#"+cur);render();scrollTo(0,0)});
 document.getElementById("list").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(!b)return;const id=b.dataset.id;M[id]=(mark({id,merkinta:M[id]})===b.dataset.m)?"":b.dataset.m;save();render()});
-fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;document.getElementById("upd").textContent=j.paivitetty?"Päivitetty "+fmt(j.paivitetty):"Ei vielä päivitetty";render()}).catch(()=>{document.getElementById("upd").textContent="Tietojen lataus epäonnistui. Päivitä sivu.";render()});
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;if(!(D.lists[cur]||[]).length){const f=L.find(([k])=>(D.lists[k]||[]).length);if(f)cur=f[0]}document.getElementById("upd").textContent=j.paivitetty?"Päivitetty "+fmt(j.paivitetty):"Ei vielä päivitetty";render()}).catch(()=>{document.getElementById("upd").textContent="Tietojen lataus epäonnistui. Päivitä sivu.";render()});
 }
 </script>
 </body>
