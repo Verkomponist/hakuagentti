@@ -69,9 +69,9 @@ Hae vähintään suomeksi, ruotsiksi, saksaksi ja englanniksi. Lisää ranska, e
 
 Pisteet 0–10 (alle 5 näytetään kokoontaitettuna). Kuratoitu Miikan merkintöjen perusteella 16.12.2026.
 
-- **Aihe 0–5:** ydinaiheet +5: laulajan ja säveltäjän kommunikaatio, vokaalimusiikin säveltäminen, notaatio ja graafinen notaatio, tekoäly musiikissa, (kokeellinen) musiikkiteatteri, ooppera, laulupedagogiikka (erityisesti klassinen laulu ja nykymusiikki; yleinen laulupedagogiikka +3). Säveltäminen ja taiteellinen tutkimus +3. Performanssitaide / esitystaide +2. Elektroakustinen tai yleinen musiikki +1. Teatteri ilman musiikkia, musiikkikasvatus, musiikkihistoria, kognitio 0.
+- **Aihe 0–5:** ydinaiheet +5: laulajan ja säveltäjän kommunikaatio, vokaalimusiikin säveltäminen, notaatio ja graafinen notaatio, tekoäly musiikissa, (kokeellinen) musiikkiteatteri, ooppera, laulupedagogiikka (erityisesti klassinen laulu ja nykymusiikki). Yleinen, laajalle yleisölle suunnattu laulun tai musiikin konferenssi (esim. kaikkien laulunopettajien yhdistyksen vuosikokous) enintään +2. Säveltäminen ja taiteellinen tutkimus +3. Performanssitaide / esitystaide +2. Elektroakustinen tai yleinen musiikki +1. Teatteri ilman musiikkia, musiikkikasvatus, musiikkihistoria, kognitio 0.
 - **Muoto:** jos tässä vaiheessa riittää abstrakti, +1.
-- **Sijainti:** Pohjoismaat ja Keski-Eurooppa +2, muu Eurooppa +1, muualla 0 (aihe painaa sijaintia enemmän: hyvä aihe kelpaa myös Chilessä tai USA:ssa).
+- **Sijainti:** Pohjoismaat ja Keski-Eurooppa +2, muu Eurooppa +1, muualla 0, hyvin kaukana (Australia, Oseania, Etelä-Amerikka) −1 ellei matkarahoitusta tai etäosallistumista. Aihe painaa sijaintia enemmän: hyvä aihe kelpaa kaukanakin.
 - **Koko ja arvostus:** 0–2.
 - **Matkarahoitus:** järjestäjä tarjoaa matka-apurahoja tai kattaa matkat +1. Kaukaisissa kohteissa (esim. Etelä-Amerikka) ilman matkarahoitusta mainitse se Kelpoisuus-kentässä – abstraktin voi silti lähettää.
 - **Miinukset:** opiskelijakonferenssi −2 (väitöskirjatutkijoiden järjestämä mutta kaikille avoin −1), kaupallinen konferenssijärjestäjä −2, julkaisumaksu (APC) −1.
