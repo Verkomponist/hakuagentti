@@ -4,7 +4,7 @@ import json, os, datetime, re
 IKKUNA = {"residenssit": 7, "professuurit": 14, "kilpailut": 28, "deadlinevahti": 7}
 d = json.load(open("data.json", encoding="utf-8"))
 os.makedirs("ics", exist_ok=True)
-def esc(s): return str(s).replace("\\", "\\\\").replace(";", "\;").replace(",", "\\,").replace("\n", "\\n")
+def esc(s): return str(s).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 def fold(line):
     b = line.encode("utf-8"); out = []
     while len(b) > 73:
@@ -26,7 +26,7 @@ for lista, xs in d["lists"].items():
         if paiva < datetime.date.today(): paiva = datetime.date.today()
         kuvaus = f"Deadline {dl.day}.{dl.month}.{dl.year}" + (f" klo {dl:%H.%M} (Berliinin aikaa)" if len(i['deadline']) > 10 else "") + "\n" + "\n".join(f"{k}: {v}" for k, v in i.get("tiedot", [])) + f"\n{i.get('linkki','')}"
         rivit = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Hakuagentti//FI", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
-                 f"UID:{i['id']}@hakuagentti", f"DTSTAMP:{datetime.datetime.utcnow():%Y%m%dT%H%M%SZ}",
+                 f"UID:{i['id']}@hakuagentti", f"DTSTAMP:{datetime.datetime.now(datetime.timezone.utc):%Y%m%dT%H%M%SZ}",
                  f"DTSTART;VALUE=DATE:{paiva:%Y%m%d}", f"DTEND;VALUE=DATE:{paiva + datetime.timedelta(days=1):%Y%m%d}",
                  f"SUMMARY:{esc('DL ' + f'{dl.day}.{dl.month}. ' + i['nimi'])}", f"DESCRIPTION:{esc(kuvaus)}",
                  f"URL:{i.get('linkki','')}", "TRANSP:TRANSPARENT",
