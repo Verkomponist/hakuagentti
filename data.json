@@ -1,8 +1,154 @@
 {
-  "paivitetty": null,
+  "paivitetty": "2026-12-16T01:40",
   "lists": {
     "top5": [],
-    "residenssit": [],
+    "residenssit": [
+      {
+        "id": "ligeti-zentrum-residency-2027",
+        "nimi": "ligeti zentrum Artists and Scientists in Residency 2027 (HfMT Hamburg)",
+        "deadline": "2027-01-10T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ligeti-zentrum.de/residency-2027",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Hamburg, Saksa"
+          ],
+          [
+            "Raha",
+            "1 200 € netto/kk, 3 kk (huhti–kesäkuu 2027) + asunto"
+          ],
+          [
+            "Kelpoisuus",
+            "Avoin kaikille maille, ei ikärajaa; vain yksittäiset hakijat. Läsnäolo Hampurissa säännöllisesti."
+          ]
+        ]
+      },
+      {
+        "id": "berlin-arbeits-recherchestipendien-neue-musik-2027",
+        "nimi": "Arbeits- und Recherchestipendien Neue Musik / Klangkunst 2027 (Berliinin kulttuurihallinto)",
+        "deadline": "2027-01-12T14:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/musik/artikel.82427.php",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Senatsverwaltung für Kultur, Berliini"
+          ],
+          [
+            "Raha",
+            "Työskentelyapuraha 12 000 €, tutkimusapuraha 8 000 €; ei hakumaksua"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vaatii päävakituisen asunnon (Hauptwohnsitz) Berliinissä koko apurahakauden. Yliopistoon kirjoilla olevat ja professorit eivät voi hakea."
+          ]
+        ]
+      },
+      {
+        "id": "rcc-sound-studio-residencies-2027",
+        "nimi": "RCC Sound Studio Residencies 2027 (Regional Cultural Centre)",
+        "deadline": "2027-01-10T23:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Letterkenny, Irlanti"
+          ],
+          [
+            "Raha",
+            "Taiteilijapalkkio 500–1 000 € + vapaa studiokäyttö 2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Säveltäjät, sound artistit, elektroninen musiikki; haku sähköpostilla. Alkuperäinen aika klo 22 Irlannin aikaa."
+          ]
+        ]
+      },
+      {
+        "id": "ucross-fall-2027",
+        "nimi": "Ucross General Studio Residency, syksy 2027",
+        "deadline": "2027-01-16T07:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ucrossfoundation.submittable.com/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Ucross, Wyoming, Yhdysvallat"
+          ],
+          [
+            "Raha",
+            "Hakumaksu 40 $; ei residenssimaksua, 1 500 $ matkastipendi; 2–6 viikkoa elo–joulukuu 2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Säveltäjät mukana, avoin kansainvälisesti. Alkuperäinen aika 15.1. klo 23.59 MT."
+          ]
+        ]
+      },
+      {
+        "id": "villa-decius-art-of-rebuilding-2027",
+        "nimi": "The Art of Rebuilding – residenssi Villa Deciuksessa (Re:Create Europe)",
+        "deadline": "2027-01-31T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://allianceofacademies.eu/open-calls/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Krakova, Puola"
+          ],
+          [
+            "Raha",
+            "Palkkio 1 000 € brutto + matkat enintään 350 € (+150 € vihreä matka) + materiaalit; 31.3.–30.4.2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Musiikki mukana. Epävarma: suunnattu uran alkuvaiheen taiteilijoille (n. 2–5 v. ammattikokemusta)."
+          ]
+        ]
+      }
+    ],
     "professuurit": [],
     "kilpailut": [],
     "deadlinevahti": []
