@@ -144,9 +144,9 @@ ${raha&&!isOpen?`<div class="raha">${esc(raha)}</div>`:""}</div>${buttons(i,fals
 <div class="big"><b>${d?`Deadline ${VK[d.getDay()]} ${dstr(d)}`:"Jatkuva haku – ei deadlinea"}</b><span>${time}${time&&dtxt?" · ":""}${dtxt}</span></div>
 <dl>${rows}</dl>${buttons(i,true)}</div></div></article></div>`}
 function render(){tabs();if(cur==="tilastot"){stats();return}const xs=(D.lists[cur]||[]).slice(),dk=i=>i.deadline||"9999",s=(p,q)=>dk(p)<dk(q)?-1:1;
-const gone=i=>i.mennyt||mark(i)==="Tarpeeton"||mark(i)==="Tehty";const act=xs.filter(i=>!gone(i)).sort(s),done=xs.filter(i=>mark(i)==="Tehty").sort(s),rest=xs.filter(i=>gone(i)&&mark(i)!=="Tehty").sort(s);
+const gone=i=>i.mennyt||mark(i)==="Tarpeeton"||mark(i)==="Tehty";const act=xs.filter(i=>!gone(i)).sort(s),rest=xs.filter(gone).sort(s);
 let h="",lw="";for(const i of act){const d=pd(i.deadline);const w=d?`Viikko ${week(d)} · ${KK[d.getMonth()]}`:"Jatkuva haku";if(w!==lw){h+=`<div class="wk">${w}</div>`;lw=w}h+=card(i)}
-if(done.length)h+=`<div class="wk">Tehdyt</div>`+done.map(card).join("");if(rest.length)h+=`<div class="wk">Tarpeettomat ja menneet</div>`+rest.map(card).join("");
+if(rest.length)h+=`<div class="wk">Tehdyt, tarpeettomat ja menneet</div>`+rest.map(card).join("");
 document.getElementById("list").innerHTML=xs.length?`<div class="tl">${h}</div>`:'<p class="empty">Ei kohteita tällä hetkellä ☀️</p>'}
 function stats(){
 const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["top5","Top 5"]];
