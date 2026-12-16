@@ -2,6 +2,19 @@
 
 Tämä ohje täydentää hakuagentin sääntöjä. Lue se ennen jokaista hakua ja noudata sitä. Testiajo 16.12.2026 löysi alle kymmenesosan siitä, mitä Musen agentti löysi, koska hakuja oli liian vähän ja ne olivat liian yleisiä. Alla olevat kohdat korjaavat sen.
 
+## 0. Ensisijaiset lähteet (tarkistetaan joka ajossa)
+
+Nämä kaksi lähdettä käydään läpi ensimmäisinä ja kokonaan, jokaisessa ajossa:
+
+- **composers.fi** (Suomen Säveltäjät): apurahat https://composers.fi/saveltajille/apurahat/ (Sibelius-rahasto, Madetoja-säätiö, matka-avustukset, sävellyskonserttituet), residenssit https://composers.fi/saveltajille/residenssit/, kalenterin kategoriat kilpailut https://composers.fi/tapahtumatyyppi/kilpailut/, teoshaut https://composers.fi/tapahtumatyyppi/teoshaut/ ja residenssihaut https://composers.fi/tapahtumatyyppi/residenssihaut/. Avaa jokainen ilmoitus.
+- **TINFO** (tinfo.fi): https://www.tinfo.fi/fi/Apurahavahti, https://www.tinfo.fi/fi/tags/Apurahat ja https://www.tinfo.fi/fi/Avoimia-hakuja. Avaa jokainen ilmoitus. Merkitse erikseen haut, joissa on jatkuva haku (ei deadlinea).
+
+Lisäksi klaavi.fi (Sibelius-rahasto, Musiikintekijöiden rahasto, Teoston kulttuurisäätiö, Madetoja-säätiö) ja musicfinland.fi.
+
+## 0b. Jatkuvan haun kohteet
+
+Haut, joissa on jatkuva haku (ei deadlinea), eivät kuulu Residenssit-, Professuurit- tai Kilpailut-listoille, koska niillä ei ole deadlinea aikaikkunassa. Ne ovat Top 5 -ajon käytössä: Top 5 -ajo valitsee niistä 1–2 Miikalle sopivaa (esim. säveltäjille tai musiikintekijöille suunnattua) kohdetta, mieluiten joka viikko ainakin yhden, jota ei ole ennen näytetty (data.json: jatkuvat_naytetty).
+
 ## 1. Aikaikkuna kuukausi kerrallaan
 
 Ikkuna alkaa tästä päivästä ja päättyy 8 viikon päähän. Hae jokaiselle ikkunaan osuvalle kuukaudelle erikseen, myös kuluvalle kuukaudelle (esim. "deadline December 2026", "Bewerbungsschluss Dezember 2026", "hakuaika joulukuu"). Pelkkä "ensi kuu" -haku jättää lähimmät, kiireellisimmät haut löytymättä.

@@ -9,12 +9,13 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
 ```
 {
   "paivitetty": "2026-12-21T12:55",            // Berliinin aikaa
+  "jatkuvat_naytetty": ["id", ...],             // Top 5:ssä jo näytetyt jatkuvan haun kohteet
   "lists": {
     "top5" | "residenssit" | "professuurit" | "kilpailut": [
       {
         "id": "pysyva-tunniste",                 // sama id joka päivityksessä
         "nimi": "Kohteen nimi",
-        "deadline": "2027-01-15T23:59",          // Berliinin aikaa, tai pelkkä päivä
+        "deadline": "2027-01-15T23:59",          // Berliinin aikaa, pelkkä päivä, tai null jatkuvalle haulle
         "kiire": true,                           // listan kiireikkunan sisällä
         "mennyt": false,
         "uusi": true,                            // löydetty tällä viikolla
