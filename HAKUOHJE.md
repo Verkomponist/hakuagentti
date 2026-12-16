@@ -73,5 +73,6 @@ Pisteet 0–10 (alle 5 näytetään kokoontaitettuna). Kuratoitu Miikan merkint�
 - **Muoto:** jos tässä vaiheessa riittää abstrakti, +1.
 - **Sijainti:** Pohjoismaat ja Keski-Eurooppa +2, muu Eurooppa +1, muualla 0 (aihe painaa sijaintia enemmän: hyvä aihe kelpaa myös Chilessä tai USA:ssa).
 - **Koko ja arvostus:** 0–2.
+- **Matkarahoitus:** järjestäjä tarjoaa matka-apurahoja tai kattaa matkat +1. Kaukaisissa kohteissa (esim. Etelä-Amerikka) ilman matkarahoitusta mainitse se Kelpoisuus-kentässä – abstraktin voi silti lähettää.
 - **Miinukset:** opiskelijakonferenssi −2 (väitöskirjatutkijoiden järjestämä mutta kaikille avoin −1), kaupallinen konferenssijärjestäjä −2, julkaisumaksu (APC) −1.
 - **TENOR** (International Conference on Technologies for Music Notation and Representation) otetaan aina listalle, kun siitä tulee tietoa (seuraava kutsu, päivät, paikka), pisteet 10. Tarkista joka ajossa tenor-conference.org ja edellisen järjestäjän sivut.

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cornell-music-style-ai-2027@hakuagentti
+DTSTAMP:20261216T221411Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 21.12. ”Music and Style in the Age of AI” – symposium\, 
+ Cornell University
+DESCRIPTION:Deadline 21.12.2026 klo 05.59 (Berliinin aikaa)\nTyyppi: Konf
+ erenssi\nPaikka ja aika: Cornell University\, Ithaca NY\, USA · 9.–11.
+ 4.2027\nAihe: Tekoäly ja musiikin tyyli: arvo ja maku\, koneellinen tuot
+ anto\, estetiikka\, tekijyys\, metodologia ja pedagogiikka\nPisteet: 8/10
+  – aihe: tekoäly musiikissa +5\, vain abstrakti +1\, matka-apurahoja t
+ arjolla +1\, symposium +1\, USA 0\nRaha: Hyväksytyt voivat hakea matka-a
+ purahaa (rajoitetusti)\; ateriat tarjotaan\; ei osallistumismaksua\nKelpo
+ isuus: Abstrakti 250–300 sanaa lomakkeella (forms.gle/3kv53Po6bzzCB5Rx6
+ )\, 20 min esitelmä\; kaikki uran vaiheet. Alkuperäinen DL 20.12.2026 k
+ lo 23.59 EST. Päätökset tammikuun lopussa.\nhttps://events.cornell.edu
+ /event/call-for-papers-music-and-style-in-theage-of-ai-a-symposium-cu-mus
+ ic
+URL:https://events.cornell.edu/event/call-for-papers-music-and-style-in-t
+ heage-of-ai-a-symposium-cu-music
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ”Music and Style in the Age of AI” 
+ – symposium\, Cornell University
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
