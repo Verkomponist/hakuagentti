@@ -41,3 +41,7 @@ Kirjaa issuet pysyvästi data.json-tiedostoon (kenttä `muutettu` = viimeisimmä
 3. `python3 apply_marks.py --close <numerot>` – kommentoi ja sulkee issuet (vasta pushin jälkeen).
 
 Ensimmäinen maanantaiajo (Residenssit ja apurahat) tekee tämän aina ennen hakua. Miikan merkintöjä ei muuteta muuten.
+
+## Konferenssit (testivaihe)
+
+`lists.konferenssit`: konferenssit ja julkaisujen call for papers -haut. deadline = abstraktin/artikkelin jättöpäivä, kiireikkuna 14 päivää. Lisäkenttä `pisteet` (0–10): aihe (laulajan ja säveltäjän kommunikaatio, vokaalisävellys, notaatio/graafinen notaatio, tekoäly musiikissa, (kokeellinen) musiikkiteatteri, ooppera), sijainti (Pohjoismaat ja Keski-Eurooppa eniten) ja koko/arvostus. Perustelu tiedot-kentässä ["Pisteet", "7/10 – ..."]. Sivu näyttää alle 5 pisteen kohteet kokoontaitettuina. Miika kuratoi merkinnöillä (Tärkeä = osuma, Tarpeeton = ohilyönti); pisteytystä tarkennetaan niiden perusteella ennen kuin haku lisätään maanantain ajoihin.

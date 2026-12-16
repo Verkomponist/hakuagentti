@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:issme-2027-munich@hakuagentti
+DTSTAMP:20261216T220034Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:DL 31.12. ISSME 2027 – International Symposium on the Sociology
+  of Music Education
+DESCRIPTION:Deadline 31.12.2026\nTyyppi: Konferenssi\nPaikka ja aika: LMU
+  München\, Saksa · 7.–10.6.2027\nAihe: Musiikkikasvatuksen sosiologia
+ \nPisteet: 2/10 – Keski-Eurooppa +2\, aihe ei osu 0\nKelpoisuus: Esitel
+ mä- ja paneeliehdotukset\; kieli englanti.\nhttps://www.lmu.de/kunstwiss
+ enschaften/de/aktuelles/newsuebersicht/news/call-for-papers-issme-2027-8c
+ d66891.html
+URL:https://www.lmu.de/kunstwissenschaften/de/aktuelles/newsuebersicht/ne
+ ws/call-for-papers-issme-2027-8cd66891.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ISSME 2027 – International Symposium on
+  the Sociology of Music Education
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

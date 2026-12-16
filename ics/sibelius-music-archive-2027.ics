@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sibelius-music-archive-2027@hakuagentti
+DTSTAMP:20261216T220034Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.10. VIII Sibelius Academy Symposium on Music History: ”Mu
+ sic and the Archive”
+DESCRIPTION:Deadline 15.10.2026\nTyyppi: Konferenssi\nPaikka ja aika: Mus
+ iikkitalo\, Helsinki · 26.–28.5.2027\nAihe: Musiikkihistoria ja arkist
+ ot\nPisteet: 3/10 – Suomi +2\, aihe ei osu\, keskikokoinen +1\nKelpoisu
+ us: Haku päättyi 15.10.2026 – mukana kalibrointia varten.\nhttps://st
+ udent.uniarts.fi/articles/news/call-for-papers-music-and-the-archive-frag
+ mentary-and-fragile-histories/
+URL:https://student.uniarts.fi/articles/news/call-for-papers-music-and-th
+ e-archive-fragmentary-and-fragile-histories/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: VIII Sibelius Academy Symposium on Music 
+ History: ”Music and the Archive”
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

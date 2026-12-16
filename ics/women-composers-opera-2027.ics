@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:women-composers-opera-2027@hakuagentti
+DTSTAMP:20261216T220034Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 14.6. ”Komponistinnen für die Oper” – kansainvälinen k
+ onferenssi
+DESCRIPTION:Deadline 14.6.2026\nTyyppi: Konferenssi\nPaikka ja aika: Staa
+ tstheater Nürnberg\, Saksa · 18.–19.5.2027\nAihe: Naissäveltäjien o
+ opperat: sävellys\, julkaiseminen\, esittäminen\nPisteet: 7/10 – aihe
+ : ooppera +3\, Keski-Eurooppa +2\, teatterin ja tutkimuksen yhteistyö +2
+ \nKelpoisuus: Haku päättyi 14.6.2026. Järjestäjät aikoivat kattaa ma
+ tkat ja majoituksen – mukana kalibrointia varten.\nhttps://www.fimt.uni
+ -bayreuth.de/pool/dokumente/CfPs/CfP_Komponistinnen_fuer_die_Oper_ENG.pdf
+URL:https://www.fimt.uni-bayreuth.de/pool/dokumente/CfPs/CfP_Komponistinn
+ en_fuer_die_Oper_ENG.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ”Komponistinnen für die Oper” – ka
+ nsainvälinen konferenssi
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

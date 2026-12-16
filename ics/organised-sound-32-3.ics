@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:organised-sound-32-3@hakuagentti
+DTSTAMP:20261216T220034Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:DL 15.1. Organised Sound 32/3: ”Art and Craft in Electroacousti
+ c Music”
+DESCRIPTION:Deadline 15.1.2027\nTyyppi: Julkaisu (CfP)\nPaikka ja aika: O
+ rganised Sound (Cambridge University Press)\, joulukuu 2027\nAihe: Taito\
+ , käsityö ja työ elektroakustisessa musiikissa\nPisteet: 3/10 – arvo
+ stettu lehti +2\, aihe sivuaa (sävellystyö) +1\nKelpoisuus: Koko artikk
+ eli 15.1.2027. Linkki on toimittajien kutsu postituslistalla.\nhttps://gr
+ oups.google.com/g/cec-conference/c/R9o-XRhyVYs
+URL:https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Organised Sound 32/3: ”Art and Craft in
+  Electroacoustic Music”
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

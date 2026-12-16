@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:composition-crisis-klagenfurt@hakuagentti
+DTSTAMP:20261216T220034Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 15.9. Symposium ”Composition & Crisis”
+DESCRIPTION:Deadline 15.9.2026\nTyyppi: Konferenssi\nPaikka ja aika: Gust
+ av Mahler Privatuniversität\, Klagenfurt\, Itävalta · 5.–7.3.2027\nA
+ ihe: Säveltäminen ja kriisi: miksi ja kenelle sävelletään\nPisteet: 
+ 6/10 – aihe: säveltäminen +3\, Keski-Eurooppa +2\, pieni symposium +1
+ \nKelpoisuus: Haku päättyi 15.9.2026 – mukana kalibrointia varten.\nh
+ ttps://srishtimanipalinstitute.in/research_blog/symposium-compostion-cris
+ is_call-for-papers/
+URL:https://srishtimanipalinstitute.in/research_blog/symposium-compostion
+ -crisis_call-for-papers/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Symposium ”Composition & Crisis”
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

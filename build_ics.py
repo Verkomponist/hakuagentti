@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Luo ics/<id>.ics jokaiselle data.json-kohteelle. Aja ennen committia."""
 import json, os, datetime, re
-IKKUNA = {"residenssit": 7, "professuurit": 14, "kilpailut": 28}
+IKKUNA = {"residenssit": 7, "professuurit": 14, "kilpailut": 28, "konferenssit": 14}
 d = json.load(open("data.json", encoding="utf-8"))
 os.makedirs("ics", exist_ok=True)
 def esc(s): return str(s).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")

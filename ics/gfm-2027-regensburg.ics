@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gfm-2027-regensburg@hakuagentti
+DTSTAMP:20261216T220034Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:DL 15.2. Gesellschaft für Musikforschung\, 79. Jahrestagung ”M
+ usik und Spiel”
+DESCRIPTION:Deadline 15.2.2027\nTyyppi: Konferenssi\nPaikka ja aika: Rege
+ nsburg\, Saksa · 29.9.–2.10.2027\nAihe: Musiikki ja leikki/peli: sää
+ ntöpohjaisuus\, sattuma\, kokeellisuus\, näyttämöllistäminen\, osall
+ istuminen\nPisteet: 5/10 – Keski-Eurooppa +2\, iso saksalainen musiikin
+ tutkimuksen vuosikokous +2\, aihe osin (kokeellisuus\, näyttämö) +1\nK
+ elpoisuus: Abstrakti 250 sanaa + bio ConfTool-järjestelmään\; saksa ta
+ i englanti. Haku avautui 15.12.2026.\nhttps://www.uni-regensburg.de/philo
+ sophie-kunst-geschichte-gesellschaft/institut-fuer-musikwissenschaft/aktu
+ elles/gfm-tagung-2027
+URL:https://www.uni-regensburg.de/philosophie-kunst-geschichte-gesellscha
+ ft/institut-fuer-musikwissenschaft/aktuelles/gfm-tagung-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Gesellschaft für Musikforschung\, 79. Ja
+ hrestagung ”Musik und Spiel”
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

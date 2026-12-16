@@ -3707,6 +3707,722 @@
           ]
         ]
       }
+    ],
+    "konferenssit": [
+      {
+        "id": "tvrc-2027",
+        "nimi": "Theatrical Voice Research Centre Conference 2027",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.surrey.ac.uk/news/theatrical-voice-research-centre-conference-2027-call-papers",
+        "pisteet": 7,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Newcastle University, Iso-Britannia · 3.–5.6.2027"
+          ],
+          [
+            "Aihe",
+            "Teatraalinen ääni: laulu ja puhe, laulun roolit teatterissa, äänen pedagogiikka; myös lecture recital -esitykset"
+          ],
+          [
+            "Pisteet",
+            "7/10 – aihe: ääni ja musiikkiteatteri +4, Eurooppa +1, keskikokoinen verkosto +1, lecture recital -muoto +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Abstrakti 250 sanaa + bio 120 sanaa sähköpostilla; avoin myös taiteilijoille ja ammattilaisille. Osallistumismaksua ei mainita."
+          ]
+        ]
+      },
+      {
+        "id": "cmj-ai-aesthetics",
+        "nimi": "Computer Music Journal: ”Is there an Aesthetic of AI Music?”",
+        "deadline": "2027-02-01",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://groups.google.com/g/musicalmetacreation/c/GQFVNhzH9HI",
+        "pisteet": 7,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Julkaisu (CfP)"
+          ],
+          [
+            "Paikka ja aika",
+            "Computer Music Journal (MIT Press), erikoisnumero"
+          ],
+          [
+            "Aihe",
+            "Tekoälymusiikin estetiikka, algoritmin suunnittelu sävellyksenä"
+          ],
+          [
+            "Pisteet",
+            "7/10 – aihe: tekoäly musiikissa +4, arvostettu lehti +3"
+          ],
+          [
+            "Kelpoisuus",
+            "Abstrakti vapaaehtoinen 1.2.2027 (palautetta varten); koko artikkeli 1.8.2027. Linkki on toimittajien julkaisema kutsu postituslistalla."
+          ]
+        ]
+      },
+      {
+        "id": "gfm-2027-regensburg",
+        "nimi": "Gesellschaft für Musikforschung, 79. Jahrestagung ”Musik und Spiel”",
+        "deadline": "2027-02-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.uni-regensburg.de/philosophie-kunst-geschichte-gesellschaft/institut-fuer-musikwissenschaft/aktuelles/gfm-tagung-2027",
+        "pisteet": 5,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Regensburg, Saksa · 29.9.–2.10.2027"
+          ],
+          [
+            "Aihe",
+            "Musiikki ja leikki/peli: sääntöpohjaisuus, sattuma, kokeellisuus, näyttämöllistäminen, osallistuminen"
+          ],
+          [
+            "Pisteet",
+            "5/10 – Keski-Eurooppa +2, iso saksalainen musiikintutkimuksen vuosikokous +2, aihe osin (kokeellisuus, näyttämö) +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Abstrakti 250 sanaa + bio ConfTool-järjestelmään; saksa tai englanti. Haku avautui 15.12.2026."
+          ]
+        ]
+      },
+      {
+        "id": "organised-sound-32-3",
+        "nimi": "Organised Sound 32/3: ”Art and Craft in Electroacoustic Music”",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs",
+        "pisteet": 3,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Julkaisu (CfP)"
+          ],
+          [
+            "Paikka ja aika",
+            "Organised Sound (Cambridge University Press), joulukuu 2027"
+          ],
+          [
+            "Aihe",
+            "Taito, käsityö ja työ elektroakustisessa musiikissa"
+          ],
+          [
+            "Pisteet",
+            "3/10 – arvostettu lehti +2, aihe sivuaa (sävellystyö) +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Koko artikkeli 15.1.2027. Linkki on toimittajien kutsu postituslistalla."
+          ]
+        ]
+      },
+      {
+        "id": "mdpi-arts-theatre-symptoms",
+        "nimi": "Arts (MDPI): ”Theatre Symptoms – Between Avant-Garde and VR/AI”",
+        "deadline": "2027-01-05",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.mdpi.com/journal/arts/special_issues/Z5EO3BY07V",
+        "pisteet": 3,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Julkaisu (CfP)"
+          ],
+          [
+            "Paikka ja aika",
+            "Arts (MDPI), erikoisnumero"
+          ],
+          [
+            "Aihe",
+            "Avantgarde-teatteri, VR ja tekoäly teatterissa"
+          ],
+          [
+            "Pisteet",
+            "3/10 – kokeellinen teatteri +2, tekoäly +2, julkaisumaksu −1"
+          ],
+          [
+            "Kelpoisuus",
+            "Avoin taiteilijoille ja tutkijoille. MDPI perii julkaisumaksun (APC); summaa ei tarkistettu."
+          ]
+        ]
+      },
+      {
+        "id": "sysmus27-helsinki",
+        "nimi": "SysMus27 – International Conference of Students of Systematic Musicology",
+        "deadline": "2027-02-07",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.helsinki.fi/en/conferences/sysmus27/call-abstracts",
+        "pisteet": 2,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Helsingin yliopisto · 2027 (päivät eivät näkyneet hakusivulla)"
+          ],
+          [
+            "Aihe",
+            "Musiikin havaitseminen, kognitio, psykologia, musiikkiterapia, mallinnus"
+          ],
+          [
+            "Pisteet",
+            "2/10 – Pohjoismaat +2, aihe ei osu (systemaattinen musiikkitiede), opiskelijakonferenssi 0"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: tarkoitettu opiskelijoille ja varhaisen uran tutkijoille."
+          ]
+        ]
+      },
+      {
+        "id": "issme-2027-munich",
+        "nimi": "ISSME 2027 – International Symposium on the Sociology of Music Education",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.lmu.de/kunstwissenschaften/de/aktuelles/newsuebersicht/news/call-for-papers-issme-2027-8cd66891.html",
+        "pisteet": 2,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "LMU München, Saksa · 7.–10.6.2027"
+          ],
+          [
+            "Aihe",
+            "Musiikkikasvatuksen sosiologia"
+          ],
+          [
+            "Pisteet",
+            "2/10 – Keski-Eurooppa +2, aihe ei osu 0"
+          ],
+          [
+            "Kelpoisuus",
+            "Esitelmä- ja paneeliehdotukset; kieli englanti."
+          ]
+        ]
+      },
+      {
+        "id": "public-humanities-postcolonial",
+        "nimi": "Public Humanities (CUP): ”Musical Commemorations and Contestations in Postcolonial Contexts”",
+        "deadline": "2027-02-01",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://call-for-papers.sas.upenn.edu/cfp/2026/07/17/musical-commemorations-and-contestations-in-postcolonial-contexts",
+        "pisteet": 1,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Julkaisu (CfP)"
+          ],
+          [
+            "Paikka ja aika",
+            "Public Humanities (Cambridge University Press), erikoisnumero"
+          ],
+          [
+            "Aihe",
+            "Musiikki ja tanssi postkoloniaalisessa muistamisessa"
+          ],
+          [
+            "Pisteet",
+            "1/10 – aihe ei osu, avoin lehti +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Open access -lehti."
+          ]
+        ]
+      },
+      {
+        "id": "anats-amplify-2027",
+        "nimi": "ANATS Amplify 2027 – laulunopettajien konferenssi",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://form.jotform.com/262383380341858",
+        "pisteet": 1,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Sunshine Coast, Australia · 1.–4.7.2027"
+          ],
+          [
+            "Aihe",
+            "Laulun pedagogiikka ja laulamisen ammatti"
+          ],
+          [
+            "Pisteet",
+            "1/10 – laulu +1, kaukana −1, pedagogiikka 0"
+          ],
+          [
+            "Kelpoisuus",
+            "Esitelmä, lecture recital tai työpaja."
+          ]
+        ]
+      },
+      {
+        "id": "stage-reimagined-2027",
+        "nimi": "”The Stage Reimagined” – International Conference on Drama and Theatre",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://call-for-papers.sas.upenn.edu/node/109077",
+        "pisteet": 1,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "London Centre for Interdisciplinary Research, Lontoo · 2027"
+          ],
+          [
+            "Aihe",
+            "Teatterin perinteet ja tulevaisuus"
+          ],
+          [
+            "Pisteet",
+            "1/10 – teatteri +1, kaupallinen järjestäjä −1, laaja aihe 0"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kaupallinen konferenssijärjestäjä, osallistumismaksu todennäköinen; ei tarkistettu."
+          ]
+        ]
+      },
+      {
+        "id": "tenor-2027-ghent",
+        "nimi": "TENOR 2027 – Technologies for Music Notation and Representation",
+        "deadline": "2026-11-21",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://orpheusinstituut.be/en/news/tenor2027",
+        "pisteet": 9,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Orpheus Instituut, Gent, Belgia · 21.–23.4.2027"
+          ],
+          [
+            "Aihe",
+            "Notaatio ja representaatio; teema: elektronisen musiikin notaatio"
+          ],
+          [
+            "Pisteet",
+            "9/10 – aihe: notaatio +4, Keski-Eurooppa +2, alan tärkein notaatiokonferenssi +3"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 21.11.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "ncmm-2027-lisbon",
+        "nimi": "NOVA Contemporary Music Meeting 2027: ”Displaced Sounds: Music and Algorithms”",
+        "deadline": "2026-12-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://fabricadesites.fcsh.unl.pt/ncmm/call-for-papers-3/",
+        "pisteet": 8,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Lissabon/Mafra, Portugali · 5.–7.5.2027"
+          ],
+          [
+            "Aihe",
+            "Musiikki ja algoritmit; mm. graafinen ja kokeellinen notaatio"
+          ],
+          [
+            "Pisteet",
+            "8/10 – aihe: algoritmit/tekoäly +3, graafinen notaatio +3, Eurooppa +1, keskikokoinen +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 15.12.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "women-composers-opera-2027",
+        "nimi": "”Komponistinnen für die Oper” – kansainvälinen konferenssi",
+        "deadline": "2026-06-14",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.fimt.uni-bayreuth.de/pool/dokumente/CfPs/CfP_Komponistinnen_fuer_die_Oper_ENG.pdf",
+        "pisteet": 7,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Staatstheater Nürnberg, Saksa · 18.–19.5.2027"
+          ],
+          [
+            "Aihe",
+            "Naissäveltäjien oopperat: sävellys, julkaiseminen, esittäminen"
+          ],
+          [
+            "Pisteet",
+            "7/10 – aihe: ooppera +3, Keski-Eurooppa +2, teatterin ja tutkimuksen yhteistyö +2"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 14.6.2026. Järjestäjät aikoivat kattaa matkat ja majoituksen – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "composition-crisis-klagenfurt",
+        "nimi": "Symposium ”Composition & Crisis”",
+        "deadline": "2026-09-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://srishtimanipalinstitute.in/research_blog/symposium-compostion-crisis_call-for-papers/",
+        "pisteet": 6,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Gustav Mahler Privatuniversität, Klagenfurt, Itävalta · 5.–7.3.2027"
+          ],
+          [
+            "Aihe",
+            "Säveltäminen ja kriisi: miksi ja kenelle sävelletään"
+          ],
+          [
+            "Pisteet",
+            "6/10 – aihe: säveltäminen +3, Keski-Eurooppa +2, pieni symposium +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 15.9.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "tosc-santiago-2027",
+        "nimi": "Transnational Opera Studies Conference – TOSC@Santiago 2027",
+        "deadline": "2026-10-01",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.musikforschung.de/call_for_papers/transnational-opera-studies-conference/",
+        "pisteet": 6,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Santiago, Chile · 21.–23.7.2027"
+          ],
+          [
+            "Aihe",
+            "Oopperatutkimus laajasti, myös lecture recital -muodot"
+          ],
+          [
+            "Pisteet",
+            "6/10 – aihe: ooppera +3, alan johtava konferenssi +3, kaukana 0"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 1.10.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "ims-2027-stavanger",
+        "nimi": "IMS 2027 ”Musical Ecosystems” – 22nd Quinquennial IMS Congress",
+        "deadline": "2026-06-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.musikforschung.de/call_for_papers/ims2027-musical-ecosystems-22nd-quinquennial-ims-congress/",
+        "pisteet": 6,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Stavanger, Norja · 2.–6.8.2027"
+          ],
+          [
+            "Aihe",
+            "Musiikintutkimus laajasti; oma kategoria taiteelliselle tutkimukselle"
+          ],
+          [
+            "Pisteet",
+            "6/10 – Pohjoismaat +2, erittäin iso +3, taiteellinen tutkimus mukana +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 15.6.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "evomusart-2027",
+        "nimi": "EvoMusArt 2027 – AI in Music, Sound, Art and Design",
+        "deadline": "2026-11-01",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.evostar.org/2027/evomusart/",
+        "pisteet": 5,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "evostar 2027 · 31.3.–2.4.2027"
+          ],
+          [
+            "Aihe",
+            "Tekoäly ja laskennallinen luovuus taiteessa"
+          ],
+          [
+            "Pisteet",
+            "5/10 – aihe: tekoäly +4, tekninen painotus −1, sijainti tarkistamatta"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 1.11.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "muk-artistic-research-2027",
+        "nimi": "MUK Artistic Research Conference ”Back to Practice”",
+        "deadline": "2026-09-13",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://muk.ac.at/fileadmin/mediafiles/documents/Doktorat/MUK_Call_for_Contributions_Artistic_Research_Conference.pdf",
+        "pisteet": 5,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "MUK, Wien, Itävalta · 18.–20.1.2027"
+          ],
+          [
+            "Aihe",
+            "Taiteellinen tutkimus, praktiikka tiedon tuottamisena"
+          ],
+          [
+            "Pisteet",
+            "5/10 – taiteellinen tutkimus +2, Keski-Eurooppa +2, väitöskirjatutkijoiden järjestämä +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 13.9.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "sibelius-music-archive-2027",
+        "nimi": "VIII Sibelius Academy Symposium on Music History: ”Music and the Archive”",
+        "deadline": "2026-10-15",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://student.uniarts.fi/articles/news/call-for-papers-music-and-the-archive-fragmentary-and-fragile-histories/",
+        "pisteet": 3,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Musiikkitalo, Helsinki · 26.–28.5.2027"
+          ],
+          [
+            "Aihe",
+            "Musiikkihistoria ja arkistot"
+          ],
+          [
+            "Pisteet",
+            "3/10 – Suomi +2, aihe ei osu, keskikokoinen +1"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 15.10.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "cms-2027-reykjavik",
+        "nimi": "College Music Society 2027 International Conference",
+        "deadline": "2026-05-13",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.music.org/2027-intl-papers-and-demos.html",
+        "pisteet": 3,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Reykjavík, Islanti · 6.–12.6.2027"
+          ],
+          [
+            "Aihe",
+            "Musiikin tekeminen, esittäminen, tutkimus ja opetus laajasti"
+          ],
+          [
+            "Pisteet",
+            "3/10 – Pohjoismaat +2, laaja aihe +1, vaatii CMS-jäsenyyden 0"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 13.5.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      },
+      {
+        "id": "c21mp-fsu-2027",
+        "nimi": "”Music and the Extended Mind” (C21MP)",
+        "deadline": "2026-07-07",
+        "kiire": false,
+        "mennyt": true,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://music.fsu.edu/c21mp/",
+        "pisteet": 3,
+        "tiedot": [
+          [
+            "Tyyppi",
+            "Konferenssi"
+          ],
+          [
+            "Paikka ja aika",
+            "Florida State University, USA · 5.–6.5.2027"
+          ],
+          [
+            "Aihe",
+            "Musiikillinen älykkyys, generatiivinen teknologia, taiteellinen tutkimus"
+          ],
+          [
+            "Pisteet",
+            "3/10 – tekoäly +2, taiteellinen tutkimus +1, USA 0"
+          ],
+          [
+            "Kelpoisuus",
+            "Haku päättyi 7.7.2026 – mukana kalibrointia varten."
+          ]
+        ]
+      }
     ]
   },
   "jatkuvat_naytetty": [
