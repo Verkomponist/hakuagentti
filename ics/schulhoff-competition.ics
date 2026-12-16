@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:schulhoff-competition@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 1.1. Schulhoff Competition
+DESCRIPTION:Deadline 1.1.2027\nMaa ja kaupunki: Wien\, Itävalta\nKokoonp
+ ano\, maksu ja palkinto: jousikamari\, maksu 35 €\, ei rahapalkintoa\nK
+ elpoisuus: Lähde: Musen lista\, ei vielä tarkistettu virallisesta läht
+ eestä.\nhttps://www.schulhoffcompetition.com/terms-and-conditions/
+URL:https://www.schulhoffcompetition.com/terms-and-conditions/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Schulhoff Competition
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

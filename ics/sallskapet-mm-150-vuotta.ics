@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sallskapet-mm-150-vuotta@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 31.12. Sällskapet MM 150 vuotta
+DESCRIPTION:Deadline 31.12.2026\nLista: Kilpailut\nMiksi: Kiire (31.12.)\
+ ; 30 000 € palkintopotti\, kotimainen kuorokilpailu\, jo kalenterissa.\
+ nMaa ja kaupunki: Helsinki\, Suomi\nKokoonpano: mieskuoro TTBB a cappella
+ \, 2–6 min\, teema "Ansvar"\nOsallistumismaksu: ei mainittu (säännöt
+  muntramusikanter.fi)\nPalkinto: palkintopotti 30 000 €\nKelpoisuus: Ka
+ nsainvälinen\, nimimerkillä. Epävarma: tarkemmat säännöt muntramusi
+ kanter.fi.\nhttps://composers.fi/tapahtuma/19048/
+URL:https://composers.fi/tapahtuma/19048/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Sällskapet MM 150 vuotta
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

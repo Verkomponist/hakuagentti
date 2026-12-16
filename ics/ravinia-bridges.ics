@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ravinia-bridges@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 8.1. Ravinia Bridges
+DESCRIPTION:Deadline 8.1.2027\nMaa ja kaupunki: Highland Park\, USA\nKoko
+ onpano\, maksu ja palkinto: jousikvartetti + jazz-combo\, enint. 3 × $2 
+ 500\nKelpoisuus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista
+ \, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www.ravinia.o
+ rg/programs/steans/for-fellows
+URL:https://www.ravinia.org/programs/steans/for-fellows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Ravinia Bridges
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

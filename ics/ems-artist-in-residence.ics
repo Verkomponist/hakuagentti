@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ems-artist-in-residence@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:DL 31.12. EMS Artist-in-Residence
+DESCRIPTION:Deadline 31.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Tuk
+ holma\, Ruotsi\nRaha: Ilmainen studioaika\; ei matka- tai asumiskuluja\nK
+ elpoisuus: Ammattimaiset elektroakustisen musiikin säveltäjät ja ään
+ itaiteilijat\, jotka asuvat Ruotsin ulkopuolella.\nhttps://elektronmusiks
+ tudion.se/en/our-studios/ems-artist-in-residence-program/
+URL:https://elektronmusikstudion.se/en/our-studios/ems-artist-in-residenc
+ e-program/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: EMS Artist-in-Residence
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

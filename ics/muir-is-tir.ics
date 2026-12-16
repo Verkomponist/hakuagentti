@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:muir-is-tir@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:DL 29.1. Muir is Tìr
+DESCRIPTION:Deadline 29.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Hebr
+ idit\, Iso-Britannia\nRaha: maksullinen alk. £895\nKelpoisuus: Lähde: M
+ usen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www
+ .sailbritain.org/muir-is-tir-residency/
+URL:https://www.sailbritain.org/muir-is-tir-residency/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Muir is Tìr
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

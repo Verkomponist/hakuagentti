@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ssw-group-residency@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:DL 13.1. SSW Group Residency
+DESCRIPTION:Deadline 13.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Lums
+ den\, Iso-Britannia\nRaha: maksullinen £600\nKelpoisuus: Lähde: Musen l
+ ista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www.ssw.o
+ rg.uk/group-residency-2027/
+URL:https://www.ssw.org.uk/group-residency-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: SSW Group Residency
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

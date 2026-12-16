@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d-a-i-r-digital-artist-in-residence@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 10.1. D.A.I.R. Digital Artist In Residence
+DESCRIPTION:Deadline 10.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Vene
+ tsia\, Italia\nRaha: majoitus katetaan\nKelpoisuus: Epävarma: kelpoisuus
+  tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta 
+ lähteestä.\nhttps://www.cini.it/en/cini_news/call-for-scholarships-d-a-
+ i-r-digital-artist-in-residence/
+URL:https://www.cini.it/en/cini_news/call-for-scholarships-d-a-i-r-digita
+ l-artist-in-residence/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: D.A.I.R. Digital Artist In Residence
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

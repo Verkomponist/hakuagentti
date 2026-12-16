@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:station-to-station-rupert@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 28.12. Station to Station\, Rupert
+DESCRIPTION:Deadline 28.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Vil
+ na\, Liettua\nRaha: Stipendi\, matkat\, asunto ja studio\nKelpoisuus: EU-
+ kansalaiset tai -asukkaat\; ääni oltava keskeinen media. Epävarma: yle
+ ensä alle 35-vuotiaille\, vanhemmat voivat hakea emerging-perusteella.\n
+ https://rupert.lt/station-to-station-open-call-2027/
+URL:https://rupert.lt/station-to-station-open-call-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Station to Station\, Rupert
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

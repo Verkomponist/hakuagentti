@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vcca-fall-2027@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:DL 15.1. VCCA Fall 2027
+DESCRIPTION:Deadline 15.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Virg
+ inia\, USA\nRaha: hakumaksu $30\, oleskelu $105/pv\nKelpoisuus: Lähde: M
+ usen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www
+ .vcca.com/
+URL:https://www.vcca.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: VCCA Fall 2027
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

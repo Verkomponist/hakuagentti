@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bal-sm@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:DL 27.12. BAL × SM
+DESCRIPTION:Deadline 27.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Rii
+ ka\, Latvia\nRaha: Hakija maksaa 500 €/kk\; ei rahoitusta\nKelpoisuus: 
+ Analogiset mediat\, myös ääni\; studiossa syntetisaattoreita. Kevään
+  (maalis–touko) jakson haku päättyy 2.1.2027.\nhttps://www.skanumezs.
+ lv/en/2026/bal-x-sm-winter-spring-residency-open-call/
+URL:https://www.skanumezs.lv/en/2026/bal-x-sm-winter-spring-residency-ope
+ n-call/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: BAL × SM
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

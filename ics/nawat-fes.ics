@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nawat-fes@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DL 7.1. Nawat Fes
+DESCRIPTION:Deadline 7.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Fès\
+ , Marokko\nRaha: stipendi n. $1 200\nKelpoisuus: Lähde: Musen lista\, ei
+  vielä tarkistettu virallisesta lähteestä.\nhttps://www.nawatfes.org/a
+ pplications.html
+URL:https://www.nawatfes.org/applications.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Nawat Fes
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

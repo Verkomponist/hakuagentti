@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prisms-call-for-scores@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 1.1. PRISMS Call for Scores
+DESCRIPTION:Deadline 1.1.2027\nMaa ja kaupunki: Tempe\, USA\nKokoonpano\,
+  maksu ja palkinto: jousi-/saksofonikvartetti\, joustava kokoonpano tai f
+ ixed media\, ei maksua\, $650\nKelpoisuus: Epävarma: kelpoisuus tarkiste
+ ttava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähteest
+ ä.\nhttps://prismsfestival.com/2027-call-for-scores
+URL:https://prismsfestival.com/2027-call-for-scores
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: PRISMS Call for Scores
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

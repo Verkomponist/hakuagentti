@@ -1,128 +1,54 @@
 {
-  "paivitetty": "2026-12-16T02:05",
+  "paivitetty": "2026-12-16T02:40",
   "lists": {
     "top5": [
       {
-        "id": "villa-decius-art-of-rebuilding-2027",
-        "nimi": "The Art of Rebuilding – residenssi Villa Deciuksessa (Re:Create Europe)",
-        "deadline": "2027-01-31T23:59",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": false,
-        "merkinta": "Tärkeä",
-        "kalenterissa": false,
-        "linkki": "https://allianceofacademies.eu/open-calls/",
-        "tiedot": [
-          [
-            "Lista",
-            "Residenssit ja apurahat"
-          ],
-          [
-            "Miksi",
-            "Merkitty tärkeäksi; kuukauden residenssi lähellä, musiikki mukana."
-          ],
-          [
-            "Tyyppi",
-            "residenssi"
-          ],
-          [
-            "Maa ja kaupunki",
-            "Krakova, Puola"
-          ],
-          [
-            "Raha",
-            "Palkkio 1 000 € brutto + matkat enintään 350 € (+150 € vihreä matka) + materiaalit; 31.3.–30.4.2027"
-          ],
-          [
-            "Kelpoisuus",
-            "Musiikki mukana. Epävarma: suunnattu uran alkuvaiheen taiteilijoille (n. 2–5 v. ammattikokemusta)."
-          ]
-        ]
-      },
-      {
-        "id": "ligeti-zentrum-residency-2027",
-        "nimi": "ligeti zentrum Artists and Scientists in Residency 2027 (HfMT Hamburg)",
-        "deadline": "2027-01-10T23:59",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": false,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://ligeti-zentrum.de/residency-2027",
-        "tiedot": [
-          [
-            "Lista",
-            "Residenssit ja apurahat"
-          ],
-          [
-            "Miksi",
-            "Hyvä kuukausistipendi ja asunto Hampurissa, sound art -painotus."
-          ],
-          [
-            "Tyyppi",
-            "residenssi"
-          ],
-          [
-            "Maa ja kaupunki",
-            "Hamburg, Saksa"
-          ],
-          [
-            "Raha",
-            "1 200 € netto/kk, 3 kk (huhti–kesäkuu 2027) + asunto"
-          ],
-          [
-            "Kelpoisuus",
-            "Avoin kaikille maille, ei ikärajaa; vain yksittäiset hakijat. Läsnäolo Hampurissa säännöllisesti."
-          ]
-        ]
-      },
-      {
-        "id": "berlin-arbeits-recherchestipendien-neue-musik-2027",
-        "nimi": "Arbeits- und Recherchestipendien Neue Musik / Klangkunst 2027 (Berliinin kulttuurihallinto)",
-        "deadline": "2027-01-12T14:00",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": false,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/musik/artikel.82427.php",
-        "tiedot": [
-          [
-            "Lista",
-            "Residenssit ja apurahat"
-          ],
-          [
-            "Miksi",
-            "Iso summa (12 000 €) Berliinissä; kelpoisuus riippuu asuinpaikasta."
-          ],
-          [
-            "Tyyppi",
-            "apuraha"
-          ],
-          [
-            "Rahoittaja",
-            "Senatsverwaltung für Kultur, Berliini"
-          ],
-          [
-            "Raha",
-            "Työskentelyapuraha 12 000 €, tutkimusapuraha 8 000 €; ei hakumaksua"
-          ],
-          [
-            "Kelpoisuus",
-            "Epävarma: vaatii päävakituisen asunnon (Hauptwohnsitz) Berliinissä koko apurahakauden. Yliopistoon kirjoilla olevat ja professorit eivät voi hakea."
-          ]
-        ]
-      },
-      {
-        "id": "muk-dozentur-komposition-neue-medien-2027",
-        "nimi": "Dozentur für Komposition – Schwerpunkt Neue Medien/Elektronik, MUK Wien",
-        "deadline": "2027-01-22",
-        "kiire": false,
+        "id": "kulturakademie-tarabya",
+        "nimi": "Kulturakademie Tarabya",
+        "deadline": "2026-12-21",
+        "kiire": true,
         "mennyt": false,
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://kupf.at/kulturjobs/dozentur-fuer-komposition-%E2%80%95-schwerpunkt-neue-medien-elektronik/",
+        "linkki": "https://kulturakademie-tarabya.de/en/blog_posts/fellowships-for-2027-28-and-2028-29/",
+        "tiedot": [
+          [
+            "Lista",
+            "Residenssit ja apurahat"
+          ],
+          [
+            "Miksi",
+            "Kiire (21.12.); Saksassa asuvalle tarkoitettu fellowship Istanbulissa, kuukausistipendi."
+          ],
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Istanbul, Turkki"
+          ],
+          [
+            "Raha",
+            "Kuukausistipendi (Musen mukaan 2 500 €/kk × 5 + asunto; summaa ei ilmoitusssivulla)"
+          ],
+          [
+            "Kelpoisuus",
+            "Vaatii asuinpaikan ja pääasiallisen työpaikan Saksassa. Säveltäjä mainitaan esimerkkinä tandem-hakijasta. Opiskelijat eivät voi hakea."
+          ]
+        ]
+      },
+      {
+        "id": "professur-w3-fur-komposition-hfm-dresden",
+        "nimi": "Professur W3 für Komposition, HfM Dresden",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tärkeä",
+        "kalenterissa": true,
+        "linkki": "https://stellenangebote.hfmdd.de/jobposting/75b26b46cf3877eae0e593cb17c524c650ecd8720",
         "tiedot": [
           [
             "Lista",
@@ -130,36 +56,36 @@
           ],
           [
             "Miksi",
-            "Pysyvä sävellyksen opetuspaikka Wienissä, elektroniikkapainotus."
+            "Merkitty tärkeäksi; W3-professuuri elektroniseen musiikkiin ja Neue Musikiin, lähellä Berliiniä."
           ],
           [
             "Maa ja kaupunki",
-            "Wien, Itävalta"
+            "Dresden, Saksa"
           ],
           [
             "Palkka",
-            "40 % opetusvelvollisuus (8 h/vko), vähintään 21 503 €/v brutto"
+            "W3, 7 906–9 418 €/kk brutto (100 %)"
           ],
           [
             "Kieli",
-            "ei mainittu (saksankielinen ilmoitus)"
+            "saksa (B2 1,5 vuoden kuluessa)"
           ],
           [
             "Kelpoisuus",
-            "Pysyvä, alkaen lukuvuonna 2027/28. Elektroakustinen ja tietokoneavusteinen sävellys, live-elektroniikka toivottu. Haku sähköpostilla bewerbung@muk.ac.at. Epävarma: linkki on ilmoituksen julkaisusivu, ei MUK:n oma sivu."
+            "Painopisteet elektroninen musiikki, digitaalinen media ja näyttämöllinen sävellys; Hybrid Music Lab ja Neue Musik -maisteriohjelma."
           ]
         ]
       },
       {
-        "id": "via-nova-orchester-2027",
-        "nimi": "via nova – Internationaler Kompositionswettbewerb 2027: Orchester (Jenaer Philharmonie)",
-        "deadline": "2027-01-30T23:59",
-        "kiire": false,
+        "id": "sallskapet-mm-150-vuotta",
+        "nimi": "Sällskapet MM 150 vuotta",
+        "deadline": "2026-12-31",
+        "kiire": true,
         "mennyt": false,
         "uusi": true,
         "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://via-nova-ev.de/?p=4999",
+        "kalenterissa": true,
+        "linkki": "https://composers.fi/tapahtuma/19048/",
         "tiedot": [
           [
             "Lista",
@@ -167,42 +93,108 @@
           ],
           [
             "Miksi",
-            "Orkesteriesitys Weimarissa, lähellä Berliiniä; ei maksua ilman finaalipaikkaa."
+            "Kiire (31.12.); 30 000 € palkintopotti, kotimainen kuorokilpailu, jo kalenterissa."
           ],
           [
             "Maa ja kaupunki",
-            "Weimar, Saksa"
+            "Helsinki, Suomi"
           ],
           [
             "Kokoonpano",
-            "orkesteri, enint. 2.2.2.2 – 4.2.3.0 – 2 lyömäsoitinta – jouset 6.4.4.3.2; ei harppua, pianoa eikä elektroniikkaa; enint. 8 min"
+            "mieskuoro TTBB a cappella, 2–6 min, teema \"Ansvar\""
           ],
           [
             "Osallistumismaksu",
-            "100 € vain finalisteilta"
+            "ei mainittu (säännöt muntramusikanter.fi)"
           ],
           [
             "Palkinto",
-            "yhteensä vähintään 7 000 € (molemmat kilpailut, jaettavissa)"
+            "palkintopotti 30 000 €"
           ],
           [
             "Kelpoisuus",
-            "Kansainvälinen, ikä- tai kansallisuusrajoja ei mainita. Finalistien läsnäolo Weimarissa 10.–13.6.2027."
+            "Kansainvälinen, nimimerkillä. Epävarma: tarkemmat säännöt muntramusikanter.fi."
+          ]
+        ]
+      },
+      {
+        "id": "yl-avoin-savellystilaus-tb",
+        "nimi": "Ylioppilaskunnan Laulajat: avoin sävellystilaus TB-kuoroteoksille a cappella",
+        "deadline": null,
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://composers.fi/tapahtuma/yl-avoin-savellystilaus-tb-aanisille-kuoroteoksille-a-cappella-jatkuva-tilaus/",
+        "tiedot": [
+          [
+            "Lista",
+            "Jatkuva haku"
+          ],
+          [
+            "Miksi",
+            "Säveltäjille suunnattu jatkuva tilaus; maksettu kantaesitysoikeus."
+          ],
+          [
+            "Rahoittaja",
+            "Ylioppilaskunnan Laulajat (YL)"
+          ],
+          [
+            "Raha",
+            "Suomen Säveltäjien suositustilauspalkkiot; YL varaa enint. 6 000 €/v"
+          ],
+          [
+            "Kelpoisuus",
+            "2–4 min TB-kuoroteos a cappella, vähintään 4 ääntä, mikä tahansa kieli; partituuri PDF:nä secretary@yl.fi."
+          ]
+        ]
+      },
+      {
+        "id": "skr-taiteen-liikkuvuusapuraha",
+        "nimi": "Suomen Kulttuurirahasto: taiteen liikkuvuusapuraha",
+        "deadline": null,
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://skr.fi/apuraha/taiteen-liikkuvuusapuraha/",
+        "tiedot": [
+          [
+            "Lista",
+            "Jatkuva haku"
+          ],
+          [
+            "Miksi",
+            "Jatkuva haku; kattaa matkat ja asumisen ulkomaisiin residensseihin ja esityksiin."
+          ],
+          [
+            "Rahoittaja",
+            "Suomen Kulttuurirahasto"
+          ],
+          [
+            "Raha",
+            "3 000–10 000 € kuluapuraha"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki taiteenalat; matka vähintään 2 viikkoa. Arvioinnit 15.4., 15.8. ja 15.12."
           ]
         ]
       }
     ],
     "residenssit": [
       {
-        "id": "ligeti-zentrum-residency-2027",
-        "nimi": "ligeti zentrum Artists and Scientists in Residency 2027 (HfMT Hamburg)",
-        "deadline": "2027-01-10T23:59",
-        "kiire": false,
+        "id": "arcus-research-residency",
+        "nimi": "ARCUS Research Residency",
+        "deadline": "2026-12-16T15:59",
+        "kiire": true,
         "mennyt": false,
-        "uusi": false,
+        "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://ligeti-zentrum.de/residency-2027",
+        "linkki": "https://www.arcus-project.com/en/open-call/",
         "tiedot": [
           [
             "Tyyppi",
@@ -210,28 +202,521 @@
           ],
           [
             "Maa ja kaupunki",
-            "Hamburg, Saksa"
+            "Moriya, Japani"
           ],
           [
             "Raha",
-            "1 200 € netto/kk, 3 kk (huhti–kesäkuu 2027) + asunto"
+            "Hakija maksaa: 270 000 JPY (1 kk), 400 000 JPY (6 vk) tai 520 000 JPY (2 kk); sis. studio ja asunto"
           ],
           [
             "Kelpoisuus",
-            "Avoin kaikille maille, ei ikärajaa; vain yksittäiset hakijat. Läsnäolo Hampurissa säännöllisesti."
+            "Ei kansallisuus-, asuin- tai ikärajoja. Epävarma: säveltäjiä ei mainita erikseen. Alkuperäinen aika 16.12. klo 23.59 JST."
           ]
         ]
       },
       {
-        "id": "berlin-arbeits-recherchestipendien-neue-musik-2027",
-        "nimi": "Arbeits- und Recherchestipendien Neue Musik / Klangkunst 2027 (Berliinin kulttuurihallinto)",
-        "deadline": "2027-01-12T14:00",
-        "kiire": false,
+        "id": "toulon-la-passerelle",
+        "nimi": "Toulon — La Passerelle",
+        "deadline": "2026-12-20",
+        "kiire": true,
         "mennyt": false,
-        "uusi": false,
+        "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/musik/artikel.82427.php",
+        "linkki": "https://www.xhbt.org/open-calls/toulon-la-passerelle-residency-at-pont-du-las",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Toulon, Ranska"
+          ],
+          [
+            "Raha",
+            "35 000 €/v, enint. 70 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "villa-karo-early-career-peer-mentoring",
+        "nimi": "Villa Karo Early Career Peer Mentoring",
+        "deadline": "2026-12-20",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://apply.villakaro.org/apply/pm-sv",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Grand-Popo, Benin"
+          ],
+          [
+            "Raha",
+            "ilmainen 8 vk + 1 200 € matka"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vain Suomessa asuvalle ruotsinkieliselle. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "yaddo",
+        "nimi": "Yaddo",
+        "deadline": "2026-12-20",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://yaddo.org/apply/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Raha",
+            "hakumaksu $40"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "kulturakademie-tarabya",
+        "nimi": "Kulturakademie Tarabya",
+        "deadline": "2026-12-21",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://kulturakademie-tarabya.de/en/blog_posts/fellowships-for-2027-28-and-2028-29/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Istanbul, Turkki"
+          ],
+          [
+            "Raha",
+            "Kuukausistipendi (Musen mukaan 2 500 €/kk × 5 + asunto; summaa ei ilmoitusssivulla)"
+          ],
+          [
+            "Kelpoisuus",
+            "Vaatii asuinpaikan ja pääasiallisen työpaikan Saksassa. Säveltäjä mainitaan esimerkkinä tandem-hakijasta. Opiskelijat eivät voi hakea."
+          ]
+        ]
+      },
+      {
+        "id": "bal-sm",
+        "nimi": "BAL × SM",
+        "deadline": "2026-12-27",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.skanumezs.lv/en/2026/bal-x-sm-winter-spring-residency-open-call/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Riika, Latvia"
+          ],
+          [
+            "Raha",
+            "Hakija maksaa 500 €/kk; ei rahoitusta"
+          ],
+          [
+            "Kelpoisuus",
+            "Analogiset mediat, myös ääni; studiossa syntetisaattoreita. Kevään (maalis–touko) jakson haku päättyy 2.1.2027."
+          ]
+        ]
+      },
+      {
+        "id": "station-to-station-rupert",
+        "nimi": "Station to Station, Rupert",
+        "deadline": "2026-12-28",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://rupert.lt/station-to-station-open-call-2027/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Vilna, Liettua"
+          ],
+          [
+            "Raha",
+            "Stipendi, matkat, asunto ja studio"
+          ],
+          [
+            "Kelpoisuus",
+            "EU-kansalaiset tai -asukkaat; ääni oltava keskeinen media. Epävarma: yleensä alle 35-vuotiaille, vanhemmat voivat hakea emerging-perusteella."
+          ]
+        ]
+      },
+      {
+        "id": "nart-artistic-research-fellowship",
+        "nimi": "NART Artistic Research Fellowship",
+        "deadline": "2026-12-28",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Narva, Viro"
+          ],
+          [
+            "Raha",
+            "1 500 € + tuotanto enint. 1 000 € + matkat enint. 500 € + asunto"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki maat ja alat, musiikki mainittu; 1.5.–30.6.2027; yhteisöllinen tai osallistava praktiikka. Alkuperäinen aika klo 23.59 Viron aikaa."
+          ]
+        ]
+      },
+      {
+        "id": "air-insilo",
+        "nimi": "AIR InSILo",
+        "deadline": "2026-12-30",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://in-silo.com/open_call_2027_stage_1",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Hollabrunn, Itävalta"
+          ],
+          [
+            "Raha",
+            "Palkkio 2 450 € + materiaalit 400 € + matkat 400 € + kuljetus 175 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki taidemuodot; vaihe 1: kolmen lauseen motivaatiokirje ja portfolio. Klo 23.00 CET."
+          ]
+        ]
+      },
+      {
+        "id": "rebuilt-for-flight",
+        "nimi": "ΚΟΙΝΩΝΩ Rebuilt for Flight",
+        "deadline": "2026-12-30",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Tinos, Kreikka"
+          ],
+          [
+            "Raha",
+            "majoitus, matka ja ruoka katetaan"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "airwg",
+        "nimi": "airWG",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.transartists.org/en/news/open-call-residency-air-wg-amsterdam-0",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Amsterdam, Alankomaat"
+          ],
+          [
+            "Raha",
+            "maksullinen 1 200 €/kk"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "aland-archipelago-guest-artist-residence",
+        "nimi": "Åland Archipelago Guest Artist Residence",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://kokarkultur.wordpress.com/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Kökar, Suomi"
+          ],
+          [
+            "Raha",
+            "maksu epävarma"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "ems-artist-in-residence",
+        "nimi": "EMS Artist-in-Residence",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://elektronmusikstudion.se/en/our-studios/ems-artist-in-residence-program/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Tukholma, Ruotsi"
+          ],
+          [
+            "Raha",
+            "Ilmainen studioaika; ei matka- tai asumiskuluja"
+          ],
+          [
+            "Kelpoisuus",
+            "Ammattimaiset elektroakustisen musiikin säveltäjät ja äänitaiteilijat, jotka asuvat Ruotsin ulkopuolella."
+          ]
+        ]
+      },
+      {
+        "id": "la-baldi",
+        "nimi": "La Baldi",
+        "deadline": "2027-01-02",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.cultivateprojects.net/labaldi",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Montegiovi, Italia"
+          ],
+          [
+            "Raha",
+            "tuettu residenssi, maksu katetaan"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "exploratorium-berlin-monday-residency",
+        "nimi": "exploratorium berlin Monday Residency",
+        "deadline": "2027-01-03",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://exploratorium-berlin.de/en/aktuelles/open-call-monday-residency-at-exploratorium-27/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Berliini, Saksa"
+          ],
+          [
+            "Raha",
+            "ilmainen tila"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vain berliiniläisille yhtyeille. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "bek-studio-residencies",
+        "nimi": "BEK Studio Residencies",
+        "deadline": "2027-01-03",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://bek.no/en/open-call-studio-residencies-at-bek-spring-2027/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Bergen, Norja"
+          ],
+          [
+            "Raha",
+            "vain tilat, ei stipendiä"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "mudhouse-full-fellowship",
+        "nimi": "Mudhouse Full Fellowship",
+        "deadline": "2027-01-05",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.mudhouseresidency.com/apply",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Kreeta, Kreikka"
+          ],
+          [
+            "Raha",
+            "hakumaksu $10, fellowship ilmainen"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "arteles-back-to-basics",
+        "nimi": "Arteles Back to Basics",
+        "deadline": "2027-01-07",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.arteles.fi/back_to_basics_residency.html",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Hämeenkyrö, Suomi"
+          ],
+          [
+            "Raha",
+            "maksullinen 1 950 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "initiative-musik-kunstler-innenforderung",
+        "nimi": "Initiative Musik Künstler:innenförderung",
+        "deadline": "2027-01-07",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.initiative-musik.de/pressemitteilungen/2026-2/bundesweite-kuenstlerinnenfoerderung-initiative-musik/",
         "tiedot": [
           [
             "Tyyppi",
@@ -239,15 +724,131 @@
           ],
           [
             "Rahoittaja",
-            "Senatsverwaltung für Kultur, Berliini"
+            "Initiative Musik, Saksa"
           ],
           [
             "Raha",
-            "Työskentelyapuraha 12 000 €, tutkimusapuraha 8 000 €; ei hakumaksua"
+            "Kierroksen kokonaissumma n. 923 000 €; Musen mukaan enint. 30 000 €/hanke"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: vaatii päävakituisen asunnon (Hauptwohnsitz) Berliinissä koko apurahakauden. Yliopistoon kirjoilla olevat ja professorit eivät voi hakea."
+            "Haku 16.12.2026–7.1.2027. Epävarma: pop, jazz, rock ja muut genret; nykymusiikin kelpoisuus tarkistettava."
+          ]
+        ]
+      },
+      {
+        "id": "nawat-fes",
+        "nimi": "Nawat Fes",
+        "deadline": "2027-01-07",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.nawatfes.org/applications.html",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Fès, Marokko"
+          ],
+          [
+            "Raha",
+            "stipendi n. $1 200"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "stereolux-arts-technologies-ecologies",
+        "nimi": "Stereolux Arts, Technologies, Ecologies",
+        "deadline": "2027-01-08",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://artcurator.org/en/stereolux-art-and-technology-residency-nantes/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Nantes, Ranska"
+          ],
+          [
+            "Raha",
+            "apuraha 7 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "d-a-i-r-digital-artist-in-residence",
+        "nimi": "D.A.I.R. Digital Artist In Residence",
+        "deadline": "2027-01-10",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.cini.it/en/cini_news/call-for-scholarships-d-a-i-r-digital-artist-in-residence/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Venetsia, Italia"
+          ],
+          [
+            "Raha",
+            "majoitus katetaan"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "paradise-air-repair",
+        "nimi": "PARADISE AIR RePAIR",
+        "deadline": "2027-01-10",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.paradiseair.info/en/opencall/artist-residency/repair-program/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Matsudo, Japani"
+          ],
+          [
+            "Raha",
+            "maksullinen 420 000 JPY"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
           ]
         ]
       },
@@ -281,6 +882,325 @@
         ]
       },
       {
+        "id": "ligeti-zentrum-residency-2027",
+        "nimi": "ligeti zentrum Artists and Scientists in Residency 2027 (HfMT Hamburg)",
+        "deadline": "2027-01-10T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ligeti-zentrum.de/residency-2027",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Hamburg, Saksa"
+          ],
+          [
+            "Raha",
+            "1 200 € netto/kk, 3 kk (huhti–kesäkuu 2027) + asunto"
+          ],
+          [
+            "Kelpoisuus",
+            "Avoin kaikille maille, ei ikärajaa; vain yksittäiset hakijat. Läsnäolo Hampurissa säännöllisesti."
+          ]
+        ]
+      },
+      {
+        "id": "apnees",
+        "nimi": "APNÉES",
+        "deadline": "2027-01-11",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://apnees.wordpress.com/2026/12/04/appel-a-candidatures-residences-de-creation-2027/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Grenoble, Ranska"
+          ],
+          [
+            "Raha",
+            "matka, majoitus, ruoka katetaan"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "kucku-residence",
+        "nimi": "KUCKU Residence",
+        "deadline": "2027-01-11",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://kucku.fi/english/kucku-residence-open-call-2027-2028/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Loviisa, Suomi"
+          ],
+          [
+            "Raha",
+            "800 €/kk + materiaalit 200 € + matkat 400 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "anderson-center",
+        "nimi": "Anderson Center",
+        "deadline": "2027-01-12",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.andersoncenter.org/residency-program/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Red Wing, USA"
+          ],
+          [
+            "Raha",
+            "hakumaksu $30, majoitus ja ruoka ilmaiseksi"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "good-hart",
+        "nimi": "Good Hart",
+        "deadline": "2027-01-12",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://goodhartartistresidency.org/apply-now/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Michigan, USA"
+          ],
+          [
+            "Raha",
+            "stipendi $500 + asunto"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "berlin-arbeits-recherchestipendien-neue-musik-2027",
+        "nimi": "Arbeits- und Recherchestipendien Neue Musik / Klangkunst 2027 (Berliinin kulttuurihallinto)",
+        "deadline": "2027-01-12T14:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/musik/artikel.82427.php",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Senatsverwaltung für Kultur, Berliini"
+          ],
+          [
+            "Raha",
+            "Työskentelyapuraha 12 000 €, tutkimusapuraha 8 000 €; ei hakumaksua"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vaatii päävakituisen asunnon (Hauptwohnsitz) Berliinissä koko apurahakauden. Yliopistoon kirjoilla olevat ja professorit eivät voi hakea."
+          ]
+        ]
+      },
+      {
+        "id": "bang-on-a-can-summer-festival",
+        "nimi": "Bang on a Can Summer Festival",
+        "deadline": "2027-01-13",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://bangonacan.org/summer_festival/info_for_applicants/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "North Adams, USA"
+          ],
+          [
+            "Raha",
+            "maksullinen $4 450"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "ssw-group-residency",
+        "nimi": "SSW Group Residency",
+        "deadline": "2027-01-13",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.ssw.org.uk/group-residency-2027/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Lumsden, Iso-Britannia"
+          ],
+          [
+            "Raha",
+            "maksullinen £600"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "hambidge-center",
+        "nimi": "Hambidge Center",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.hambidge.org/guidelines-apply",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Georgia, USA"
+          ],
+          [
+            "Raha",
+            "hakumaksu $30 + 300 $/vk"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "neuwerk-lake-residency",
+        "nimi": "Neuwerk Lake Residency",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://hfbk-hamburg.de/en/information/funding-opportunities/open-calls/neuwerk-lake-residency-open-call-2",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Konstanz, Saksa"
+          ],
+          [
+            "Raha",
+            "ilmainen studio + 1 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "vcca-fall-2027",
+        "nimi": "VCCA Fall 2027",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.vcca.com/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Virginia, USA"
+          ],
+          [
+            "Raha",
+            "hakumaksu $30, oleskelu $105/pv"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
         "id": "ucross-fall-2027",
         "nimi": "Ucross General Studio Residency, syksy 2027",
         "deadline": "2027-01-16T07:59",
@@ -306,6 +1226,470 @@
           [
             "Kelpoisuus",
             "Säveltäjät mukana, avoin kansainvälisesti. Alkuperäinen aika 15.1. klo 23.59 MT."
+          ]
+        ]
+      },
+      {
+        "id": "aiav-fellowship",
+        "nimi": "AIAV Fellowship",
+        "deadline": "2027-01-17",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://aiav.jp/en/11378/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Mine, Japani"
+          ],
+          [
+            "Raha",
+            "huone ja studio, ei stipendiä"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: rahoitus/suosituskirje vaaditaan. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "cow-house-studios",
+        "nimi": "Cow House Studios",
+        "deadline": "2027-01-17",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://cowhousestudios.com/residencies/open-residency-program-2027",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Wexford, Irlanti"
+          ],
+          [
+            "Raha",
+            "maksullinen 575 €/vk"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "cite-internationale-des-arts-212",
+        "nimi": "Cité internationale des arts 2–12",
+        "deadline": "2027-01-18",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.citeinternationaledesarts.fr/en/programme-de-residence/2-12/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Pariisi, Ranska"
+          ],
+          [
+            "Raha",
+            "maksullinen alk. 635 €/kk"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "helene-wurlitzer-foundation",
+        "nimi": "Helene Wurlitzer Foundation",
+        "deadline": "2027-01-18",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://wurlitzerfoundation.org/apply",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Taos, USA"
+          ],
+          [
+            "Raha",
+            "hakumaksu $30, vuokraton asunto"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "tsarino-air",
+        "nimi": "Tsarino AiR",
+        "deadline": "2027-01-18",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.tsarino.org/residencies-apply",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Tsarino, Bulgaria"
+          ],
+          [
+            "Raha",
+            "maksullinen 950 €/kk"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "villa-albertine-classical-music",
+        "nimi": "Villa Albertine Classical Music",
+        "deadline": "2027-01-21",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://villa-albertine.org/va/professionals/appel-a-candidatures-pour-des-residences-en-musique-classique-aux-etats-unis/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Raha",
+            "n. $110/pv + matka ja majoitus"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "sound-maps-cornwall-dyski",
+        "nimi": "Sound Maps Cornwall, Dyski",
+        "deadline": "2027-01-24",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://dyski.co/Sound-Maps-Residency",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Cornwall, Iso-Britannia"
+          ],
+          [
+            "Raha",
+            "rahoitetut paikat ilmaiseksi"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "malmo-iur-artist-in-residence",
+        "nimi": "Malmö IUR Artist in Residence",
+        "deadline": "2027-01-29",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://iuresearch.se/visitors/call-artist-in-residence/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Malmö, Ruotsi"
+          ],
+          [
+            "Raha",
+            "stipendi 40 000 SEK"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "muir-is-tir",
+        "nimi": "Muir is Tìr",
+        "deadline": "2027-01-29",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.sailbritain.org/muir-is-tir-residency/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Hebridit, Iso-Britannia"
+          ],
+          [
+            "Raha",
+            "maksullinen alk. £895"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "kordelinin-saatio-suuret-kulttuurihankkeet",
+        "nimi": "Kordelinin säätiö, suuret kulttuurihankkeet",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://kordelin.fi/apurahat/tammikuun-haku/suuret-kulttuurihankkeet/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Helsinki, Suomi"
+          ],
+          [
+            "Raha",
+            "100 000–300 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vain organisaatioille. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "culture-moves-europe",
+        "nimi": "Culture Moves Europe",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.goethe.de/en/kul/foe/cmm.html",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "EU"
+          ],
+          [
+            "Raha",
+            "matka 400/800 € + 85 €/vrk"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "madetoja-saatio",
+        "nimi": "Madetoja-säätiö",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://composers.fi/en/madetoja-foundation/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Espoo, Suomi"
+          ],
+          [
+            "Raha",
+            "summaa ei ilmoitettu"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "rixc-northern-climate-practices",
+        "nimi": "RIXC Northern Climate Practices",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://air.rixc.org/open-call/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Latvia"
+          ],
+          [
+            "Raha",
+            "stipendi 3 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "soaring-gardens",
+        "nimi": "Soaring Gardens",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.oralermantrust.com/apply",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Pennsylvania, USA"
+          ],
+          [
+            "Raha",
+            "ilmainen"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "suomen-saveltajat-matka-avustukset",
+        "nimi": "Suomen Säveltäjät, matka-avustukset",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://composers.fi/en/travel-grants/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Suomi"
+          ],
+          [
+            "Raha",
+            "50–950 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "suomen-saveltajat-savellyskonserttituet",
+        "nimi": "Suomen Säveltäjät, sävellyskonserttituet",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://composers.fi/en/composition-concert-grants/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Suomi"
+          ],
+          [
+            "Raha",
+            "enint. 2 000–3 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
           ]
         ]
       },
@@ -337,9 +1721,415 @@
             "Musiikki mukana. Epävarma: suunnattu uran alkuvaiheen taiteilijoille (n. 2–5 v. ammattikokemusta)."
           ]
         ]
+      },
+      {
+        "id": "blue-mountain-center",
+        "nimi": "Blue Mountain Center",
+        "deadline": "2027-02-01",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.bluemountaincenter.org/dates-and-guidelines",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Raha",
+            "hakumaksu $25, huone ja ruoka ilmaiseksi"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "rijksakademie-residency-2028",
+        "nimi": "Rijksakademie Residency 2028",
+        "deadline": "2027-02-01",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.e-flux.com/announcements/6787913/open-call-residency-2028",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Amsterdam, Alankomaat"
+          ],
+          [
+            "Raha",
+            "stipendi 21 600 €/v, hakumaksu 60 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "nordicbaltic-mobility-liikkuvuustuki",
+        "nimi": "Nordic–Baltic Mobility, liikkuvuustuki",
+        "deadline": "2027-02-04",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.nkk.org/en/mobility-funding/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Pohjoismaat/Baltia"
+          ],
+          [
+            "Raha",
+            "matka + päiväraha"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "hewnoaks",
+        "nimi": "Hewnoaks",
+        "deadline": "2027-02-05",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://hewnoaks.org/apply/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Maine, USA"
+          ],
+          [
+            "Raha",
+            "hakumaksu $30"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "planetary-transitions-potsdam",
+        "nimi": "Planetary Transitions, Potsdam",
+        "deadline": "2027-02-07",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://gfz-potsdam.concludis.de/prj/shw/9e246510e26d4747c94a2ee2f122d2a8_0/11648/Planetary_Transitions_2027_Potsdam_Artist_Residency_f_m_x.htm?b=0&lang=en_GB&jsinclude=1&utm_source=ziprecruiter",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Potsdam, Saksa"
+          ],
+          [
+            "Raha",
+            "2 500 €/kk + asumistuki enint. 5 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "casa-cine",
+        "nimi": "CASA CINE",
+        "deadline": "2027-02-08",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.lnaf.org/residencies/application-process/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "La Napoule, Ranska"
+          ],
+          [
+            "Raha",
+            "majoitus puolihoitoineen"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "nordic-culture-point-pitkakestoinen-verkostotuki",
+        "nimi": "Nordic Culture Point, pitkäkestoinen verkostotuki",
+        "deadline": "2027-02-08",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.nkk.org/en/long-term-network-funding/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            ""
+          ],
+          [
+            "Raha",
+            "enint. 100 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "nordic-culture-point-lyhytkestoinen-verkostotuki",
+        "nimi": "Nordic Culture Point, lyhytkestoinen verkostotuki",
+        "deadline": "2027-02-08",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.nkk.org/en/short-term-network-funding/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            ""
+          ],
+          [
+            "Raha",
+            "enint. 20 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "villa-karo-yleinen-haku",
+        "nimi": "Villa Karo — Yleinen haku",
+        "deadline": "2027-03-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tärkeä",
+        "kalenterissa": true,
+        "linkki": "https://apply.villakaro.org/apply/general",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Grand-Popo, Benin"
+          ],
+          [
+            "Raha",
+            "maksullinen 200 € + 400 €/vk kansainvälisille"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
       }
     ],
     "professuurit": [
+      {
+        "id": "adjunct-instructor-pooli-cincinnati",
+        "nimi": "Adjunct Instructor -pooli, Cincinnati",
+        "deadline": "2026-12-28",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.academicjobs.com/university-jobs/adjunct-instructor-composition-musicology-and-theory-college-conservatory-of-music-cincinnati-ohio/924782",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Palkka",
+            "ei tietoa"
+          ],
+          [
+            "Kieli",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: pooli, ei varmaa paikkaa. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "professur-fur-jazz-komposition-und-arrangement-muk",
+        "nimi": "Professur für Jazz-Komposition und Arrangement, MUK",
+        "deadline": "2026-12-30",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://muk.ac.at/fileadmin/mediafiles/documents/Stellenangebote/Ausschreibung_Jazz-Komposition.pdf",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Wien, Itävalta"
+          ],
+          [
+            "Palkka",
+            "väh. 34 241 €/v, 60 %"
+          ],
+          [
+            "Kieli",
+            "saksa"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "associate-professor-composition-and-creative-practice-nus",
+        "nimi": "Associate Professor, Composition and Creative Practice, NUS",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.nus.edu.sg/careers/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Singapore"
+          ],
+          [
+            "Palkka",
+            "palkkaa ei ilmoitettu"
+          ],
+          [
+            "Kieli",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: deadline ristiriitainen, portaali sanoi \"not available\". Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "open-rank-professor-program-director-songwriting-nyu",
+        "nimi": "Open Rank Professor & Program Director, Songwriting, NYU",
+        "deadline": "2027-01-04",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://apply.interfolio.com/197848",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Palkka",
+            "$110 000–150 000"
+          ],
+          [
+            "Kieli",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "senior-lecturer-in-music-performance-ku-leuven-luca",
+        "nimi": "Senior Lecturer in Music Performance, KU Leuven/LUCA",
+        "deadline": "2027-01-04",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.kuleuven.be/personeel/jobsite/jobs/60690514?lang=en",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Leuven, Belgia"
+          ],
+          [
+            "Palkka",
+            "asteikko 528"
+          ],
+          [
+            "Kieli",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
       {
         "id": "ucc-lecturer-composition-experimental-2027",
         "nimi": "Lecturer in Music Composition (Experimental Music & Sound Art), University College Cork",
@@ -347,9 +2137,9 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://my.corehr.com/pls/uccrecruit/erq_jobspec_details_form.jobspec?p_id=098695",
+        "merkinta": "Tärkeä",
+        "kalenterissa": true,
+        "linkki": "https://www.ucc.ie/en/future-humanities/academicposts/lecturerinmusiccomposition/",
         "tiedot": [
           [
             "Maa ja kaupunki",
@@ -357,7 +2147,7 @@
           ],
           [
             "Palkka",
-            "ei ilmoitettu (Lecturer Below the Bar -palkkataso)"
+            "43 028–73 909 € (Scale B) tai 45 116–70 327 € (Scale A)"
           ],
           [
             "Kieli",
@@ -365,7 +2155,7 @@
           ],
           [
             "Kelpoisuus",
-            "Kokoaikainen lehtori, painopiste kokeellinen musiikki ja sound art. Alkuperäinen aika klo 12 Irlannin aikaa. Epävarma: tarkista työlupa- ja tutkintovaatimukset virallisesta ilmoituksesta."
+            "Pysyvä kokoaikainen. Vaatii tohtorintutkinnon tai vastaavan sävellyksessä; kokeellinen musiikki, sound art tai improvisaatio. Klo 12 Irlannin aikaa."
           ]
         ]
       },
@@ -376,8 +2166,8 @@
         "kiire": false,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "merkinta": "Tärkeä",
+        "kalenterissa": true,
         "linkki": "https://kupf.at/kulturjobs/dozentur-fuer-komposition-%E2%80%95-schwerpunkt-neue-medien-elektronik/",
         "tiedot": [
           [
@@ -397,9 +2187,470 @@
             "Pysyvä, alkaen lukuvuonna 2027/28. Elektroakustinen ja tietokoneavusteinen sävellys, live-elektroniikka toivottu. Haku sähköpostilla bewerbung@muk.ac.at. Epävarma: linkki on ilmoituksen julkaisusivu, ei MUK:n oma sivu."
           ]
         ]
+      },
+      {
+        "id": "professur-w3-fur-komposition-hfm-dresden",
+        "nimi": "Professur W3 für Komposition, HfM Dresden",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tärkeä",
+        "kalenterissa": true,
+        "linkki": "https://stellenangebote.hfmdd.de/jobposting/75b26b46cf3877eae0e593cb17c524c650ecd8720",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Dresden, Saksa"
+          ],
+          [
+            "Palkka",
+            "W3, 7 906–9 418 €/kk brutto (100 %)"
+          ],
+          [
+            "Kieli",
+            "saksa (B2 1,5 vuoden kuluessa)"
+          ],
+          [
+            "Kelpoisuus",
+            "Painopisteet elektroninen musiikki, digitaalinen media ja näyttämöllinen sävellys; Hybrid Music Lab ja Neue Musik -maisteriohjelma."
+          ]
+        ]
+      },
+      {
+        "id": "music-composition-and-technology-american-university-of-shar",
+        "nimi": "Music Composition and Technology, American University of Sharjah",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.aus.edu/node/133431",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Sharjah, Arabiemiirikunnat"
+          ],
+          [
+            "Palkka",
+            "palkkaa ei ilmoitettu, ilmainen asunto"
+          ],
+          [
+            "Kieli",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: ehdollinen rahoitukselle. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "assistant-professor-of-music-composition-james-madison",
+        "nimi": "Assistant Professor of Music, Composition, James Madison",
+        "deadline": "2027-02-03",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.jmu.edu/arts/about/cvpa-jobs.shtml",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Palkka",
+            "ei tietoa"
+          ],
+          [
+            "Kieli",
+            "ei tietoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: deadline vain kolmannen osapuolen tieto. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
       }
     ],
     "kilpailut": [
+      {
+        "id": "concorso-smareglia",
+        "nimi": "Concorso Smareglia",
+        "deadline": "2026-12-20",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://accademiaricci.uniud.it",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Udine, Italia"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "maksu 30 €, 2 000/1 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "ica-composition-competitions",
+        "nimi": "ICA Composition Competitions",
+        "deadline": "2026-12-20",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://clarinet.org/competitions/composition-competition/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Salt Lake City, USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "klarinetti, ei maksua, $1 000/kategoria"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "portus-apostoli-2026",
+        "nimi": "5th \"Portus Apostoli\" International Composition Prize (Noia Harp Fest)",
+        "deadline": "2026-12-23T23:59",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://noiaharpfest.gal/wp-content/uploads/2026/06/Rules-English-V.pdf",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Noia, Galicia, Espanja"
+          ],
+          [
+            "Kokoonpano",
+            "harppu ja jousikvintetti, ei elektroniikkaa"
+          ],
+          [
+            "Osallistumismaksu",
+            "ei mainittu"
+          ],
+          [
+            "Palkinto",
+            "4 000 € + kantaesitys Noia Harp Festillä 2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki kansallisuudet, ei ikärajaa; esittämätön ja palkitsematon teos."
+          ]
+        ]
+      },
+      {
+        "id": "sallskapet-mm-150-vuotta",
+        "nimi": "Sällskapet MM 150 vuotta",
+        "deadline": "2026-12-31",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": true,
+        "linkki": "https://composers.fi/tapahtuma/19048/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Helsinki, Suomi"
+          ],
+          [
+            "Kokoonpano",
+            "mieskuoro TTBB a cappella, 2–6 min, teema \"Ansvar\""
+          ],
+          [
+            "Osallistumismaksu",
+            "ei mainittu (säännöt muntramusikanter.fi)"
+          ],
+          [
+            "Palkinto",
+            "palkintopotti 30 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Kansainvälinen, nimimerkillä. Epävarma: tarkemmat säännöt muntramusikanter.fi."
+          ]
+        ]
+      },
+      {
+        "id": "adicc-abu-dhabi",
+        "nimi": "ADICC Abu Dhabi",
+        "deadline": "2026-12-31",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://adicc.admaf.org/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Arabiemiirikunnat"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "orkesteri/soolopiano, $35 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "institute-for-choral-creativity",
+        "nimi": "Institute for Choral Creativity",
+        "deadline": "2026-12-31",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.choralfoundation.org/programs/choral-creativity",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Chicago, USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "SATB, ei maksua, $1 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "premis-castellitx",
+        "nimi": "Premis Castellitx",
+        "deadline": "2026-12-31",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.grantgigs.music/opportunity/premis-castellitx-2027-13e-premi-musical-de-composicions-per-a-banda-de-musica",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Algaida, Espanja"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "puhallinorkesteri, 900 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "simc-call-for-scores",
+        "nimi": "SIMC Call for Scores",
+        "deadline": "2026-12-31",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://ulysses-platform.eu/opportunity/call-scores-2027-solo-double-bass",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Italia"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "soolokontrabasso, maksu 25 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "allmanna-sangen-anders-wall-2027",
+        "nimi": "Allmänna Sången & Anders Wall Composition Award 2027",
+        "deadline": "2026-12-31",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.allmannasangen.se/asawca2027",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Uppsala, Ruotsi"
+          ],
+          [
+            "Kokoonpano",
+            "kuoro (Allmänna Sången); tarkista säännöistä"
+          ],
+          [
+            "Osallistumismaksu",
+            "ei mainittu"
+          ],
+          [
+            "Palkinto",
+            "50 000 SEK + kantaesitys ja julkaisu (Gehrmans)"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vain naissäveltäjille; päivämäärä 31.12. ei ilmoitettu selvästi deadlineksi."
+          ]
+        ]
+      },
+      {
+        "id": "prisms-call-for-scores",
+        "nimi": "PRISMS Call for Scores",
+        "deadline": "2027-01-01",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://prismsfestival.com/2027-call-for-scores",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Tempe, USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "jousi-/saksofonikvartetti, joustava kokoonpano tai fixed media, ei maksua, $650"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "loadbang-competition",
+        "nimi": "loadbang Competition",
+        "deadline": "2027-01-01",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.loadbang.com/commission-competition.html",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "kamari 2–7 soittajaa, ei maksua, $1 000 tilaus"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "schulhoff-competition",
+        "nimi": "Schulhoff Competition",
+        "deadline": "2027-01-01",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://www.schulhoffcompetition.com/terms-and-conditions/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Wien, Itävalta"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "jousikamari, maksu 35 €, ei rahapalkintoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "iannis-xenakis-electronic-music",
+        "nimi": "Iannis Xenakis Electronic Music",
+        "deadline": "2027-01-01",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "Tarpeeton",
+        "kalenterissa": false,
+        "linkki": "https://xenakis.web.auth.gr/rules/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Thessaloniki, Kreikka"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "elektroakustinen, maksu 15 €, potti 1 300 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "ospabanrisul-award",
+        "nimi": "OSPA–Banrisul Award",
+        "deadline": "2027-01-04",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ospa.rs.gov.br/1-premio-internacional-de-composicao-ospa-banrisul",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Porto Alegre, Brasilia"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "sinfoninen 25–30 min, ei maksua, $10 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
       {
         "id": "lowell-chamber-orchestra-call-2027",
         "nimi": "Lowell Chamber Orchestra 2027 Call for Scores",
@@ -407,7 +2658,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "",
+        "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://lowellchamberorchestra.org/2027-call-for-scores",
         "tiedot": [
@@ -421,11 +2672,11 @@
           ],
           [
             "Osallistumismaksu",
-            "ei mainittu"
+            "Musen mukaan 40 $ (tarkistettava)"
           ],
           [
             "Palkinto",
-            "teoksen esitys"
+            "Musen mukaan 1 200 $ + esitys"
           ],
           [
             "Kelpoisuus",
@@ -434,10 +2685,85 @@
         ]
       },
       {
+        "id": "ravinia-bridges",
+        "nimi": "Ravinia Bridges",
+        "deadline": "2027-01-08",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.ravinia.org/programs/steans/for-fellows",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Highland Park, USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "jousikvartetti + jazz-combo, enint. 3 × $2 500"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "tannahill-prize",
+        "nimi": "Tannahill Prize",
+        "deadline": "2027-01-08",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.bangor.ac.uk/sah/tannahill-prize-for-composition",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Bangor, Iso-Britannia"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "orkesteri 6–8 min, £2 000"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "celebris-ensemble",
+        "nimi": "Celebris Ensemble",
+        "deadline": "2027-01-09",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.celebris.org/composition-competition.html",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Michigan, USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "SATB-kuoro, maksu $15, ei rahapalkintoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
         "id": "ram-queens-new-music-festival-2027",
         "nimi": "Random Access Music – Queens New Music Festival 2027 Composition Competition",
         "deadline": "2027-01-15",
-        "kiire": true,
+        "kiire": false,
         "mennyt": false,
         "uusi": true,
         "merkinta": "",
@@ -463,6 +2789,56 @@
           [
             "Kelpoisuus",
             "Anonyymi arviointi. Epävarma: kelpoisuusehdot ja aikavyöhyke tarkistettava sivulta."
+          ]
+        ]
+      },
+      {
+        "id": "renee-b-fisher-composer-awards",
+        "nimi": "Renée B. Fisher Composer Awards",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://nmsnewhaven.org/renee-b-fisher-competition/application-guidelines",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New Haven, USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "soolopiano, $1 500/valittu"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "art-violence",
+        "nimi": "Art & Violence",
+        "deadline": "2027-01-28",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://fundacja2act.org/competition-art-violence-2027/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Kraków, Puola"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "viulu, lyömäsoittimet, piano, ei maksua, 4 000 PLN"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
           ]
         ]
       },
@@ -533,6 +2909,139 @@
         ]
       },
       {
+        "id": "ensamble-aural-bolero",
+        "nimi": "Ensamble Aural/Boléro",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ulysses-platform.eu/opportunity/2027-international-call-scores-ensamble-auralbolero",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Mar del Plata, Argentiina"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "yhtye 4–7, maksu $15, ei rahapalkintoa"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "weiger-lepke-sims-sacred-music-award",
+        "nimi": "Weiger Lepke-Sims Sacred Music Award",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.harpsociety.org/weiger-lepke-sims-family-sacred-music-award",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "USA"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "harppu + laulajia/soittajia, $600"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "canco-de-barcelona",
+        "nimi": "Cançó de Barcelona",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.grantgigs.music/opportunity/premi-de-composicio-musical-canco-de-barcelona-2026-2027-i-edicion",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Barcelona, Espanja"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "laulu, ilmainen, 5 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
+        "id": "orfeo-catala",
+        "nimi": "Orfeó Català",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.palaumusica.cat/en/orfeo-catala-composition-contest_1338491",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Barcelona, Espanja"
+          ],
+          [
+            "Kokoonpano",
+            "sekakuoro (enint. 12 min), tasaäänet tai lapsikuoro; a cappella tai enint. 3 soitinta"
+          ],
+          [
+            "Osallistumismaksu",
+            "ei maksua"
+          ],
+          [
+            "Palkinto",
+            "2 500 € / 1 000 € / 1 000 € + 500 € katalaaninkieliselle tekstille"
+          ],
+          [
+            "Kelpoisuus",
+            "Ei ikä- tai alkuperärajoja; kantaesittämätön teos."
+          ]
+        ]
+      },
+      {
+        "id": "catalunya-choral-prizes",
+        "nimi": "Catalunya Choral Prizes",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.fcec.cat/_files/ugd/112602_4d4e8020899c422093d31871715f3730.pdf",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Barcelona, Espanja"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "kuoro, ei maksua, 1 000 €/kategoria"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
+      },
+      {
         "id": "ise-shima-composition-competition-7",
         "nimi": "7th Ise-Shima International Composition Competition",
         "deadline": "2027-02-01T00:59",
@@ -564,8 +3073,36 @@
             "Ei ikä- tai kansallisuusrajoja. Alkuperäinen aika 31.1. klo 23.59 GMT."
           ]
         ]
+      },
+      {
+        "id": "artepiano-composers-competition",
+        "nimi": "ArtePiano Composers' Competition",
+        "deadline": "2027-02-08",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://arte-piano.com/international-composers-competition/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Castelnuovo di Farfa, Italia"
+          ],
+          [
+            "Kokoonpano, maksu ja palkinto",
+            "piano-kokoonpanot, maksu 60 € (ristiriitainen), 1 000/500 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Lähde: Musen lista, ei vielä tarkistettu virallisesta lähteestä."
+          ]
+        ]
       }
     ]
   },
-  "jatkuvat_naytetty": []
+  "jatkuvat_naytetty": [
+    "yl-avoin-savellystilaus-tb",
+    "skr-taiteen-liikkuvuusapuraha"
+  ]
 }

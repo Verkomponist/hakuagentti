@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:open-rank-professor-program-director-songwriting-nyu@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 4.1. Open Rank Professor & Program Director\, Songwriting\, NY
+ U
+DESCRIPTION:Deadline 4.1.2027\nMaa ja kaupunki: New York\, USA\nPalkka: $
+ 110 000–150 000\nKieli: ei tietoa\nKelpoisuus: Epävarma: kelpoisuus ta
+ rkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lä
+ hteestä.\nhttps://apply.interfolio.com/197848
+URL:https://apply.interfolio.com/197848
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Open Rank Professor & Program Director\, 
+ Songwriting\, NYU
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

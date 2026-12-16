@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adjunct-instructor-pooli-cincinnati@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 28.12. Adjunct Instructor -pooli\, Cincinnati
+DESCRIPTION:Deadline 28.12.2026\nMaa ja kaupunki: USA\nPalkka: ei tietoa\
+ nKieli: ei tietoa\nKelpoisuus: Epävarma: pooli\, ei varmaa paikkaa. Läh
+ de: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps:
+ //www.academicjobs.com/university-jobs/adjunct-instructor-composition-mus
+ icology-and-theory-college-conservatory-of-music-cincinnati-ohio/924782
+URL:https://www.academicjobs.com/university-jobs/adjunct-instructor-compo
+ sition-musicology-and-theory-college-conservatory-of-music-cincinnati-ohi
+ o/924782
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Adjunct Instructor -pooli\, Cincinnati
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

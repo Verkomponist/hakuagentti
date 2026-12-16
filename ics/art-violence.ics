@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:art-violence@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DL 28.1. Art & Violence
+DESCRIPTION:Deadline 28.1.2027\nMaa ja kaupunki: Kraków\, Puola\nKokoonp
+ ano\, maksu ja palkinto: viulu\, lyömäsoittimet\, piano\, ei maksua\, 4
+  000 PLN\nKelpoisuus: Lähde: Musen lista\, ei vielä tarkistettu viralli
+ sesta lähteestä.\nhttps://fundacja2act.org/competition-art-violence-202
+ 7/
+URL:https://fundacja2act.org/competition-art-violence-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Art & Violence
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

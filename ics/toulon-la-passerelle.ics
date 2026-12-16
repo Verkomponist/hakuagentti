@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toulon-la-passerelle@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 20.12. Toulon — La Passerelle
+DESCRIPTION:Deadline 20.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Tou
+ lon\, Ranska\nRaha: 35 000 €/v\, enint. 70 000 €\nKelpoisuus: Epävar
+ ma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu
+  virallisesta lähteestä.\nhttps://www.xhbt.org/open-calls/toulon-la-pas
+ serelle-residency-at-pont-du-las
+URL:https://www.xhbt.org/open-calls/toulon-la-passerelle-residency-at-pon
+ t-du-las
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Toulon — La Passerelle
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:initiative-musik-kunstler-innenforderung@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DL 7.1. Initiative Musik Künstler:innenförderung
+DESCRIPTION:Deadline 7.1.2027\nTyyppi: apuraha\nRahoittaja: Initiative Mu
+ sik\, Saksa\nRaha: Kierroksen kokonaissumma n. 923 000 €\; Musen mukaan
+  enint. 30 000 €/hanke\nKelpoisuus: Haku 16.12.2026–7.1.2027. Epävar
+ ma: pop\, jazz\, rock ja muut genret\; nykymusiikin kelpoisuus tarkistett
+ ava.\nhttps://www.initiative-musik.de/pressemitteilungen/2026-2/bundeswei
+ te-kuenstlerinnenfoerderung-initiative-musik/
+URL:https://www.initiative-musik.de/pressemitteilungen/2026-2/bundesweite
+ -kuenstlerinnenfoerderung-initiative-musik/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Initiative Musik Künstler:innenförderun
+ g
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

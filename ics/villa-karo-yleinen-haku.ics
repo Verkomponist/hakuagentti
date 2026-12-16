@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:villa-karo-yleinen-haku@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:DL 31.3. Villa Karo — Yleinen haku
+DESCRIPTION:Deadline 31.3.2027\nTyyppi: residenssi\nMaa ja kaupunki: Gran
+ d-Popo\, Benin\nRaha: maksullinen 200 € + 400 €/vk kansainvälisille\
+ nKelpoisuus: Lähde: Musen lista\, ei vielä tarkistettu virallisesta lä
+ hteestä.\nhttps://apply.villakaro.org/apply/general
+URL:https://apply.villakaro.org/apply/general
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Villa Karo — Yleinen haku
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

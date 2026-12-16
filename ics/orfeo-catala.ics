@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:orfeo-catala@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 31.1. Orfeó Català
+DESCRIPTION:Deadline 31.1.2027\nMaa ja kaupunki: Barcelona\, Espanja\nKok
+ oonpano: sekakuoro (enint. 12 min)\, tasaäänet tai lapsikuoro\; a cappe
+ lla tai enint. 3 soitinta\nOsallistumismaksu: ei maksua\nPalkinto: 2 500 
+ € / 1 000 € / 1 000 € + 500 € katalaaninkieliselle tekstille\nKel
+ poisuus: Ei ikä- tai alkuperärajoja\; kantaesittämätön teos.\nhttps:
+ //www.palaumusica.cat/en/orfeo-catala-composition-contest_1338491
+URL:https://www.palaumusica.cat/en/orfeo-catala-composition-contest_13384
+ 91
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Orfeó Català
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

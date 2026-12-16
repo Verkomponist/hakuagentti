@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:artepiano-composers-competition@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:DL 8.2. ArtePiano Composers' Competition
+DESCRIPTION:Deadline 8.2.2027\nMaa ja kaupunki: Castelnuovo di Farfa\, It
+ alia\nKokoonpano\, maksu ja palkinto: piano-kokoonpanot\, maksu 60 € (r
+ istiriitainen)\, 1 000/500 €\nKelpoisuus: Lähde: Musen lista\, ei viel
+ ä tarkistettu virallisesta lähteestä.\nhttps://arte-piano.com/internat
+ ional-composers-competition/
+URL:https://arte-piano.com/international-composers-competition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ArtePiano Composers' Competition
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

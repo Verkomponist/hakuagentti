@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:senior-lecturer-in-music-performance-ku-leuven-luca@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 4.1. Senior Lecturer in Music Performance\, KU Leuven/LUCA
+DESCRIPTION:Deadline 4.1.2027\nMaa ja kaupunki: Leuven\, Belgia\nPalkka: 
+ asteikko 528\nKieli: ei tietoa\nKelpoisuus: Lähde: Musen lista\, ei viel
+ ä tarkistettu virallisesta lähteestä.\nhttps://www.kuleuven.be/persone
+ el/jobsite/jobs/60690514?lang=en
+URL:https://www.kuleuven.be/personeel/jobsite/jobs/60690514?lang=en
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Senior Lecturer in Music Performance\, KU
+  Leuven/LUCA
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

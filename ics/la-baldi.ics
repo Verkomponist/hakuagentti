@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:la-baldi@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:DL 2.1. La Baldi
+DESCRIPTION:Deadline 2.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Monte
+ giovi\, Italia\nRaha: tuettu residenssi\, maksu katetaan\nKelpoisuus: Lä
+ hde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps
+ ://www.cultivateprojects.net/labaldi
+URL:https://www.cultivateprojects.net/labaldi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: La Baldi
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

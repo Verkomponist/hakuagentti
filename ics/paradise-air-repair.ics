@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paradise-air-repair@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 10.1. PARADISE AIR RePAIR
+DESCRIPTION:Deadline 10.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Mats
+ udo\, Japani\nRaha: maksullinen 420 000 JPY\nKelpoisuus: Lähde: Musen li
+ sta\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www.paradi
+ seair.info/en/opencall/artist-residency/repair-program/
+URL:https://www.paradiseair.info/en/opencall/artist-residency/repair-prog
+ ram/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: PARADISE AIR RePAIR
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

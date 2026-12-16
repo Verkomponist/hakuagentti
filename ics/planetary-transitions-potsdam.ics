@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:planetary-transitions-potsdam@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:DL 7.2. Planetary Transitions\, Potsdam
+DESCRIPTION:Deadline 7.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: Potsd
+ am\, Saksa\nRaha: 2 500 €/kk + asumistuki enint. 5 000 €\nKelpoisuus:
+  Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nh
+ ttps://gfz-potsdam.concludis.de/prj/shw/9e246510e26d4747c94a2ee2f122d2a8_
+ 0/11648/Planetary_Transitions_2027_Potsdam_Artist_Residency_f_m_x.htm?b=0
+ &lang=en_GB&jsinclude=1&utm_source=ziprecruiter
+URL:https://gfz-potsdam.concludis.de/prj/shw/9e246510e26d4747c94a2ee2f122
+ d2a8_0/11648/Planetary_Transitions_2027_Potsdam_Artist_Residency_f_m_x.ht
+ m?b=0&lang=en_GB&jsinclude=1&utm_source=ziprecruiter
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Planetary Transitions\, Potsdam
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

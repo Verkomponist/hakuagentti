@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nordic-culture-point-lyhytkestoinen-verkostotuki@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:DL 8.2. Nordic Culture Point\, lyhytkestoinen verkostotuki
+DESCRIPTION:Deadline 8.2.2027\nTyyppi: apuraha\nRahoittaja: \nRaha: enint
+ . 20 000 €\nKelpoisuus: Epävarma: kelpoisuus tarkistettava. Lähde: Mu
+ sen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://www.
+ nkk.org/en/short-term-network-funding/
+URL:https://www.nkk.org/en/short-term-network-funding/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Nordic Culture Point\, lyhytkestoinen ver
+ kostotuki
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

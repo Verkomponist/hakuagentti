@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arteles-back-to-basics@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DL 7.1. Arteles Back to Basics
+DESCRIPTION:Deadline 7.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Häme
+ enkyrö\, Suomi\nRaha: maksullinen 1 950 €\nKelpoisuus: Epävarma: kelp
+ oisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu viralli
+ sesta lähteestä.\nhttps://www.arteles.fi/back_to_basics_residency.html
+URL:https://www.arteles.fi/back_to_basics_residency.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Arteles Back to Basics
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

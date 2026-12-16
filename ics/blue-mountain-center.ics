@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:blue-mountain-center@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:DL 1.2. Blue Mountain Center
+DESCRIPTION:Deadline 1.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: New Y
+ ork\, USA\nRaha: hakumaksu $25\, huone ja ruoka ilmaiseksi\nKelpoisuus: L
+ ähde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhtt
+ ps://www.bluemountaincenter.org/dates-and-guidelines
+URL:https://www.bluemountaincenter.org/dates-and-guidelines
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Blue Mountain Center
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

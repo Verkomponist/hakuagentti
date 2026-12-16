@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stereolux-arts-technologies-ecologies@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:DL 8.1. Stereolux Arts\, Technologies\, Ecologies
+DESCRIPTION:Deadline 8.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Nante
+ s\, Ranska\nRaha: apuraha 7 000 €\nKelpoisuus: Epävarma: kelpoisuus ta
+ rkistettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lä
+ hteestä.\nhttps://artcurator.org/en/stereolux-art-and-technology-residen
+ cy-nantes/
+URL:https://artcurator.org/en/stereolux-art-and-technology-residency-nant
+ es/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Stereolux Arts\, Technologies\, Ecologies
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

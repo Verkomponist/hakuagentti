@@ -5,18 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:villa-decius-art-of-rebuilding-2027@hakuagentti
-DTSTAMP:20261216T005400Z
+DTSTAMP:20261216T011433Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:DL 31.1. The Art of Rebuilding – residenssi Villa Deciuksessa (
  Re:Create Europe)
-DESCRIPTION:Deadline 31.1.2027 klo 23.59 (Berliinin aikaa)\nLista: Reside
- nssit ja apurahat\nMiksi: Merkitty tärkeäksi\; kuukauden residenssi lä
- hellä\, musiikki mukana.\nTyyppi: residenssi\nMaa ja kaupunki: Krakova\,
-  Puola\nRaha: Palkkio 1 000 € brutto + matkat enintään 350 € (+150 
- € vihreä matka) + materiaalit\; 31.3.–30.4.2027\nKelpoisuus: Musiikk
- i mukana. Epävarma: suunnattu uran alkuvaiheen taiteilijoille (n. 2–5 
- v. ammattikokemusta).\nhttps://allianceofacademies.eu/open-calls/
+DESCRIPTION:Deadline 31.1.2027 klo 23.59 (Berliinin aikaa)\nTyyppi: resid
+ enssi\nMaa ja kaupunki: Krakova\, Puola\nRaha: Palkkio 1 000 € brutto +
+  matkat enintään 350 € (+150 € vihreä matka) + materiaalit\; 31.3.
+ –30.4.2027\nKelpoisuus: Musiikki mukana. Epävarma: suunnattu uran alku
+ vaiheen taiteilijoille (n. 2–5 v. ammattikokemusta).\nhttps://allianceo
+ facademies.eu/open-calls/
 URL:https://allianceofacademies.eu/open-calls/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:music-composition-and-technology-american-university-of-shar@hakuagen
+ tti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:DL 31.1. Music Composition and Technology\, American University o
+ f Sharjah
+DESCRIPTION:Deadline 31.1.2027\nMaa ja kaupunki: Sharjah\, Arabiemiirikun
+ nat\nPalkka: palkkaa ei ilmoitettu\nKieli: ilmainen asunto\nKelpoisuus: E
+ pävarma: ehdollinen rahoitukselle. Lähde: Musen lista\, ei vielä tarki
+ stettu virallisesta lähteestä.\nhttps://www.aus.edu/node/133431
+URL:https://www.aus.edu/node/133431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Music Composition and Technology\, Americ
+ an University of Sharjah
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

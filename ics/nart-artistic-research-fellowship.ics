@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nart-artistic-research-fellowship@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 28.12. NART Artistic Research Fellowship
+DESCRIPTION:Deadline 28.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Nar
+ va\, Viro\nRaha: 1 500 € + tuotanto enint. 1 000 € + matkat enint. 50
+ 0 € + asunto\nKelpoisuus: Kaikki maat ja alat\, musiikki mainittu\; 1.5
+ .–30.6.2027\; yhteisöllinen tai osallistava praktiikka. Alkuperäinen 
+ aika klo 23.59 Viron aikaa.\nhttps://www.nart.ee/en/open-call-tallinn-uni
+ versity-artistic-research-fellowship-at-nart/
+URL:https://www.nart.ee/en/open-call-tallinn-university-artistic-research
+ -fellowship-at-nart/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: NART Artistic Research Fellowship
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

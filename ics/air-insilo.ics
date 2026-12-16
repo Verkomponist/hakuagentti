@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:air-insilo@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:DL 30.12. AIR InSILo
+DESCRIPTION:Deadline 30.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Hol
+ labrunn\, Itävalta\nRaha: Palkkio 2 450 € + materiaalit 400 € + matk
+ at 400 € + kuljetus 175 €\nKelpoisuus: Kaikki taidemuodot\; vaihe 1: 
+ kolmen lauseen motivaatiokirje ja portfolio. Klo 23.00 CET.\nhttps://in-s
+ ilo.com/open_call_2027_stage_1
+URL:https://in-silo.com/open_call_2027_stage_1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: AIR InSILo
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

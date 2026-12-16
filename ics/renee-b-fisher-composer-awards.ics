@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:renee-b-fisher-composer-awards@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:DL 15.1. Renée B. Fisher Composer Awards
+DESCRIPTION:Deadline 15.1.2027\nMaa ja kaupunki: New Haven\, USA\nKokoonp
+ ano\, maksu ja palkinto: soolopiano\, $1 500/valittu\nKelpoisuus: Epävar
+ ma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu
+  virallisesta lähteestä.\nhttps://nmsnewhaven.org/renee-b-fisher-compet
+ ition/application-guidelines
+URL:https://nmsnewhaven.org/renee-b-fisher-competition/application-guidel
+ ines
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Renée B. Fisher Composer Awards
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

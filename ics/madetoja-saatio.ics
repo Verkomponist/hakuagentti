@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:madetoja-saatio@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:DL 31.1. Madetoja-säätiö
+DESCRIPTION:Deadline 31.1.2027\nTyyppi: apuraha\nRahoittaja: Espoo\, Suom
+ i\nRaha: summaa ei ilmoitettu\nKelpoisuus: Epävarma: kelpoisuus tarkiste
+ ttava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähteest
+ ä.\nhttps://composers.fi/en/madetoja-foundation/
+URL:https://composers.fi/en/madetoja-foundation/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Madetoja-säätiö
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

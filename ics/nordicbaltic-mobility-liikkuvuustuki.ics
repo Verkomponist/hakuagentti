@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nordicbaltic-mobility-liikkuvuustuki@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:DL 4.2. Nordic–Baltic Mobility\, liikkuvuustuki
+DESCRIPTION:Deadline 4.2.2027\nTyyppi: apuraha\nRahoittaja: Pohjoismaat/B
+ altia\nRaha: matka + päiväraha\nKelpoisuus: Epävarma: kelpoisuus tarki
+ stettava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähte
+ estä.\nhttps://www.nkk.org/en/mobility-funding/
+URL:https://www.nkk.org/en/mobility-funding/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Nordic–Baltic Mobility\, liikkuvuustuki
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

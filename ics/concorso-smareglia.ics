@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concorso-smareglia@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 20.12. Concorso Smareglia
+DESCRIPTION:Deadline 20.12.2026\nMaa ja kaupunki: Udine\, Italia\nKokoonp
+ ano\, maksu ja palkinto: maksu 30 €\, 2 000/1 000 €\nKelpoisuus: Läh
+ de: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhttps:
+ //accademiaricci.uniud.it
+URL:https://accademiaricci.uniud.it
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Concorso Smareglia
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

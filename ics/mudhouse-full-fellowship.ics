@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mudhouse-full-fellowship@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:DL 5.1. Mudhouse Full Fellowship
+DESCRIPTION:Deadline 5.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Kreet
+ a\, Kreikka\nRaha: hakumaksu $10\, fellowship ilmainen\nKelpoisuus: Epäv
+ arma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistet
+ tu virallisesta lähteestä.\nhttps://www.mudhouseresidency.com/apply
+URL:https://www.mudhouseresidency.com/apply
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Mudhouse Full Fellowship
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

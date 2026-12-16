@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:airwg@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:DL 31.12. airWG
+DESCRIPTION:Deadline 31.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Ams
+ terdam\, Alankomaat\nRaha: maksullinen 1 200 €/kk\nKelpoisuus: Epävarm
+ a: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu 
+ virallisesta lähteestä.\nhttps://www.transartists.org/en/news/open-call
+ -residency-air-wg-amsterdam-0
+URL:https://www.transartists.org/en/news/open-call-residency-air-wg-amste
+ rdam-0
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: airWG
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

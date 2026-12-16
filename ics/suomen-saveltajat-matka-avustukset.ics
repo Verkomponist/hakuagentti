@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:suomen-saveltajat-matka-avustukset@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:DL 31.1. Suomen Säveltäjät\, matka-avustukset
+DESCRIPTION:Deadline 31.1.2027\nTyyppi: apuraha\nRahoittaja: Suomi\nRaha:
+  50–950 €\nKelpoisuus: Lähde: Musen lista\, ei vielä tarkistettu vi
+ rallisesta lähteestä.\nhttps://composers.fi/en/travel-grants/
+URL:https://composers.fi/en/travel-grants/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Suomen Säveltäjät\, matka-avustukset
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bek-studio-residencies@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:DL 3.1. BEK Studio Residencies
+DESCRIPTION:Deadline 3.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Berge
+ n\, Norja\nRaha: vain tilat\, ei stipendiä\nKelpoisuus: Lähde: Musen li
+ sta\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://bek.no/en/
+ open-call-studio-residencies-at-bek-spring-2027/
+URL:https://bek.no/en/open-call-studio-residencies-at-bek-spring-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: BEK Studio Residencies
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

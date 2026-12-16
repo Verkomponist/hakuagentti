@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arcus-research-residency@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 16.12. ARCUS Research Residency
+DESCRIPTION:Deadline 16.12.2026 klo 15.59 (Berliinin aikaa)\nTyyppi: resi
+ denssi\nMaa ja kaupunki: Moriya\, Japani\nRaha: Hakija maksaa: 270 000 JP
+ Y (1 kk)\, 400 000 JPY (6 vk) tai 520 000 JPY (2 kk)\; sis. studio ja asu
+ nto\nKelpoisuus: Ei kansallisuus-\, asuin- tai ikärajoja. Epävarma: sä
+ veltäjiä ei mainita erikseen. Alkuperäinen aika 16.12. klo 23.59 JST.\
+ nhttps://www.arcus-project.com/en/open-call/
+URL:https://www.arcus-project.com/en/open-call/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ARCUS Research Residency
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

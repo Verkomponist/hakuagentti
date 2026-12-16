@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rijksakademie-residency-2028@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:DL 1.2. Rijksakademie Residency 2028
+DESCRIPTION:Deadline 1.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: Amste
+ rdam\, Alankomaat\nRaha: stipendi 21 600 €/v\, hakumaksu 60 €\nKelpoi
+ suus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei viel
+ ä tarkistettu virallisesta lähteestä.\nhttps://www.e-flux.com/announce
+ ments/6787913/open-call-residency-2028
+URL:https://www.e-flux.com/announcements/6787913/open-call-residency-2028
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Rijksakademie Residency 2028
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

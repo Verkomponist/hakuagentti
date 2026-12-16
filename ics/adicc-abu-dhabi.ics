@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adicc-abu-dhabi@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 31.12. ADICC Abu Dhabi
+DESCRIPTION:Deadline 31.12.2026\nMaa ja kaupunki: Arabiemiirikunnat\nKoko
+ onpano\, maksu ja palkinto: orkesteri/soolopiano\, $35 000\nKelpoisuus: L
+ ähde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä.\nhtt
+ ps://adicc.admaf.org/
+URL:https://adicc.admaf.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ADICC Abu Dhabi
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

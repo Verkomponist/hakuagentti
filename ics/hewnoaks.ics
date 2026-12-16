@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hewnoaks@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:DL 5.2. Hewnoaks
+DESCRIPTION:Deadline 5.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: Maine
+ \, USA\nRaha: hakumaksu $30\nKelpoisuus: Epävarma: kelpoisuus tarkistett
+ ava. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähteestä
+ .\nhttps://hewnoaks.org/apply/
+URL:https://hewnoaks.org/apply/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Hewnoaks
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

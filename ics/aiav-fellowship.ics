@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aiav-fellowship@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:DL 17.1. AIAV Fellowship
+DESCRIPTION:Deadline 17.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Mine
+ \, Japani\nRaha: huone ja studio\, ei stipendiä\nKelpoisuus: Epävarma: 
+ rahoitus/suosituskirje vaaditaan. Lähde: Musen lista\, ei vielä tarkist
+ ettu virallisesta lähteestä.\nhttps://aiav.jp/en/11378/
+URL:https://aiav.jp/en/11378/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: AIAV Fellowship
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

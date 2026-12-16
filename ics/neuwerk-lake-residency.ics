@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:neuwerk-lake-residency@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:DL 15.1. Neuwerk Lake Residency
+DESCRIPTION:Deadline 15.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Kons
+ tanz\, Saksa\nRaha: ilmainen studio + 1 000 €\nKelpoisuus: Epävarma: k
+ elpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkistettu vira
+ llisesta lähteestä.\nhttps://hfbk-hamburg.de/en/information/funding-opp
+ ortunities/open-calls/neuwerk-lake-residency-open-call-2
+URL:https://hfbk-hamburg.de/en/information/funding-opportunities/open-cal
+ ls/neuwerk-lake-residency-open-call-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Neuwerk Lake Residency
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

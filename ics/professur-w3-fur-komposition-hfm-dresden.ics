@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:professur-w3-fur-komposition-hfm-dresden@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:DL 31.1. Professur W3 für Komposition\, HfM Dresden
+DESCRIPTION:Deadline 31.1.2027\nLista: Professuurit\nMiksi: Merkitty tär
+ keäksi\; W3-professuuri elektroniseen musiikkiin ja Neue Musikiin\, läh
+ ellä Berliiniä.\nMaa ja kaupunki: Dresden\, Saksa\nPalkka: W3\, 7 906
+ –9 418 €/kk brutto (100 %)\nKieli: saksa (B2 1\,5 vuoden kuluessa)\nK
+ elpoisuus: Painopisteet elektroninen musiikki\, digitaalinen media ja nä
+ yttämöllinen sävellys\; Hybrid Music Lab ja Neue Musik -maisteriohjelm
+ a.\nhttps://stellenangebote.hfmdd.de/jobposting/75b26b46cf3877eae0e593cb1
+ 7c524c650ecd8720
+URL:https://stellenangebote.hfmdd.de/jobposting/75b26b46cf3877eae0e593cb1
+ 7c524c650ecd8720
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Professur W3 für Komposition\, HfM Dresd
+ en
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

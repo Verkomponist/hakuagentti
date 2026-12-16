@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:canco-de-barcelona@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 31.1. Cançó de Barcelona
+DESCRIPTION:Deadline 31.1.2027\nMaa ja kaupunki: Barcelona\, Espanja\nKok
+ oonpano\, maksu ja palkinto: laulu\, ilmainen\, 5 000 €\nKelpoisuus: Ep
+ ävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkis
+ tettu virallisesta lähteestä.\nhttps://www.grantgigs.music/opportunity/
+ premi-de-composicio-musical-canco-de-barcelona-2026-2027-i-edicion
+URL:https://www.grantgigs.music/opportunity/premi-de-composicio-musical-c
+ anco-de-barcelona-2026-2027-i-edicion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Cançó de Barcelona
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:portus-apostoli-2026@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 23.12. 5th "Portus Apostoli" International Composition Prize (
+ Noia Harp Fest)
+DESCRIPTION:Deadline 23.12.2026 klo 23.59 (Berliinin aikaa)\nMaa ja kaupu
+ nki: Noia\, Galicia\, Espanja\nKokoonpano: harppu ja jousikvintetti\, ei 
+ elektroniikkaa\nOsallistumismaksu: ei mainittu\nPalkinto: 4 000 € + kan
+ taesitys Noia Harp Festillä 2027\nKelpoisuus: Kaikki kansallisuudet\, ei
+  ikärajaa\; esittämätön ja palkitsematon teos.\nhttps://noiaharpfest.
+ gal/wp-content/uploads/2026/06/Rules-English-V.pdf
+URL:https://noiaharpfest.gal/wp-content/uploads/2026/06/Rules-English-V.p
+ df
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: 5th "Portus Apostoli" International Compo
+ sition Prize (Noia Harp Fest)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

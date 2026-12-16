@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sound-maps-cornwall-dyski@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:DL 24.1. Sound Maps Cornwall\, Dyski
+DESCRIPTION:Deadline 24.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Corn
+ wall\, Iso-Britannia\nRaha: rahoitetut paikat ilmaiseksi\nKelpoisuus: Ep
+ ävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkis
+ tettu virallisesta lähteestä.\nhttps://dyski.co/Sound-Maps-Residency
+URL:https://dyski.co/Sound-Maps-Residency
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Sound Maps Cornwall\, Dyski
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

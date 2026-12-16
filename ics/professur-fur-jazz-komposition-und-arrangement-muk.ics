@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:professur-fur-jazz-komposition-und-arrangement-muk@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 30.12. Professur für Jazz-Komposition und Arrangement\, MUK
+DESCRIPTION:Deadline 30.12.2026\nMaa ja kaupunki: Wien\, Itävalta\nPalkk
+ a: väh. 34 241 €/v\, 60 %\nKieli: saksa\nKelpoisuus: Lähde: Musen lis
+ ta\, ei vielä tarkistettu virallisesta lähteestä.\nhttps://muk.ac.at/f
+ ileadmin/mediafiles/documents/Stellenangebote/Ausschreibung_Jazz-Komposit
+ ion.pdf
+URL:https://muk.ac.at/fileadmin/mediafiles/documents/Stellenangebote/Auss
+ chreibung_Jazz-Komposition.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Professur für Jazz-Komposition und Arran
+ gement\, MUK
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

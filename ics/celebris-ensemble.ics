@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:celebris-ensemble@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 9.1. Celebris Ensemble
+DESCRIPTION:Deadline 9.1.2027\nMaa ja kaupunki: Michigan\, USA\nKokoonpan
+ o\, maksu ja palkinto: SATB-kuoro\, maksu $15\, ei rahapalkintoa\nKelpois
+ uus: Epävarma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä
+  tarkistettu virallisesta lähteestä.\nhttps://www.celebris.org/composit
+ ion-competition.html
+URL:https://www.celebris.org/composition-competition.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Celebris Ensemble
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

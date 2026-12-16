@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:exploratorium-berlin-monday-residency@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:DL 3.1. exploratorium berlin Monday Residency
+DESCRIPTION:Deadline 3.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Berli
+ ini\, Saksa\nRaha: ilmainen tila\nKelpoisuus: Epävarma: vain berliinilä
+ isille yhtyeille. Lähde: Musen lista\, ei vielä tarkistettu virallisest
+ a lähteestä.\nhttps://exploratorium-berlin.de/en/aktuelles/open-call-mo
+ nday-residency-at-exploratorium-27/
+URL:https://exploratorium-berlin.de/en/aktuelles/open-call-monday-residen
+ cy-at-exploratorium-27/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: exploratorium berlin Monday Residency
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

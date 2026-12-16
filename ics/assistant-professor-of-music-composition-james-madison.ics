@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:assistant-professor-of-music-composition-james-madison@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:DL 3.2. Assistant Professor of Music\, Composition\, James Madiso
+ n
+DESCRIPTION:Deadline 3.2.2027\nMaa ja kaupunki: USA\nPalkka: ei tietoa\nK
+ ieli: ei tietoa\nKelpoisuus: Epävarma: deadline vain kolmannen osapuolen
+  tieto. Lähde: Musen lista\, ei vielä tarkistettu virallisesta lähtees
+ tä.\nhttps://www.jmu.edu/arts/about/cvpa-jobs.shtml
+URL:https://www.jmu.edu/arts/about/cvpa-jobs.shtml
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Assistant Professor of Music\, Compositio
+ n\, James Madison
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

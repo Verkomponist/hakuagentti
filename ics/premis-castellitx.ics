@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:premis-castellitx@hakuagentti
+DTSTAMP:20261216T011433Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 31.12. Premis Castellitx
+DESCRIPTION:Deadline 31.12.2026\nMaa ja kaupunki: Algaida\, Espanja\nKoko
+ onpano\, maksu ja palkinto: puhallinorkesteri\, 900 €\nKelpoisuus: Epä
+ varma: kelpoisuus tarkistettava. Lähde: Musen lista\, ei vielä tarkiste
+ ttu virallisesta lähteestä.\nhttps://www.grantgigs.music/opportunity/pr
+ emis-castellitx-2027-13e-premi-musical-de-composicions-per-a-banda-de-mus
+ ica
+URL:https://www.grantgigs.music/opportunity/premis-castellitx-2027-13e-pr
+ emi-musical-de-composicions-per-a-banda-de-musica
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Premis Castellitx
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
