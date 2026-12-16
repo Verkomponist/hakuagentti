@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:orpheus-playing-with-2027@hakuagentti
+DTSTAMP:20261216T221959Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DL 20.12. ”The Transformative Nature of ’Playing-with’” 
+ – symposium\, Orpheus Instituut
+DESCRIPTION:Deadline 20.12.2026 klo 23.59 (Berliinin aikaa)\nTyyppi: Konf
+ erenssi\nPaikka ja aika: Orpheus Instituut\, Gent\, Belgia · 22.–24.2.
+ 2027\nAihe: Kokeellisuus\, fragmentaarisuus ja olemassa olevan äänimate
+ riaalin uudelleenmuokkaus esityksessä\; teorian ja taiteellisen käytän
+ nön yhdistelmät\nPisteet: 7/10 – aihe: sävellys/taiteellinen tutkimu
+ s +3\, vain abstrakti +1\, Keski-Eurooppa +2\, arvostettu instituutti +1\
+ nRaha: Osallistumismaksu 60 € (sis. lounaat)\; ei mainintaa matkatuesta
+ \nKelpoisuus: Abstrakti enint. 300 sanaa + bio 150 sanaa Airtable-lomakke
+ ella. Formaatit: esitelmä 20 min\, lecture-performance 30 min\, taiteell
+ inen demonstraatio\, work in progress. Säveltäjät mainittu kohderyhmä
+ nä. Päätökset 4.1.2027.\nhttps://orpheusinstituut.be/en/news/the-tran
+ sformative-nature-of-playing-with
+URL:https://orpheusinstituut.be/en/news/the-transformative-nature-of-play
+ ing-with
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: ”The Transformative Nature of ’Playin
+ g-with’” – symposium\, Orpheus Instituut
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:anats-amplify-2027@hakuagentti
-DTSTAMP:20261216T221411Z
+DTSTAMP:20261216T221959Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:DL 15.1. ANATS Amplify 2027 – laulunopettajien konferenssi
 DESCRIPTION:Deadline 15.1.2027\nTyyppi: Konferenssi\nPaikka ja aika: Suns
  hine Coast\, Australia · 1.–4.7.2027\nAihe: Laulun pedagogiikka ja lau
- lamisen ammatti\nPisteet: 4/10 – aihe: laulupedagogiikka (yleinen\, ei 
- klassinen/nykymusiikki) +3\, vain abstrakti +1\, Australia 0\nKelpoisuus:
-  Esitelmä\, lecture recital tai työpaja.\nhttps://form.jotform.com/2623
- 83380341858
+ lamisen ammatti\nPisteet: 2/10 – aihe: yleinen laulupedagogiikka\, liia
+ n geneerinen +2\, vain abstrakti +1\, Australia ilman matkarahoitusta −
+ 1\nKelpoisuus: Esitelmä\, lecture recital tai työpaja.\nhttps://form.jo
+ tform.com/262383380341858
 URL:https://form.jotform.com/262383380341858
 TRANSP:TRANSPARENT
 BEGIN:VALARM

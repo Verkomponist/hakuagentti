@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:forum-plus-solidarity@hakuagentti
+DTSTAMP:20261216T221959Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:DL 15.1. FORUM+ (taiteellisen tutkimuksen lehti): ”Solidarity a
+ s a form of imagination”
+DESCRIPTION:Deadline 15.1.2027\nTyyppi: Julkaisu (call for papers)\nPaikk
+ a ja aika: Antwerpen\, Belgia (lehti)\nAihe: Solidaarisuus taiteellisessa
+  tutkimuksessa: henkilökohtainen\, poliittinen ja yhteisöllinen\nPistee
+ t: 5/10 – aihe: taiteellinen tutkimus +3 (teema ei ydinaluetta)\, Keski
+ -Eurooppa +2\; vaatii artikkelin\nRaha: Ei mainintaa maksuista\nKelpoisuu
+ s: Artikkeli enint. 6 000 sanaa englanniksi tai hollanniksi sähköpostil
+ la\, vertaisarviointi. Myöhemmin lähetetyt käsitellään tulevaan nume
+ roon.\nhttps://forum-online.be/en/call-for-contributions
+URL:https://forum-online.be/en/call-for-contributions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: FORUM+ (taiteellisen tutkimuksen lehti): 
+ ”Solidarity as a form of imagination”
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

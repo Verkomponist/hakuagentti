@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:am-journal-liminal-vocality@hakuagentti
+DTSTAMP:20261216T221959Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:DL 30.4. AM Journal of Art and Media Studies nro 44: ”Liminal V
+ ocality – Voicing Beyond the Human”
+DESCRIPTION:Deadline 30.4.2027\nTyyppi: Julkaisu (call for papers)\nPaikk
+ a ja aika: Belgrad\, Serbia (lehti) · ilmestyy lokakuussa 2027\nAihe: Ä
+ äni ja vokaalisuus: välittyneet äänet\, laulu ihmisen rajojen ulkopuo
+ lella\, ooppera ja musiikkiteatteri (oma osionsa). Vierailijatoimittaja J
+ elena Novak.\nPisteet: 7/10 – aihe: ääni\, ooppera ja musiikkiteatter
+ i +5\, tunnettu toimittaja +1\, Eurooppa +1\; vaatii valmiin artikkelin (
+ ei abstraktibonusta)\nRaha: Ei mainintaa julkaisumaksusta\nKelpoisuus: Ko
+ konainen artikkeli lehden ohjeiden mukaan 30.4.2027 mennessä\; erillist
+ ä abstraktivaihetta ei mainita.\nhttps://fmkjournals.fmk.edu.rs/index.ph
+ p/AM/announcement/view/23
+URL:https://fmkjournals.fmk.edu.rs/index.php/AM/announcement/view/23
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: AM Journal of Art and Media Studies nro 4
+ 4: ”Liminal Vocality – Voicing Beyond the Human”
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
