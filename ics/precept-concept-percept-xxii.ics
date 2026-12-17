@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:precept-concept-percept-xxii@hakuagentti
-DTSTAMP:20261216T221959Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTAMP:20261217T113104Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:DL 15.12. precept.concept.percept XXII
 DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Bled\, Slovenia\nTiedot
  : maksullinen\nKelpoisuus: Lähde: Musen lista.\nhttps://tally.so/r/MeZ75

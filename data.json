@@ -3723,6 +3723,31 @@
             "Epävarma: 2027 säveltäjäkilpailua ei löytynyt (2025 DL oli 9.2.)."
           ]
         ]
+      },
+      {
+        "id": "pellicciotti-opera-prize-2030",
+        "nimi": "Domenic J. Pellicciotti Opera Composition Prize (Crane School of Music, SUNY Potsdam)",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.potsdam.edu/academics/crane-school-music/about-crane-school-music/conferences-special-events/pellicciotti",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Potsdam NY, USA"
+          ],
+          [
+            "Tiedot",
+            "Oopperatilaus säveltäjä–libretisti-tiimille (tai yksi tekijä molemmille): voittajalle 25 000 $ tilauspalkkio, 60–80 min ooppera, kantaesitys keväällä 2030. Finalistit saavat 2 000 $ ja kirjoittavat 15–20 min piano/laulu-otteen, työpaja syksyllä 2027. Joustava, skaalautuva orkestraatio, opiskelijalaulajille esitettävä, libretto pääosin englanniksi."
+          ],
+          [
+            "Kelpoisuus",
+            "Kansainvälisiä hakijoita otetaan; ei ikä- tai kansalaisuusrajaa. Ei hakumaksua. Haku Jotform-portaalissa: projektikuvaus, synopsis, roolit äänialoineen, 3 teosnäytettä (yht. enint. 30 min), libretistin näytteet, bio. Generatiivista tekoälyä ei saa käyttää. Finalistit maksavat itse matkat ja viisumit."
+          ]
+        ]
       }
     ],
     "konferenssit": [

@@ -57,6 +57,7 @@ Hae vähintään suomeksi, ruotsiksi, saksaksi ja englanniksi. Lisää ranska, e
 - Pelkkää tilaa tarjoavat residenssit (ei stipendiä) mukaan.
 - Yhdysvaltain professuurit kuuluvat Professuurit-listalle (vain Top 5 jättää ne pois).
 - Kuoro-, laulu-, puhallin- ja soolokilpailut mukaan; laulunkirjoituskilpailut pois.
+- Kilpailuissa sijainnilla ei ole merkitystä: kansainväliset kilpailut mukaan maasta riippumatta (myös USA, Aasia ym.). Hae erikseen ooppera- ja musiikkiteatteritilauspalkintoja (esim. "opera composition prize 2027", "opera commission competition", "composer librettist team call"), myös yliopistojen ja oopperatalojen omilta sivuilta – ne eivät yleensä näy kokoojasivuilla. Esimerkki: Pellicciotti Opera Composition Prize (SUNY Potsdam).
 - Rajausehto (asuinpaikka, kansalaisuus, ikä) suljetaan pois vain, jos se selvästi sulkee Miikan ulos. Saksassa asuvaa koskevat rajoitukset (esim. DAAD Artists-in-Berlin, Humboldt) mainitaan.
 
 ## 6. Tarkistus

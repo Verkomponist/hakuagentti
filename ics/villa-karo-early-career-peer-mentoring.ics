@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:villa-karo-early-career-peer-mentoring@hakuagentti
-DTSTAMP:20261216T221959Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTAMP:20261217T113104Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:DL 20.12. Villa Karo Early Career Peer Mentoring
 DESCRIPTION:Deadline 20.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Gra
  nd-Popo\, Benin\nRaha: ilmainen 8 vk + 1 200 € matka\nKelpoisuus: Lähd

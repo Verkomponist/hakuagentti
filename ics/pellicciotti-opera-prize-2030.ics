@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pellicciotti-opera-prize-2030@hakuagentti
+DTSTAMP:20261217T113104Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:DL 15.1. Domenic J. Pellicciotti Opera Composition Prize (Crane S
+ chool of Music\, SUNY Potsdam)
+DESCRIPTION:Deadline 15.1.2027\nMaa ja kaupunki: Potsdam NY\, USA\nTiedot
+ : Oopperatilaus säveltäjä–libretisti-tiimille (tai yksi tekijä mole
+ mmille): voittajalle 25 000 $ tilauspalkkio\, 60–80 min ooppera\, kanta
+ esitys keväällä 2030. Finalistit saavat 2 000 $ ja kirjoittavat 15–2
+ 0 min piano/laulu-otteen\, työpaja syksyllä 2027. Joustava\, skaalautuv
+ a orkestraatio\, opiskelijalaulajille esitettävä\, libretto pääosin e
+ nglanniksi.\nKelpoisuus: Kansainvälisiä hakijoita otetaan\; ei ikä- ta
+ i kansalaisuusrajaa. Ei hakumaksua. Haku Jotform-portaalissa: projektikuv
+ aus\, synopsis\, roolit äänialoineen\, 3 teosnäytettä (yht. enint. 30
+  min)\, libretistin näytteet\, bio. Generatiivista tekoälyä ei saa kä
+ yttää. Finalistit maksavat itse matkat ja viisumit.\nhttps://www.potsda
+ m.edu/academics/crane-school-music/about-crane-school-music/conferences-s
+ pecial-events/pellicciotti
+URL:https://www.potsdam.edu/academics/crane-school-music/about-crane-scho
+ ol-music/conferences-special-events/pellicciotti
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Domenic J. Pellicciotti Opera Composition
+  Prize (Crane School of Music\, SUNY Potsdam)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
