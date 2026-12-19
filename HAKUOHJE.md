@@ -28,7 +28,7 @@ Ikkuna alkaa tästä päivästä ja päättyy 8 viikon päähän. Hae jokaiselle
 Kokoojasivuja käytetään löytämiseen (tiedot tarkistetaan aina virallisesta lähteestä). Avaa listaussivut WebFetchillä ja käy ne läpi, älä tyydy hakutuloksen katkelmaan.
 
 Residenssit ja apurahat:
-- resartis.org/open-calls, transartists.org, on-the-move.org/news, callopen.art (myös /open-calls/medium/soundart), artconnect.com, xhbt.org/open-calls, e-flux.com/announcements, artistcommunities.org/directory/open-calls, kunst-stipendium.de/stipendien/disziplin/musik, ulysses-platform.eu/opportunities, opencall.guru
+- resartis.org/open-calls ja resartis.org/resartis-open-calls/, transartists.org, on-the-move.org/news, callopen.art (myös /open-calls/medium/soundart), artconnect.com, xhbt.org/open-calls, e-flux.com/announcements, artistcommunities.org/directory/open-calls, kunst-stipendium.de/stipendien/disziplin/musik, ulysses-platform.eu/opportunities, opencall.guru
 - Suomi: composers.fi (Suomen Säveltäjät: matka-avustukset, sävellyskonserttituet, Madetoja-säätiö, tapahtumat), artists.fi, taike.fi, skr.fi (myös liikkuvuusapurahat, joita haetaan ympäri vuoden), koneensaatio.fi, kordelin.fi, wihurinrahasto.fi, villakaro.org, Suomen residenssit (Arteles, KUCKU, Kökar, Saari, HIAP)
 - Pohjoismaat ja EU: nkk.org (Nordic Culture Point: liikkuvuus- ja verkostotuet), Culture Moves Europe (goethe.de), Creative Europe
 - Saksa: initiative-musik.de, musikfonds.de, berlin.de/sen/kultur (antragsfristen), Kulturstiftung des Bundes, osavaltioiden ja kaupunkien portaalit, miz.org, komponist-innenverband.de/ausschreibungen, Kulturakademie Tarabya, Villa Aurora, Auslandsstipendien
