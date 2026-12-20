@@ -146,7 +146,7 @@ nav button.tk-top5[aria-pressed=true] .n,nav button.tk-residenssit[aria-pressed=
 <footer>Klikkaa korttia nähdäksesi kaikki tiedot. Napeilla tehdyt merkinnät tallentuvat tälle laitteelle; kaikille laitteille kirjoita Claudelle esim. ”Residenssit 2 tärkeä”.</footer>
 <script>
 {
-const L=[["top5","Top 5"],["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["konferenssit","📄 Konferenssit"],["tilastot","Tilastot"]];
+const L=[["top5","Top 7"],["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["konferenssit","📄 Konferenssit"],["tilastot","Tilastot"]];
 const IK={residenssit:7,professuurit:14,kilpailut:28};
 const KOTI={"Residenssit ja apurahat":"residenssit","Professuurit":"professuurit","Kilpailut":"kilpailut"};
 const SUB=["Maa ja kaupunki","Rahoittaja","Tyyppi","Lista","Paikka ja aika"];
@@ -268,7 +268,7 @@ function bindSync(){const sv=document.getElementById("toksave"),dl=document.getE
    if(C[id]!==undefined&&!!C[id]!==!!it.kalenterissa&&!Q.some(x=>x.id===id&&x.kalenterissa!==undefined))Q.push({id,kalenterissa:!!C[id],aika:CT[id]||LEG})}save();return sync()}).catch(()=>{SYNC.err="Avain ei kelpaa tai siltä puuttuu pääsy repoon.";render()})};
  if(dl)dl.onclick=()=>{TOK="";try{localStorage.removeItem("hk-token")}catch(e){};render()}}
 function stats(){
-const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["konferenssit","Konferenssit"],["top5","Top 5"]];
+const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["konferenssit","Konferenssit"],["top5","Top 7"]];
 const seen=new Set(),all0=[];for(const [k,n] of LS)for(const i of (D.lists[k]||[])){if(!seen.has(i.id)){seen.add(i.id);all0.push([i,n,k])}}
 let SF="";try{SF=localStorage.getItem("hk-sf")||""}catch(e){}if(!LS.some(([k])=>k===SF))SF="";
 const all=SF?all0.filter(x=>x[2]===SF):all0;const SFN=SF?LS.find(([k])=>k===SF)[1]:"Kaikki listat";

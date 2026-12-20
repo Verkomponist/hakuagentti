@@ -9,7 +9,7 @@ Ajastetut tehtävät päivittävät vain tiedoston `data.json` ja ajavat sen jä
 ```
 {
   "paivitetty": "2026-12-21T12:55",            // Berliinin aikaa
-  "jatkuvat_naytetty": ["id", ...],             // Top 5:ssä jo näytetyt jatkuvan haun kohteet
+  "jatkuvat_naytetty": ["id", ...],             // Top 7:ssä jo näytetyt jatkuvan haun kohteet
   "lists": {
     "top5" | "residenssit" | "professuurit" | "kilpailut": [
       {

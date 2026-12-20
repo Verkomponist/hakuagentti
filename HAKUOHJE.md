@@ -17,7 +17,7 @@ Lisäksi klaavi.fi (Sibelius-rahasto, Musiikintekijöiden rahasto, Teoston kultt
 
 ## 0b. Jatkuvan haun kohteet
 
-Haut, joissa on jatkuva haku (ei deadlinea), eivät kuulu Residenssit-, Professuurit- tai Kilpailut-listoille, koska niillä ei ole deadlinea aikaikkunassa. Ne ovat Top 5 -ajon käytössä: Top 5 -ajo valitsee niistä 1–2 Miikalle sopivaa (esim. säveltäjille tai musiikintekijöille suunnattua) kohdetta, mieluiten joka viikko ainakin yhden, jota ei ole ennen näytetty (data.json: jatkuvat_naytetty).
+Haut, joissa on jatkuva haku (ei deadlinea), eivät kuulu Residenssit-, Professuurit- tai Kilpailut-listoille, koska niillä ei ole deadlinea aikaikkunassa. Top 7 -ajo ottaa joka viikko kaksi kohdetta TINFOn Apurahavahdista (https://www.tinfo.fi/fi/Apurahavahti); ne voivat olla jatkuvia hakuja tai hakuja, joilla on takaraja. Mieluiten joka viikko ainakin yksi, jota ei ole ennen näytetty (data.json: jatkuvat_naytetty).
 
 ## 1. Aikaikkuna kuukausi kerrallaan
 
@@ -55,7 +55,7 @@ Hae vähintään suomeksi, ruotsiksi, saksaksi ja englanniksi. Lisää ranska, e
 
 - Maksulliset residenssit mukaan; maksu kirjataan Raha-kenttään.
 - Pelkkää tilaa tarjoavat residenssit (ei stipendiä) mukaan.
-- Yhdysvaltain professuurit kuuluvat Professuurit-listalle (vain Top 5 jättää ne pois).
+- Yhdysvaltain professuurit kuuluvat Professuurit-listalle (vain Top 7 jättää ne pois).
 - Kuoro-, laulu-, puhallin- ja soolokilpailut mukaan; laulunkirjoituskilpailut pois.
 - Kilpailuissa sijainnilla ei ole merkitystä: kansainväliset kilpailut mukaan maasta riippumatta (myös USA, Aasia ym.). Tee lisäksi kevyt erillishaku (enintään 2–3 hakua per ajo, ei syvempää kaivamista – näitä on vähän) ooppera- ja musiikkiteatteritilauspalkinnoista (esim. "opera composition prize 2027", "opera commission competition", "composer librettist team call"), myös yliopistojen ja oopperatalojen omilta sivuilta – ne eivät yleensä näy kokoojasivuilla. Esimerkki: Pellicciotti Opera Composition Prize (SUNY Potsdam).
 - Rajausehto (asuinpaikka, kansalaisuus, ikä) suljetaan pois vain, jos se selvästi sulkee Miikan ulos. Saksassa asuvaa koskevat rajoitukset (esim. DAAD Artists-in-Berlin, Humboldt) mainitaan.
