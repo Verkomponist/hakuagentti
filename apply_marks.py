@@ -26,11 +26,19 @@ for iss in sorted(issues, key=lambda x: x["number"]):
 for _, _, _, r in sorted(recs):
     t = r.get("aika") or ""
     for i in idx.get(r.get("id"), []):
-        if t and i.get("muutettu", "") > t: continue  # uudempi tieto jo kirjattu
+        if t and "menestyi" not in r and i.get("muutettu", "") > t: continue  # uudempi tieto jo kirjattu
         if "merkinta" in r:
             i["merkinta"] = r["merkinta"]
             if r["merkinta"] in ("Tehty", "Tarpeeton"): i["merkitty"] = r.get("merkitty") or i.get("merkitty") or t[:10]
             else: i.pop("merkitty", None)
+        if "menestyi" in r:
+            if t and i.get("menestyi_aika", "") > t: continue
+            if r["menestyi"]:
+                i["menestyi"] = True; i["menestyi_pvm"] = r.get("menestyi_pvm") or t[:10]
+            else:
+                i.pop("menestyi", None); i.pop("menestyi_pvm", None)
+            if t: i["menestyi_aika"] = t
+            continue
         if "kalenterissa" in r: i["kalenterissa"] = bool(r["kalenterissa"])
         if t: i["muutettu"] = t
 json.dump(d, open("data.json", "w"), ensure_ascii=False, indent=2)

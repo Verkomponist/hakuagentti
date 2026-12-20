@@ -45,3 +45,8 @@ Ensimmäinen maanantaiajo (Residenssit ja apurahat) tekee tämän aina ennen hak
 ## Konferenssit (testivaihe)
 
 `lists.konferenssit`: konferenssit ja julkaisujen call for papers -haut. deadline = abstraktin/artikkelin jättöpäivä, kiireikkuna 14 päivää. Lisäkenttä `pisteet` (0–10): aihe (laulajan ja säveltäjän kommunikaatio, vokaalisävellys, notaatio/graafinen notaatio, tekoäly musiikissa, (kokeellinen) musiikkiteatteri, ooppera), sijainti (Pohjoismaat ja Keski-Eurooppa eniten) ja koko/arvostus. Perustelu tiedot-kentässä ["Pisteet", "7/10 – ..."]. Sivu näyttää alle 5 pisteen kohteet kokoontaitettuina. Miika kuratoi merkinnöillä (Tärkeä = osuma, Tarpeeton = ohilyönti); pisteytystä tarkennetaan niiden perusteella ennen kuin haku lisätään maanantain ajoihin.
+
+## Menestyneet hakemukset ja haku
+- Tehdyiksi merkityissä korteissa on ruutu **Menestyi**. Merkintä kulkee samaa issue-reittiä (`{"id", "menestyi": true/false, "menestyi_pvm", "aika"}`); `apply_marks.py` kirjaa kentät `menestyi`, `menestyi_pvm` ja `menestyi_aika` data.json-tiedostoon.
+- Tilastoissa menestyneet näkyvät kertymäkaavion kultaisena viivana, omana lukunaan ja osuutena tehdyistä.
+- Yläreunan hakukenttä etsii sanoja kaikista listoista (nimi, tiedot, linkki).
