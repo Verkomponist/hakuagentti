@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:herrington-flannery-treble-voice-2027@hakuagentti
+DTSTAMP:20261220T223724Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:DL 20.1. Call for Scores/Proposals: Treble Voice and Piano (Marie
+  Herrington & Patrick Flannery)
+DESCRIPTION:Deadline 20.1.2027\nMaa ja kaupunki: Baltimore MD\, USA (esit
+ ys huhtikuun lopussa 2027)\nKokoonpano: Korkea ääni (treble voice) ja p
+ iano\, enint. n. 7 min\; ei laajaa preparointia eikä live-elektroniikkaa
+  (kiinteä media käy)\nOsallistumismaksu: Ei mainittu\nPalkinto: Ei palk
+ kiota eikä matkatukea\; julkinen esitys ja laadukas äänite ei-kaupalli
+ seen käyttöön\nKelpoisuus: Kaksi luokkaa (vain toiseen): enint. 2 valm
+ ista teosta (PDF + äänite\, myös MIDI) TAI ehdotus uudesta teoksesta (
+ ~250 sanaa + 2 viimeisen 5 vuoden teosta). Harjoitukset Zoomissa. Ilmoitu
+ ssivun valintapäivä 15.2.2026 on ilmeisesti kirjoitusvirhe (pitäisi ol
+ la 2027). Yhteys: patrickflannerycomposer@gmail.com\nhttps://docs.google.
+ com/forms/d/e/1FAIpQLSc4tD_AVWExT3Zqeg1Bpp-WKWroy1m_c8NO1VpDs_eUj2EsKA/vi
+ ewform
+URL:https://docs.google.com/forms/d/e/1FAIpQLSc4tD_AVWExT3Zqeg1Bpp-WKWroy
+ 1m_c8NO1VpDs_eUj2EsKA/viewform
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Call for Scores/Proposals: Treble Voice a
+ nd Piano (Marie Herrington & Patrick Flannery)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

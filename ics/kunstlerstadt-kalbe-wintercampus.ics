@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:kunstlerstadt-kalbe-wintercampus@hakuagentti
-DTSTAMP:20261217T113104Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTAMP:20261220T223724Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:DL 14.12. Künstlerstadt Kalbe Wintercampus
 DESCRIPTION:Deadline 14.12.2026\nMaa ja kaupunki: Kalbe\, Saksa\nTiedot: 
  ilmainen majoitus\nKelpoisuus: Lähde: Musen lista.\nhttps://kuenstlersta

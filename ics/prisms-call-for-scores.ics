@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:prisms-call-for-scores@hakuagentti
-DTSTAMP:20261217T113104Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTAMP:20261220T223724Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:DL 1.1. PRISMS Call for Scores
 DESCRIPTION:Deadline 1.1.2027\nMaa ja kaupunki: Tempe\, USA\nKokoonpano\,
   maksu ja palkinto: jousi-/saksofonikvartetti\, joustava kokoonpano tai f
