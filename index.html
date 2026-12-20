@@ -258,13 +258,13 @@ function bindSync(){const sv=document.getElementById("toksave"),dl=document.getE
    if(C[id]!==undefined&&!!C[id]!==!!it.kalenterissa&&!Q.some(x=>x.id===id&&x.kalenterissa!==undefined))Q.push({id,kalenterissa:!!C[id],aika:CT[id]||LEG})}save();return sync()}).catch(()=>{SYNC.err="Avain ei kelpaa tai siltä puuttuu pääsy repoon.";render()})};
  if(dl)dl.onclick=()=>{TOK="";try{localStorage.removeItem("hk-token")}catch(e){};render()}}
 function stats(){
-const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["top5","Top 5"]];
+const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["konferenssit","Konferenssit"],["top5","Top 5"]];
 const seen=new Set(),all=[];for(const [k,n] of LS)for(const i of (D.lists[k]||[])){if(!seen.has(i.id)){seen.add(i.id);all.push([i,n])}}
 const groups=[["Tärkeä","imp",x=>mark(x)==="Tärkeä"],["Tehty","dn",x=>mark(x)==="Tehty"],["Kalenterissa","cal",x=>!!cal(x)],["Tarpeeton","no",x=>mark(x)==="Tarpeeton"],["Kiireelliset","imp",x=>x.kiire&&!x.mennyt&&!mark(x)],["Uudet","dn",x=>x.uusi],["Epävarmat","no",x=>/ep[äa]varm/i.test(String(tiedot(x)["Kelpoisuus"]||""))],["Menneet (ei merkintää)","no",x=>x.mennyt&&!mark(x)]];
 const box=(title,items)=>{const chips=groups.map(([g,c,f])=>`<div class="chip ${c}"><b>${items.filter(([x])=>f(x)).length}</b><span>${g}</span></div>`).join("");
 const det=groups.slice(0,4).map(([g,c,f])=>{const l=items.filter(([x])=>f(x));return l.length?`<details><summary>${g} (${l.length})</summary><ul>${l.map(([x,n])=>`<li>${x.linkki?`<a href="${esc(x.linkki)}" target="_blank" rel="noopener">${esc(x.nimi)}</a>`:esc(x.nimi)} <span style="color:var(--mute)">· ${esc(n)}${x.deadline?" · "+dstr(pd(x.deadline)):""}</span></li>`).join("")}</ul></details>`:""}).join("");
 return`<section class="sbox"><h2>${title} <span style="font:500 15px Inter;color:var(--mute)">${items.length} kohdetta</span></h2><div class="chips">${chips}</div>${det}</section>`};
-document.getElementById("list").innerHTML=`<div class="stats">${trend(all)}${box("Kaikki listat",all)}${LS.slice(0,3).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}${syncBox()}</div>`;bindSync()}
+document.getElementById("list").innerHTML=`<div class="stats">${trend(all)}${box("Kaikki listat",all)}${LS.slice(0,4).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}${syncBox()}</div>`;bindSync()}
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;open=null;history.replaceState(null,"","#"+cur);render();scrollTo(0,0);sync()});
 const L2=document.getElementById("list");
 L2.addEventListener("click",e=>{

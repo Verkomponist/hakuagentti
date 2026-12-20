@@ -4500,9 +4500,9 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tärkeä",
+        "merkinta": "Tehty",
         "kalenterissa": false,
-        "muutettu": "2026-12-16T22:14:11Z",
+        "muutettu": "2026-12-20T10:04:50.544Z",
         "linkki": "https://events.cornell.edu/event/call-for-papers-music-and-style-in-theage-of-ai-a-symposium-cu-music",
         "pisteet": 8,
         "tiedot": [
@@ -4530,7 +4530,8 @@
             "Kelpoisuus",
             "Abstrakti 250–300 sanaa lomakkeella (forms.gle/3kv53Po6bzzCB5Rx6), 20 min esitelmä; kaikki uran vaiheet. Alkuperäinen DL 20.12.2026 klo 23.59 EST. Päätökset tammikuun lopussa."
           ]
-        ]
+        ],
+        "merkitty": "2026-12-20"
       },
       {
         "id": "orpheus-playing-with-2027",
@@ -4539,7 +4540,7 @@
         "kiire": true,
         "mennyt": false,
         "uusi": true,
-        "merkinta": "Tärkeä",
+        "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://orpheusinstituut.be/en/news/the-transformative-nature-of-playing-with",
         "pisteet": 7,
@@ -4569,8 +4570,8 @@
             "Abstrakti enint. 300 sanaa + bio 150 sanaa Airtable-lomakkeella. Formaatit: esitelmä 20 min, lecture-performance 30 min, taiteellinen demonstraatio, work in progress. Säveltäjät mainittu kohderyhmänä. Päätökset 4.1.2027."
           ]
         ],
-        "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T22:22:50Z"
+        "merkitty": "2026-12-20",
+        "muutettu": "2026-12-20T11:27:53.456Z"
       },
       {
         "id": "am-journal-liminal-vocality",
