@@ -133,6 +133,7 @@ nav button.tk-top5[aria-pressed=true] .n,nav button.tk-residenssit[aria-pressed=
  .card.open{padding:22px 18px}.card.open .ti{font-size:24px}
  dl{grid-template-columns:1fr;gap:0}dt{margin-top:10px}
 }
+.sfbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.sfb{font:600 14px Inter,sans-serif;border:1.5px solid #e6d6c2;background:#fff;color:#6b5a48;border-radius:999px;padding:7px 14px;cursor:pointer}.sfb.on{background:#2b2118;border-color:#2b2118;color:#fff}
 </style>
 </head>
 <body>
@@ -259,15 +260,19 @@ function bindSync(){const sv=document.getElementById("toksave"),dl=document.getE
  if(dl)dl.onclick=()=>{TOK="";try{localStorage.removeItem("hk-token")}catch(e){};render()}}
 function stats(){
 const LS=[["residenssit","Residenssit ja apurahat"],["professuurit","Professuurit"],["kilpailut","Kilpailut"],["konferenssit","Konferenssit"],["top5","Top 5"]];
-const seen=new Set(),all=[];for(const [k,n] of LS)for(const i of (D.lists[k]||[])){if(!seen.has(i.id)){seen.add(i.id);all.push([i,n])}}
+const seen=new Set(),all0=[];for(const [k,n] of LS)for(const i of (D.lists[k]||[])){if(!seen.has(i.id)){seen.add(i.id);all0.push([i,n,k])}}
+let SF="";try{SF=localStorage.getItem("hk-sf")||""}catch(e){}if(!LS.some(([k])=>k===SF))SF="";
+const all=SF?all0.filter(x=>x[2]===SF):all0;const SFN=SF?LS.find(([k])=>k===SF)[1]:"Kaikki listat";
+const sfb=`<div class="sfbar">${[["","Kaikki"],...LS.slice(0,4)].map(([k,n])=>`<button class="sfb${k===SF?" on":""}" data-sf="${k}">${n==="Residenssit ja apurahat"?"Residenssit ja apurahat":n}</button>`).join("")}</div>`;
 const groups=[["Tärkeä","imp",x=>mark(x)==="Tärkeä"],["Tehty","dn",x=>mark(x)==="Tehty"],["Kalenterissa","cal",x=>!!cal(x)],["Tarpeeton","no",x=>mark(x)==="Tarpeeton"],["Kiireelliset","imp",x=>x.kiire&&!x.mennyt&&!mark(x)],["Uudet","dn",x=>x.uusi],["Epävarmat","no",x=>/ep[äa]varm/i.test(String(tiedot(x)["Kelpoisuus"]||""))],["Menneet (ei merkintää)","no",x=>x.mennyt&&!mark(x)]];
 const box=(title,items)=>{const chips=groups.map(([g,c,f])=>`<div class="chip ${c}"><b>${items.filter(([x])=>f(x)).length}</b><span>${g}</span></div>`).join("");
 const det=groups.slice(0,4).map(([g,c,f])=>{const l=items.filter(([x])=>f(x));return l.length?`<details><summary>${g} (${l.length})</summary><ul>${l.map(([x,n])=>`<li>${x.linkki?`<a href="${esc(x.linkki)}" target="_blank" rel="noopener">${esc(x.nimi)}</a>`:esc(x.nimi)} <span style="color:var(--mute)">· ${esc(n)}${x.deadline?" · "+dstr(pd(x.deadline)):""}</span></li>`).join("")}</ul></details>`:""}).join("");
 return`<section class="sbox"><h2>${title} <span style="font:500 15px Inter;color:var(--mute)">${items.length} kohdetta</span></h2><div class="chips">${chips}</div>${det}</section>`};
-document.getElementById("list").innerHTML=`<div class="stats">${trend(all)}${box("Kaikki listat",all)}${LS.slice(0,4).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}${syncBox()}</div>`;bindSync()}
+document.getElementById("list").innerHTML=`<div class="stats">${sfb}${trend(all)}${box(SFN,all)}${SF?"":LS.slice(0,4).map(([k,n])=>box(n,(D.lists[k]||[]).map(i=>[i,n]))).join("")}${syncBox()}</div>`;bindSync()}
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;open=null;history.replaceState(null,"","#"+cur);render();scrollTo(0,0);sync()});
 const L2=document.getElementById("list");
 L2.addEventListener("click",e=>{
+ const sb=e.target.closest("button[data-sf]");if(sb){try{localStorage.setItem("hk-sf",sb.dataset.sf)}catch(x){}render();return}
  const c=e.target.closest("a[data-cal]");if(c){const id=c.dataset.cal,t=new Date().toISOString();C[id]=true;CT[id]=t;Q.push({id,kalenterissa:true,aika:t});save();queueFlush();setTimeout(render,300);return}
  if(e.target.closest("a"))return;
  const b=e.target.closest("button[data-id]");if(b){const id=b.dataset.id,it=byId(id),t=new Date().toISOString();const nv=(it?mark(it):"")===b.dataset.m?"":b.dataset.m;M[id]=nv;LT[id]=t;
