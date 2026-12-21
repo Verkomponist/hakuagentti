@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:air-insilo@hakuagentti
-DTSTAMP:20261221T110631Z
+DTSTAMP:20261221T110814Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:DL 30.12. AIR InSILo
-DESCRIPTION:Deadline 30.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Hol
- labrunn\, Itävalta\nRaha: Palkkio 2 450 € + materiaalit 400 € + matk
- at 400 € + kuljetus 175 €\nKelpoisuus: Kaikki taidemuodot\; vaihe 1: 
- kolmen lauseen motivaatiokirje ja portfolio. Klo 23.00 CET.\nhttps://in-s
- ilo.com/open_call_2027_stage_1
+DESCRIPTION:Deadline 30.12.2026 klo 23.00 (Berliinin aikaa)\nTyyppi: resi
+ denssi\nMaa ja kaupunki: Hollabrunn\, Itävalta\nRaha: Palkkio 2 450 € 
+ + materiaalit 400 € + matkat 400 € + kuljetus 175 €\nKelpoisuus: Ka
+ ikki taidemuodot\, ei ikärajaa\; vaihe 1: kolmen lauseen motivaatiokirje
+  ja portfolio. Vaihe 1 päättyy 30.12.2026 klo 23.00\, vaihe 2 31.1.2027
+  klo 23.00 (7 € maksu).\nhttps://in-silo.com/open_call_2027_stage_1
 URL:https://in-silo.com/open_call_2027_stage_1
 TRANSP:TRANSPARENT
 BEGIN:VALARM

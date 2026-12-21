@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a4-residency-chengdu-2028@hakuagentti
+DTSTAMP:20261221T110814Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:DL 31.12. A4 Residency Art Center\, kansainvälinen residenssi 20
+ 28
+DESCRIPTION:Deadline 31.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Che
+ ngdu\, Kiina\nRaha: Maksetaan: 10 000 RMB tuotantoon\, majoitus\, työtil
+ a ja matkat budjetin rajoissa. Myös omakustanteinen Light Version.\nKelp
+ oisuus: Musiikki ja ääni mainittu\; noin 8 viikkoa vuonna 2028. Hakemus
+  englanniksi ja kiinaksi. Epävarma: kellonaikaa ei ilmoiteta (Kiinan aik
+ a on 7 h Berliiniä edellä)\, ja haku on voitu julkaista yli 4 kk sitten
+ .\nhttps://www.a4artmuseum.com/en/a4-residencyartcenter/residing/latest-r
+ ecruitment/
+URL:https://www.a4artmuseum.com/en/a4-residencyartcenter/residing/latest-
+ recruitment/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: A4 Residency Art Center\, kansainvälinen
+  residenssi 2028
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

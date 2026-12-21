@@ -5,15 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:casa-cine@hakuagentti
-DTSTAMP:20261221T110631Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:DL 15.2. CASA CINE
-DESCRIPTION:Deadline 15.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: La N
- apoule\, Ranska\nRaha: hakumaksu\nKelpoisuus: Epävarma: säveltäjäresi
- denssin haku avautuu 15.1.2027\; päättymispäivää ei vahvistettu (202
- 6: 15.1.–15.2.). Elokuvasäveltäjille.\nhttps://www.lnaf.org/residenci
- es/application-process/
+DTSTAMP:20261221T110814Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:DL 9.2. CASA CINE
+DESCRIPTION:Deadline 9.2.2027 klo 00.59 (Berliinin aikaa)\nTyyppi: reside
+ nssi\nMaa ja kaupunki: La Napoule\, Ranska\nRaha: hakumaksua tai stipendi
+ ä ei mainita hakusivulla\; summat tarkistettava\nKelpoisuus: Elokuvasäv
+ eltäjille\; yli 18-vuotiaat\, kaikki kansalaisuudet. Haku auki 8.1.–8.
+ 2.2027 klo 23.59 GMT (Berliinissä 9.2. klo 0.59). Vain 100 ensimmäistä
+  kelpoista hakemusta käsitellään\, joten hae heti avauduttua.\nhttps:/
+ /www.lnaf.org/residencies/application-process/
 URL:https://www.lnaf.org/residencies/application-process/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

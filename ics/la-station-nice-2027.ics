@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:la-station-nice-2027@hakuagentti
+DTSTAMP:20261221T110814Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:DL 17.1. La Station\, väliaikaiset residenssit 2027
+DESCRIPTION:Deadline 17.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Nizz
+ a\, Ranska\nRaha: Maksetaan 5 000 € (kattaa päivärahan\, tuotannon\, 
+ matkat ja esittelyn) sekä työtila ja majoitus\nKelpoisuus: Euroopassa a
+ suvat ammattitaiteilijat\, visuaaliset ja/tai äänitaiteet. Jaksot 1.4.
+ –30.6. tai 1.10.–31.12.2027. Haku sähköpostilla.\nhttps://www.lasta
+ tion.org/appel-a-candidatures/
+URL:https://www.lastation.org/appel-a-candidatures/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: La Station\, väliaikaiset residenssit 20
+ 27
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

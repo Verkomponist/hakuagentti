@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bezirkskulturfonds-mitte-2027@hakuagentti
+DTSTAMP:20261221T110814Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:DL 25.1. Bezirkskulturfonds Mitte 2027 (Berliini)
+DESCRIPTION:Deadline 25.1.2027 klo 18.00 (Berliinin aikaa)\nTyyppi: apura
+ ha\nRahoittaja: Bezirksamt Mitte von Berlin\nRaha: Projektituki enintää
+ n 10 000 €\nKelpoisuus: Kaikki alat\, myös musiikki. Hanke esitettäv
+ ä Berliinin Mitten alueella\, alku aikaisintaan huhtikuussa 2027. Epäva
+ rma: hakijan asuinpaikkaehto tarkistettava hakuilmoituksesta.\nhttps://ww
+ w.berlin.de/kunst-und-kultur-mitte/foerderung/bezirkskulturfonds/
+URL:https://www.berlin.de/kunst-und-kultur-mitte/foerderung/bezirkskultur
+ fonds/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Bezirkskulturfonds Mitte 2027 (Berliini)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

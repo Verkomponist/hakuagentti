@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:niedersachsen-landesstipendium-komposition-2027@hakuagentti
+DTSTAMP:20261221T110814Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:DL 15.2. Niedersachsen\, Landesstipendium Komposition 2027
+DESCRIPTION:Deadline 15.2.2027\nTyyppi: apuraha\nRahoittaja: Niedersachse
+ nin tiede- ja kulttuuriministeriö (MWK)\nRaha: Maksetaan 3 000–12 000 
+ €\nKelpoisuus: Epävarma: suunnattu nuorille säveltäjille (Nachwuchs)
+ \; ikärajaa tai asuinpaikkaehtoa ei mainita sivulla\, tarkista hakuilmoi
+ tuksesta.\nhttps://www.mwk.niedersachsen.de/musik-stipendien/stipendien-f
+ ur-den-musikalischen-nachwuchs-19024.html
+URL:https://www.mwk.niedersachsen.de/musik-stipendien/stipendien-fur-den-
+ musikalischen-nachwuchs-19024.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Niedersachsen\, Landesstipendium Komposit
+ ion 2027
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

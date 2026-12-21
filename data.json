@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T12:06",
+  "paivitetty": "2026-12-21T12:08",
   "lists": {
     "top5": [
       {
@@ -737,35 +737,6 @@
         ]
       },
       {
-        "id": "air-insilo",
-        "nimi": "AIR InSILo",
-        "deadline": "2026-12-30",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": false,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://in-silo.com/open_call_2027_stage_1",
-        "tiedot": [
-          [
-            "Tyyppi",
-            "residenssi"
-          ],
-          [
-            "Maa ja kaupunki",
-            "Hollabrunn, Itävalta"
-          ],
-          [
-            "Raha",
-            "Palkkio 2 450 € + materiaalit 400 € + matkat 400 € + kuljetus 175 €"
-          ],
-          [
-            "Kelpoisuus",
-            "Kaikki taidemuodot; vaihe 1: kolmen lauseen motivaatiokirje ja portfolio. Klo 23.00 CET."
-          ]
-        ]
-      },
-      {
         "id": "rebuilt-for-flight",
         "nimi": "ΚΟΙΝΩΝΩ Rebuilt for Flight",
         "deadline": "2026-12-30",
@@ -791,6 +762,35 @@
           [
             "Kelpoisuus",
             "Epävarma: päivämäärää (Musen 30.12.) ei vahvistettu. Avoin kaikista maista; 20 päivää lokakuussa 2027 Tinoksella."
+          ]
+        ]
+      },
+      {
+        "id": "air-insilo",
+        "nimi": "AIR InSILo",
+        "deadline": "2026-12-30T23:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://in-silo.com/open_call_2027_stage_1",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Hollabrunn, Itävalta"
+          ],
+          [
+            "Raha",
+            "Palkkio 2 450 € + materiaalit 400 € + matkat 400 € + kuljetus 175 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki taidemuodot, ei ikärajaa; vaihe 1: kolmen lauseen motivaatiokirje ja portfolio. Vaihe 1 päättyy 30.12.2026 klo 23.00, vaihe 2 31.1.2027 klo 23.00 (7 € maksu)."
           ]
         ]
       },
@@ -916,7 +916,7 @@
         "deadline": "2026-12-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://kukav.de/ausschreibung-fuer-das-musikstipendium/",
@@ -936,6 +936,35 @@
           [
             "Kelpoisuus",
             "Säveltäjät, muusikot ja duot; ei ikä- eikä kansalaisuusrajaa. Hakijoita toivotaan Saksasta ja saksankieliseltä alueelta. Ei samanaikaista muuta stipendiä."
+          ]
+        ]
+      },
+      {
+        "id": "a4-residency-chengdu-2028",
+        "nimi": "A4 Residency Art Center, kansainvälinen residenssi 2028",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.a4artmuseum.com/en/a4-residencyartcenter/residing/latest-recruitment/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Chengdu, Kiina"
+          ],
+          [
+            "Raha",
+            "Maksetaan: 10 000 RMB tuotantoon, majoitus, työtila ja matkat budjetin rajoissa. Myös omakustanteinen Light Version."
+          ],
+          [
+            "Kelpoisuus",
+            "Musiikki ja ääni mainittu; noin 8 viikkoa vuonna 2028. Hakemus englanniksi ja kiinaksi. Epävarma: kellonaikaa ei ilmoiteta (Kiinan aika on 7 h Berliiniä edellä), ja haku on voitu julkaista yli 4 kk sitten."
           ]
         ]
       },
@@ -1179,7 +1208,7 @@
         "deadline": "2027-01-10",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.muenchener-biennale.de/de/open-call/ausschreibung",
@@ -1585,7 +1614,7 @@
         "deadline": "2027-01-15T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.academiedesbeauxarts.fr/appel-candidatures-residence-en-composition-musicale-la-villa-dufraine-0",
@@ -1696,6 +1725,35 @@
         ]
       },
       {
+        "id": "la-station-nice-2027",
+        "nimi": "La Station, väliaikaiset residenssit 2027",
+        "deadline": "2027-01-17",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.lastation.org/appel-a-candidatures/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Nizza, Ranska"
+          ],
+          [
+            "Raha",
+            "Maksetaan 5 000 € (kattaa päivärahan, tuotannon, matkat ja esittelyn) sekä työtila ja majoitus"
+          ],
+          [
+            "Kelpoisuus",
+            "Euroopassa asuvat ammattitaiteilijat, visuaaliset ja/tai äänitaiteet. Jaksot 1.4.–30.6. tai 1.10.–31.12.2027. Haku sähköpostilla."
+          ]
+        ]
+      },
+      {
         "id": "cite-internationale-des-arts-212",
         "nimi": "Cité internationale des arts 2–12",
         "deadline": "2027-01-18",
@@ -1789,7 +1847,7 @@
         "deadline": "2027-01-20T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.kunsthall.no/en/news/2026/open-call-live-studio-residencies-2027/",
@@ -1847,7 +1905,7 @@
         "deadline": "2027-01-22T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.fontevraud.fr/residence/appel-a-projet-murmures/",
@@ -1896,6 +1954,35 @@
           [
             "Kelpoisuus",
             "Tarkistettu: DL 24.1.2027. Residenssi 17.–22.4.2027 Helford Riverillä."
+          ]
+        ]
+      },
+      {
+        "id": "bezirkskulturfonds-mitte-2027",
+        "nimi": "Bezirkskulturfonds Mitte 2027 (Berliini)",
+        "deadline": "2027-01-25T18:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.berlin.de/kunst-und-kultur-mitte/foerderung/bezirkskulturfonds/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Bezirksamt Mitte von Berlin"
+          ],
+          [
+            "Raha",
+            "Projektituki enintään 10 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki alat, myös musiikki. Hanke esitettävä Berliinin Mitten alueella, alku aikaisintaan huhtikuussa 2027. Epävarma: hakijan asuinpaikkaehto tarkistettava hakuilmoituksesta."
           ]
         ]
       },
@@ -1963,7 +2050,7 @@
         "deadline": "2027-01-29T18:00",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.musikfonds.de/foerderprogramme",
@@ -1992,7 +2079,7 @@
         "deadline": "2027-01-30",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://casacolicoliving.com/coexistence",
@@ -2195,7 +2282,7 @@
         "deadline": "2027-01-31T23:00",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://mes.fi/hae-tukea",
@@ -2311,7 +2398,7 @@
         "deadline": "2027-02-01T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.invisiblecartographies.eu/apply/belgrade-2027",
@@ -2480,12 +2567,41 @@
         ]
       },
       {
+        "id": "casa-cine",
+        "nimi": "CASA CINE",
+        "deadline": "2027-02-09T00:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.lnaf.org/residencies/application-process/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "La Napoule, Ranska"
+          ],
+          [
+            "Raha",
+            "hakumaksua tai stipendiä ei mainita hakusivulla; summat tarkistettava"
+          ],
+          [
+            "Kelpoisuus",
+            "Elokuvasäveltäjille; yli 18-vuotiaat, kaikki kansalaisuudet. Haku auki 8.1.–8.2.2027 klo 23.59 GMT (Berliinissä 9.2. klo 0.59). Vain 100 ensimmäistä kelpoista hakemusta käsitellään, joten hae heti avauduttua."
+          ]
+        ]
+      },
+      {
         "id": "macdowell-fall-2027-winter-2028",
         "nimi": "MacDowell Fellowship, syksy 2027 – talvi 2028",
         "deadline": "2027-02-10",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.macdowell.org/apply/apply-for-fellowship",
@@ -2514,7 +2630,7 @@
         "deadline": "2027-02-10",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.watermillcenter.org/residencies/",
@@ -2543,7 +2659,7 @@
         "deadline": "2027-02-14",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://rahastosuomiruotsi.org/apurahat/apurahat-suomi/",
@@ -2567,41 +2683,12 @@
         ]
       },
       {
-        "id": "casa-cine",
-        "nimi": "CASA CINE",
-        "deadline": "2027-02-15",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": false,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://www.lnaf.org/residencies/application-process/",
-        "tiedot": [
-          [
-            "Tyyppi",
-            "residenssi"
-          ],
-          [
-            "Maa ja kaupunki",
-            "La Napoule, Ranska"
-          ],
-          [
-            "Raha",
-            "hakumaksu"
-          ],
-          [
-            "Kelpoisuus",
-            "Epävarma: säveltäjäresidenssin haku avautuu 15.1.2027; päättymispäivää ei vahvistettu (2026: 15.1.–15.2.). Elokuvasäveltäjille."
-          ]
-        ]
-      },
-      {
         "id": "kone-metsan-puolella-2027-1",
         "nimi": "Koneen Säätiö, Metsän puolella",
         "deadline": "2027-02-15",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://koneensaatio.fi/metsanpuolella/metsan-puolella/",
@@ -2621,6 +2708,35 @@
           [
             "Kelpoisuus",
             "Metsäaiheiset taide- ja tiedehankkeet, mieluiten monialaiset. Hakuaika 1.–15.2.2027. Epävarma: hakijan kelpoisuusehdot ja kellonaika tarkistettava hakuohjeesta."
+          ]
+        ]
+      },
+      {
+        "id": "niedersachsen-landesstipendium-komposition-2027",
+        "nimi": "Niedersachsen, Landesstipendium Komposition 2027",
+        "deadline": "2027-02-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.mwk.niedersachsen.de/musik-stipendien/stipendien-fur-den-musikalischen-nachwuchs-19024.html",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Niedersachsenin tiede- ja kulttuuriministeriö (MWK)"
+          ],
+          [
+            "Raha",
+            "Maksetaan 3 000–12 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: suunnattu nuorille säveltäjille (Nachwuchs); ikärajaa tai asuinpaikkaehtoa ei mainita sivulla, tarkista hakuilmoituksesta."
           ]
         ]
       },
