@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vasteras-klockspel-2027@hakuagentti
+DTSTAMP:20261221T092150Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 4.1. Kompositionstävling för klockspel – Västerås 1527 (
+ Västerås stad)
+DESCRIPTION:Deadline 4.1.2027\nMaa ja kaupunki: Västerås\, Ruotsi\nKoko
+ onpano: Kellopeli (47 kelloa)\, 1–3 ääntä\, enint. 2 min\; teema ”
+ Riksdagen 500 år”\nOsallistumismaksu: Sivulla ei mainita maksua\nPalki
+ nto: Rahapalkintoa ei mainita\; voittajateokset soitetaan juhlaviikolla 1
+ 6.–22.6.2027\nKelpoisuus: Avoin kaikille\, yksi teos per henkilö. Anon
+ yymi PDF sähköpostitse\, nimi ja puhelinnumero vain viestiin. Deadlinen
+  kellonaikaa ei mainita.\nhttps://www.vasteras.se/nyheter/nyheter/2026-11
+ -05-vasteras-utlyser-kompositionstavling-for-nordens-storsta-klockspel.ht
+ ml
+URL:https://www.vasteras.se/nyheter/nyheter/2026-11-05-vasteras-utlyser-k
+ ompositionstavling-for-nordens-storsta-klockspel.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Kompositionstävling för klockspel – V
+ ästerås 1527 (Västerås stad)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

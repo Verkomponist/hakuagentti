@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:grawemeyer-music-2028@hakuagentti
+DTSTAMP:20261221T092150Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:DL 5.2. Grawemeyer Award for Music Composition 2028 (University o
+ f Louisville)
+DESCRIPTION:Deadline 5.2.2027\nMaa ja kaupunki: Louisville KY\, USA\nKoko
+ onpano: Laajamuotoinen teos: kuoro\, orkesteri\, kamari\, elektroninen\, 
+ laulusarja\, ooppera\, musiikkiteatteri\, laaja sooloteos ym.\; kantaesit
+ etty 1.1.2022–31.12.2026\nOsallistumismaksu: 50 $ (Ulyssesin ilmoitukse
+ n mukaan)\nPalkinto: Summaa ei voitu lukea hakusivulta\nKelpoisuus: Säve
+ ltäjä ei voi ehdottaa itseään: ehdottajaksi tarvitaan ammattimainen m
+ usiikkiorganisaatio tai henkilö (Ulyssesin ilmoituksen mukaan). Partituu
+ ri lähetetään paperisena\, joten varaa aikaa postille. Aikavyöhykett
+ ä ei mainita.\nhttps://awards.louisville.edu/grawemeyer-awards/award-cat
+ egories-recipients/grawemeyer-award-music-composition
+URL:https://awards.louisville.edu/grawemeyer-awards/award-categories-reci
+ pients/grawemeyer-award-music-composition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Grawemeyer Award for Music Composition 20
+ 28 (University of Louisville)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

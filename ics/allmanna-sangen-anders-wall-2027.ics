@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:allmanna-sangen-anders-wall-2027@hakuagentti
-DTSTAMP:20261221T092123Z
+DTSTAMP:20261221T092150Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:DL 31.12. Allmänna Sången & Anders Wall Composition Award 2027
 DESCRIPTION:Deadline 31.12.2026\nMaa ja kaupunki: Uppsala\, Ruotsi\nKokoo
  npano: kuoro (Allmänna Sången)\; tarkista säännöistä\nOsallistumism
  aksu: ei mainittu\nPalkinto: 50 000 SEK + kantaesitys ja julkaisu (Gehrma
- ns)\nKelpoisuus: Epävarma: vain naissäveltäjille\; päivämäärä 31.
- 12. ei ilmoitettu selvästi deadlineksi.\nhttps://www.allmannasangen.se/a
- sawca2027
+ ns)\nKelpoisuus: Vain naissäveltäjille\, joten ei sovi Miikalle.\nhttps
+ ://www.allmannasangen.se/asawca2027
 URL:https://www.allmannasangen.se/asawca2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM

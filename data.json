@@ -3489,15 +3489,15 @@
           ],
           [
             "Osallistumismaksu",
-            "ei mainittu (säännöt muntramusikanter.fi)"
+            "ei mainittu ilmoituksissa (säännöt: muntramusikanter.fi/competition.pdf)"
           ],
           [
             "Palkinto",
-            "palkintopotti 30 000 €"
+            "palkintopotti 30 000 €; kantaesitys MM:n juhlakonsertissa Helsingissä syksyllä 2028"
           ],
           [
             "Kelpoisuus",
-            "Kansainvälinen, nimimerkillä. Epävarma: tarkemmat säännöt muntramusikanter.fi."
+            "Avoin säveltäjille kaikkialta maailmasta, nimimerkillä. Epävarma: sääntö-PDF ei auennut tällä ajolla, tarkista maksu ja kellonaika siitä."
           ]
         ],
         "merkinta": "Tärkeä",
@@ -3630,7 +3630,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: vain naissäveltäjille; päivämäärä 31.12. ei ilmoitettu selvästi deadlineksi."
+            "Vain naissäveltäjille, joten ei sovi Miikalle."
           ]
         ],
         "merkinta": "",
@@ -4293,7 +4293,7 @@
         "deadline": "2026-12-31T11:00",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://forumwallis.ch/fw27-callforacousmaticworks.pdf",
@@ -4326,7 +4326,7 @@
         "deadline": "2026-12-31T23:59",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://moradasonica.com/3rd-opencall/",
@@ -4359,7 +4359,7 @@
         "deadline": "2027-01-04T06:59",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://music.northwestern.edu/nunc",
@@ -4392,7 +4392,7 @@
         "deadline": "2027-01-05T13:00",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://static1.squarespace.com/static/67ea4c317efcda77e150ab1d/t/6b0063d8940df20093cb8b8f/1795187672990/Gothic+Opera+-+From+Page+to+Stage+composer+open+call.pdf",
@@ -4425,7 +4425,7 @@
         "deadline": "2027-01-10",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.muenchener-biennale.de/de/open-call/ausschreibung",
@@ -4458,7 +4458,7 @@
         "deadline": "2027-01-15",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.cerddorion.org/composers-competition/",
@@ -4491,7 +4491,7 @@
         "deadline": "2027-01-16T03:00",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.concertbells.com/contest",
@@ -4524,7 +4524,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://nycemf.org/",
@@ -4557,7 +4557,7 @@
         "deadline": "2027-02-10T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://ulysses-platform.eu/opportunity/call-scores-2027-khyma-duo",
@@ -4590,7 +4590,7 @@
         "deadline": "2027-02-15",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://solentmusicfestival.com/lawson-may-award/",
@@ -4623,7 +4623,7 @@
         "deadline": "2027-02-15",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.worldpianoday.be/compositiewedstrijd",
@@ -4647,6 +4647,171 @@
           [
             "Kelpoisuus",
             "Avoin säveltäjille kaikkialta maailmasta; ikärajaa ei mainita sivulla (tarkista sääntö-PDF)."
+          ]
+        ]
+      },
+      {
+        "id": "vasteras-klockspel-2027",
+        "nimi": "Kompositionstävling för klockspel – Västerås 1527 (Västerås stad)",
+        "deadline": "2027-01-04",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.vasteras.se/nyheter/nyheter/2026-11-05-vasteras-utlyser-kompositionstavling-for-nordens-storsta-klockspel.html",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Västerås, Ruotsi"
+          ],
+          [
+            "Kokoonpano",
+            "Kellopeli (47 kelloa), 1–3 ääntä, enint. 2 min; teema ”Riksdagen 500 år”"
+          ],
+          [
+            "Osallistumismaksu",
+            "Sivulla ei mainita maksua"
+          ],
+          [
+            "Palkinto",
+            "Rahapalkintoa ei mainita; voittajateokset soitetaan juhlaviikolla 16.–22.6.2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Avoin kaikille, yksi teos per henkilö. Anonyymi PDF sähköpostitse, nimi ja puhelinnumero vain viestiin. Deadlinen kellonaikaa ei mainita."
+          ]
+        ]
+      },
+      {
+        "id": "rebecca-collins-sound-art-2027",
+        "nimi": "III Rebecca Collins – Sound Art Call (IFT UAM-CSIC / CSIC)",
+        "deadline": "2027-01-15T23:59",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Madrid, Espanja"
+          ],
+          [
+            "Kokoonpano",
+            "Kiinteä stereoteos, enint. 7 min (WAV/AIFF); enint. 3 teosta"
+          ],
+          [
+            "Osallistumismaksu",
+            "Ei maksua"
+          ],
+          [
+            "Palkinto",
+            "Ei palkkiota; esitys työpajan kuuntelutiloissa, osa teoksista myös Cineteca de Matadero Madridissa 18.2."
+          ],
+          [
+            "Kelpoisuus",
+            "Säveltäjille, äänitaiteilijoille ja tutkijoille; ikä- tai kansalaisuusrajaa ei mainita. Myös aiemmin esitetyt teokset käyvät, jos se ilmoitetaan."
+          ]
+        ]
+      },
+      {
+        "id": "isac-popular-media-2027",
+        "nimi": "7th ISAC International Popular & Media Music Composition Competition (Ise-Shima Art Company)",
+        "deadline": "2027-02-01T00:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.iseshimaart.com/de/popular-media-composition-application-2027",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Japani (verkkokilpailu)"
+          ],
+          [
+            "Kokoonpano",
+            "Vapaa: elokuva-, peli-, pop-, jazz- ja instrumentaalimusiikki (DEGEMin ilmoituksen mukaan); ääni- tai videolinkki pakollinen"
+          ],
+          [
+            "Osallistumismaksu",
+            "5 000 JPY/teos (7 000 JPY 18.1. alkaen)"
+          ],
+          [
+            "Palkinto",
+            "Grand Prix yhteensä 100 000 JPY, enint. kahdelle (DEGEMin ilmoituksen mukaan; hakusivulla ei summia)"
+          ],
+          [
+            "Kelpoisuus",
+            "Ei ikä- tai kansallisuusrajoja. Eri kilpailu kuin saman järjestäjän klassinen sarja. Alkuperäinen aika 31.1. klo 23.59 GMT."
+          ]
+        ]
+      },
+      {
+        "id": "grawemeyer-music-2028",
+        "nimi": "Grawemeyer Award for Music Composition 2028 (University of Louisville)",
+        "deadline": "2027-02-05",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://awards.louisville.edu/grawemeyer-awards/award-categories-recipients/grawemeyer-award-music-composition",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Louisville KY, USA"
+          ],
+          [
+            "Kokoonpano",
+            "Laajamuotoinen teos: kuoro, orkesteri, kamari, elektroninen, laulusarja, ooppera, musiikkiteatteri, laaja sooloteos ym.; kantaesitetty 1.1.2022–31.12.2026"
+          ],
+          [
+            "Osallistumismaksu",
+            "50 $ (Ulyssesin ilmoituksen mukaan)"
+          ],
+          [
+            "Palkinto",
+            "Summaa ei voitu lukea hakusivulta"
+          ],
+          [
+            "Kelpoisuus",
+            "Säveltäjä ei voi ehdottaa itseään: ehdottajaksi tarvitaan ammattimainen musiikkiorganisaatio tai henkilö (Ulyssesin ilmoituksen mukaan). Partituuri lähetetään paperisena, joten varaa aikaa postille. Aikavyöhykettä ei mainita."
+          ]
+        ]
+      },
+      {
+        "id": "btmf-2027-seoul",
+        "nimi": "BTMF 2027 – Call for Works (Bangdo)",
+        "deadline": "2027-02-15T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ulysses-platform.eu/opportunity/btmf-2027-call-works",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Soul, Etelä-Korea"
+          ],
+          [
+            "Kokoonpano",
+            "4-kanavainen tape; audiovisuaalinen stereo (enint. 15 min); stereotape (enint. 5 min); ääni-installaatio (kuvataiteilija ja säveltäjä yhdessä)"
+          ],
+          [
+            "Osallistumismaksu",
+            "10 €"
+          ],
+          [
+            "Palkinto",
+            "Ei mainittu; teokset soivat festivaalilla kesäkuussa 2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: kelpoisuusehtoja ei mainita. Järjestäjän oma sivu (bangdo-ydp.com) ei auennut, siksi linkki Ulyssesiin."
           ]
         ]
       }

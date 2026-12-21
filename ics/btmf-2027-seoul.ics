@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:btmf-2027-seoul@hakuagentti
+DTSTAMP:20261221T092150Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:DL 15.2. BTMF 2027 – Call for Works (Bangdo)
+DESCRIPTION:Deadline 15.2.2027 klo 23.59 (Berliinin aikaa)\nMaa ja kaupun
+ ki: Soul\, Etelä-Korea\nKokoonpano: 4-kanavainen tape\; audiovisuaalinen
+  stereo (enint. 15 min)\; stereotape (enint. 5 min)\; ääni-installaatio
+  (kuvataiteilija ja säveltäjä yhdessä)\nOsallistumismaksu: 10 €\nPa
+ lkinto: Ei mainittu\; teokset soivat festivaalilla kesäkuussa 2027\nKelp
+ oisuus: Epävarma: kelpoisuusehtoja ei mainita. Järjestäjän oma sivu (
+ bangdo-ydp.com) ei auennut\, siksi linkki Ulyssesiin.\nhttps://ulysses-pl
+ atform.eu/opportunity/btmf-2027-call-works
+URL:https://ulysses-platform.eu/opportunity/btmf-2027-call-works
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: BTMF 2027 – Call for Works (Bangdo)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

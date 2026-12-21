@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rebecca-collins-sound-art-2027@hakuagentti
+DTSTAMP:20261221T092150Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 15.1. III Rebecca Collins – Sound Art Call (IFT UAM-CSIC / C
+ SIC)
+DESCRIPTION:Deadline 15.1.2027 klo 23.59 (Berliinin aikaa)\nMaa ja kaupun
+ ki: Madrid\, Espanja\nKokoonpano: Kiinteä stereoteos\, enint. 7 min (WAV
+ /AIFF)\; enint. 3 teosta\nOsallistumismaksu: Ei maksua\nPalkinto: Ei palk
+ kiota\; esitys työpajan kuuntelutiloissa\, osa teoksista myös Cineteca 
+ de Matadero Madridissa 18.2.\nKelpoisuus: Säveltäjille\, äänitaiteili
+ joille ja tutkijoille\; ikä- tai kansalaisuusrajaa ei mainita. Myös aie
+ mmin esitetyt teokset käyvät\, jos se ilmoitetaan.\nhttps://projects.if
+ t.uam-csic.es/jas_rebeccacollins/en/sound-art-call/
+URL:https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call
+ /
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: III Rebecca Collins – Sound Art Call (I
+ FT UAM-CSIC / CSIC)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

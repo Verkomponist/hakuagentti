@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isac-popular-media-2027@hakuagentti
+DTSTAMP:20261221T092150Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:DL 1.2. 7th ISAC International Popular & Media Music Composition 
+ Competition (Ise-Shima Art Company)
+DESCRIPTION:Deadline 1.2.2027 klo 00.59 (Berliinin aikaa)\nMaa ja kaupunk
+ i: Japani (verkkokilpailu)\nKokoonpano: Vapaa: elokuva-\, peli-\, pop-\, 
+ jazz- ja instrumentaalimusiikki (DEGEMin ilmoituksen mukaan)\; ääni- ta
+ i videolinkki pakollinen\nOsallistumismaksu: 5 000 JPY/teos (7 000 JPY 18
+ .1. alkaen)\nPalkinto: Grand Prix yhteensä 100 000 JPY\, enint. kahdelle
+  (DEGEMin ilmoituksen mukaan\; hakusivulla ei summia)\nKelpoisuus: Ei ik
+ ä- tai kansallisuusrajoja. Eri kilpailu kuin saman järjestäjän klassi
+ nen sarja. Alkuperäinen aika 31.1. klo 23.59 GMT.\nhttps://www.iseshimaa
+ rt.com/de/popular-media-composition-application-2027
+URL:https://www.iseshimaart.com/de/popular-media-composition-application-
+ 2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: 7th ISAC International Popular & Media Mu
+ sic Composition Competition (Ise-Shima Art Company)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
