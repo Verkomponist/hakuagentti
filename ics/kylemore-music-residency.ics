@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:kylemore-music-residency@hakuagentti
-DTSTAMP:20261220T223724Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
 SUMMARY:DL 15.12. Kylemore Music Residency
 DESCRIPTION:Deadline 15.12.2026\nMaa ja kaupunki: Irlanti\nTiedot: –\nK
  elpoisuus: Lähde: Musen lista.\nhttps://kylemore.nd.edu/programs/residen

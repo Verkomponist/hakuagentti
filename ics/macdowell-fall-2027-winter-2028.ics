@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:macdowell-fall-2027-winter-2028@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:DL 10.2. MacDowell Fellowship\, syksy 2027 – talvi 2028
+DESCRIPTION:Deadline 10.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: Pete
+ rborough\, New Hampshire\, USA\nRaha: ei residenssimaksua\; tarveharkinta
+ inen stipendi ja matkatuki\nKelpoisuus: Kaikki maat\; sävellys mainittu 
+ alana. Haku avautuu 19.1.2027. Määräajan kellonaika tarkistettava haku
+ lomakkeelta (USA:n aika).\nhttps://www.macdowell.org/apply/apply-for-fell
+ owship
+URL:https://www.macdowell.org/apply/apply-for-fellowship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: MacDowell Fellowship\, syksy 2027 – tal
+ vi 2028
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

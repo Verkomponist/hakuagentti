@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:muenchener-biennale-2028-open-call@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 10.1. Münchener Biennale 2028\, open call (musiikkiteatteri)
+DESCRIPTION:Deadline 10.1.2027\nTyyppi: apuraha\nRahoittaja: Münchener B
+ iennale\nRaha: tuotantobudjetti enintään 25 000 € brutto + tekniikka 
+ ja ensemble (KlangLab)\nKelpoisuus: Ammattilaistyöryhmille\, enintään 
+ 5 jäsentä\; kansainvälinen\, ei mainittua ikä- tai asuinpaikkarajaa. 
+ 40–60 min musiikkiteatteriteos teemasta HOCH / UP.\nhttps://www.muenche
+ ner-biennale.de/de/open-call/ausschreibung
+URL:https://www.muenchener-biennale.de/de/open-call/ausschreibung
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Münchener Biennale 2028\, open call (mus
+ iikkiteatteri)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

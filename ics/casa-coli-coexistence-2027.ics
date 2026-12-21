@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:casa-coli-coexistence-2027@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:DL 30.1. COEXISTENCE 2027\, Casa Colì
+DESCRIPTION:Deadline 30.1.2027\nTyyppi: residenssi\nMaa ja kaupunki: Qual
+ iano (Napoli)\, Italia\nRaha: maksullinen 200–300 €/vk sis. ruoan ja 
+ majoituksen\; enintään 2 ilmaista paikkaa/jakso\, ei stipendiä\nKelpoi
+ suus: Kaikille avoin. Kahden viikon jaksoja 20.2.–30.5.2027\, yksi teem
+ oista ääni ja musiikki. Haku jatkuu määräajan jälkeen\, jos paikkoj
+ a on.\nhttps://casacolicoliving.com/coexistence
+URL:https://casacolicoliving.com/coexistence
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: COEXISTENCE 2027\, Casa Colì
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

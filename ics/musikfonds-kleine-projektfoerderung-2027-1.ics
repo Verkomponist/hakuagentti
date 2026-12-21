@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:musikfonds-kleine-projektfoerderung-2027-1@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:DL 29.1. Musikfonds\, Kleine Projektförderung (1. kierros 2027)
+DESCRIPTION:Deadline 29.1.2027 klo 18.00 (Berliinin aikaa)\nTyyppi: apura
+ ha\nRahoittaja: Musikfonds e.V.\, Saksa\nRaha: enintään 3 000 €\; kok
+ onaiskulut enintään 10 000 €\, omarahoitus vähintään 10 %\nKelpois
+ uus: Vain jos asuinpaikka on Saksassa. Nykymusiikin hanke Saksassa huhti
+ –kesäkuussa 2027: alle 50 000 asukkaan kunta\, rakenneheikko alue tai 
+ julkinen tila. Rahoitus riippuu liittovaltion budjetista.\nhttps://www.mu
+ sikfonds.de/foerderprogramme
+URL:https://www.musikfonds.de/foerderprogramme
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Musikfonds\, Kleine Projektförderung (1.
+  kierros 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

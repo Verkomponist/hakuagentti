@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:villa-dufraine-composition-2027@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:DL 15.1. Villa Dufraine\, sävellysresidenssi 2027 (Académie des
+  beaux-arts)
+DESCRIPTION:Deadline 15.1.2027 klo 23.59 (Berliinin aikaa)\nTyyppi: resid
+ enssi\nMaa ja kaupunki: Chars\, Ranska\nRaha: 1 500 €/kk\, 8 kk (1.4.
+ –30.11.2027) + tuotantotuki enintään 4 000 € + ilmainen asunto\; ma
+ tkoja ei korvata\nKelpoisuus: Epävarma: suunnattu ensisijaisesti uran al
+ ussa oleville säveltäjille. Kaikki kansalaisuudet ja asuinmaat\, ei ik
+ ärajaa\; sävellyksen korkeakoulututkinto ja 2 v ammattitoimintaa. Hakem
+ us ranskaksi tai englanniksi.\nhttps://www.academiedesbeauxarts.fr/appel-
+ candidatures-residence-en-composition-musicale-la-villa-dufraine-0
+URL:https://www.academiedesbeauxarts.fr/appel-candidatures-residence-en-c
+ omposition-musicale-la-villa-dufraine-0
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Villa Dufraine\, sävellysresidenssi 2027
+  (Académie des beaux-arts)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

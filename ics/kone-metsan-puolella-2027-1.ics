@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kone-metsan-puolella-2027-1@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:DL 15.2. Koneen Säätiö\, Metsän puolella
+DESCRIPTION:Deadline 15.2.2027\nTyyppi: apuraha\nRahoittaja: Koneen Sää
+ tiö\nRaha: summat hakuohjeessa\, ei tarkistettu\nKelpoisuus: Metsäaihei
+ set taide- ja tiedehankkeet\, mieluiten monialaiset. Hakuaika 1.–15.2.2
+ 027. Epävarma: hakijan kelpoisuusehdot ja kellonaika tarkistettava hakuo
+ hjeesta.\nhttps://koneensaatio.fi/metsanpuolella/metsan-puolella/
+URL:https://koneensaatio.fi/metsanpuolella/metsan-puolella/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Koneen Säätiö\, Metsän puolella
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

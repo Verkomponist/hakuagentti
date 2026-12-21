@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bergen-kunsthall-live-studio-2027@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:DL 20.1. Bergen Kunsthall\, Live Studio Residencies 2027
+DESCRIPTION:Deadline 20.1.2027 klo 23.59 (Berliinin aikaa)\nTyyppi: resid
+ enssi\nMaa ja kaupunki: Bergen\, Norja\nRaha: palkkio 4 000 € (2 kk) ta
+ i 8 000 € (4 kk\, tilausteos + tuotantobudjetti)\; rajallinen tuki matk
+ oihin ja majoitukseen\nKelpoisuus: Epävarma: vaatii vakituisen osoitteen
+  Pohjoismaissa tai Baltiassa (ei Norjassa) – Suomi kelpaa\, Saksa ei. K
+ olme erillistä hakua: Archives\, Collective Study\, Live commission.\nht
+ tps://www.kunsthall.no/en/news/2026/open-call-live-studio-residencies-202
+ 7/
+URL:https://www.kunsthall.no/en/news/2026/open-call-live-studio-residenci
+ es-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Bergen Kunsthall\, Live Studio Residencie
+ s 2027
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

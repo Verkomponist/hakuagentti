@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:assistant-professor-of-music-composition-james-madison@hakuagentti
-DTSTAMP:20261220T223724Z
+DTSTAMP:20261221T084005Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:DL 3.2. Assistant Professor of Music\, Composition\, James Madiso

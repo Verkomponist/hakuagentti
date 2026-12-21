@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tuttlinger-kulturstipendium-musik-2027@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:DL 31.12. Tuttlinger Kulturstipendium für Musik 2027
+DESCRIPTION:Deadline 31.12.2026\nTyyppi: residenssi\nMaa ja kaupunki: Tut
+ tlingen\, Saksa\nRaha: 1 500 €/kk\, 3 kk (1.5.–31.7.2027) + ilmainen 
+ asunto\nKelpoisuus: Säveltäjät\, muusikot ja duot\; ei ikä- eikä kan
+ salaisuusrajaa. Hakijoita toivotaan Saksasta ja saksankieliseltä alueelt
+ a. Ei samanaikaista muuta stipendiä.\nhttps://kukav.de/ausschreibung-fue
+ r-das-musikstipendium/
+URL:https://kukav.de/ausschreibung-fuer-das-musikstipendium/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Tuttlinger Kulturstipendium für Musik 20
+ 27
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

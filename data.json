@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-16T02:41",
+  "paivitetty": "2026-12-21T09:40",
   "lists": {
     "top5": [
       {
@@ -421,9 +421,9 @@
         "id": "arcus-research-residency",
         "nimi": "ARCUS Research Residency",
         "deadline": "2026-12-16T15:59",
-        "kiire": true,
-        "mennyt": false,
-        "uusi": true,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
         "merkinta": "Tehty",
         "kalenterissa": false,
         "linkki": "https://www.arcus-project.com/en/open-call/",
@@ -452,9 +452,9 @@
         "id": "toulon-la-passerelle",
         "nimi": "Toulon — La Passerelle",
         "deadline": "2026-12-20",
-        "kiire": true,
-        "mennyt": false,
-        "uusi": true,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.xhbt.org/open-calls/toulon-la-passerelle-residency-at-pont-du-las",
@@ -481,9 +481,9 @@
         "id": "villa-karo-early-career-peer-mentoring",
         "nimi": "Villa Karo Early Career Peer Mentoring",
         "deadline": "2026-12-20",
-        "kiire": true,
-        "mennyt": false,
-        "uusi": true,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://apply.villakaro.org/apply/pm-sv",
@@ -511,9 +511,9 @@
         "id": "yaddo",
         "nimi": "Yaddo",
         "deadline": "2026-12-20",
-        "kiire": true,
-        "mennyt": false,
-        "uusi": true,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://yaddo.org/apply/",
@@ -544,7 +544,7 @@
         "deadline": "2026-12-21",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://kulturakademie-tarabya.de/en/blog_posts/fellowships-for-2027-28-and-2028-29/",
@@ -571,9 +571,9 @@
         "id": "bal-sm",
         "nimi": "BAL × SM",
         "deadline": "2026-12-27",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.skanumezs.lv/en/2026/bal-x-sm-winter-spring-residency-open-call/",
@@ -600,9 +600,9 @@
         "id": "station-to-station-rupert",
         "nimi": "Station to Station, Rupert",
         "deadline": "2026-12-28",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://rupert.lt/station-to-station-open-call-2027/",
@@ -629,9 +629,9 @@
         "id": "nart-artistic-research-fellowship",
         "nimi": "NART Artistic Research Fellowship",
         "deadline": "2026-12-28",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
@@ -660,7 +660,7 @@
         "deadline": "2026-12-30",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://in-silo.com/open_call_2027_stage_1",
@@ -689,7 +689,7 @@
         "deadline": "2026-12-30",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
@@ -717,8 +717,8 @@
         "nimi": "airWG",
         "deadline": "2026-12-31",
         "kiire": false,
-        "mennyt": true,
-        "uusi": true,
+        "mennyt": false,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.transartists.org/en/news/open-call-residency-air-wg-amsterdam-0",
@@ -747,7 +747,7 @@
         "deadline": "2026-12-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://kokarkultur.wordpress.com/apply/",
@@ -776,7 +776,7 @@
         "deadline": "2026-12-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://elektronmusikstudion.se/en/our-studios/ems-artist-in-residence-program/",
@@ -800,12 +800,70 @@
         ]
       },
       {
+        "id": "paradise-air-repair",
+        "nimi": "PARADISE AIR RePAIR",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.paradiseair.info/en/opencall/artist-residency/repair-program/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Matsudo, Japani"
+          ],
+          [
+            "Raha",
+            "maksullinen residenssi"
+          ],
+          [
+            "Kelpoisuus",
+            "Tarkistettu: hakuaika 27.6.–31.12.2026 (Musen 10.1. oli väärä)."
+          ]
+        ]
+      },
+      {
+        "id": "tuttlinger-kulturstipendium-musik-2027",
+        "nimi": "Tuttlinger Kulturstipendium für Musik 2027",
+        "deadline": "2026-12-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://kukav.de/ausschreibung-fuer-das-musikstipendium/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Tuttlingen, Saksa"
+          ],
+          [
+            "Raha",
+            "1 500 €/kk, 3 kk (1.5.–31.7.2027) + ilmainen asunto"
+          ],
+          [
+            "Kelpoisuus",
+            "Säveltäjät, muusikot ja duot; ei ikä- eikä kansalaisuusrajaa. Hakijoita toivotaan Saksasta ja saksankieliseltä alueelta. Ei samanaikaista muuta stipendiä."
+          ]
+        ]
+      },
+      {
         "id": "la-baldi",
         "nimi": "La Baldi",
         "deadline": "2027-01-02",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.cultivateprojects.net/labaldi",
@@ -833,8 +891,8 @@
         "nimi": "exploratorium berlin Monday Residency",
         "deadline": "2027-01-03",
         "kiire": false,
-        "mennyt": true,
-        "uusi": true,
+        "mennyt": false,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://exploratorium-berlin.de/en/aktuelles/open-call-monday-residency-at-exploratorium-27/",
@@ -863,8 +921,8 @@
         "nimi": "BEK Studio Residencies",
         "deadline": "2027-01-03",
         "kiire": false,
-        "mennyt": true,
-        "uusi": true,
+        "mennyt": false,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://bek.no/en/open-call-studio-residencies-at-bek-spring-2027/",
@@ -888,41 +946,12 @@
         ]
       },
       {
-        "id": "mudhouse-full-fellowship",
-        "nimi": "Mudhouse Full Fellowship",
-        "deadline": "2027-01-15",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://www.mudhouseresidency.com/apply",
-        "tiedot": [
-          [
-            "Tyyppi",
-            "residenssi"
-          ],
-          [
-            "Maa ja kaupunki",
-            "Kreeta, Kreikka"
-          ],
-          [
-            "Raha",
-            "hakumaksu $10, fellowship ilmainen"
-          ],
-          [
-            "Kelpoisuus",
-            "Epävarma: full fellowship -päivää (Musen 5.1.) ei löytynyt. Varhainen haku päättyy 15.1.2027, hakumaksu $10."
-          ]
-        ]
-      },
-      {
         "id": "arteles-back-to-basics",
         "nimi": "Arteles Back to Basics",
         "deadline": "2027-01-07",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.arteles.fi/back_to_basics_residency.html",
@@ -952,7 +981,7 @@
         "deadline": "2027-01-07",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.initiative-musik.de/pressemitteilungen/2026-2/bundesweite-kuenstlerinnenfoerderung-initiative-musik/",
@@ -981,7 +1010,7 @@
         "deadline": "2027-01-07",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.nawatfes.org/applications.html",
@@ -1010,7 +1039,7 @@
         "deadline": "2027-01-08",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://artcurator.org/en/stereolux-art-and-technology-residency-nantes/",
@@ -1039,7 +1068,7 @@
         "deadline": "2027-01-10",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.cini.it/en/cini_news/call-for-scholarships-d-a-i-r-digital-artist-in-residence/",
@@ -1063,31 +1092,31 @@
         ]
       },
       {
-        "id": "paradise-air-repair",
-        "nimi": "PARADISE AIR RePAIR",
-        "deadline": "2026-12-31",
+        "id": "muenchener-biennale-2028-open-call",
+        "nimi": "Münchener Biennale 2028, open call (musiikkiteatteri)",
+        "deadline": "2027-01-10",
         "kiire": false,
         "mennyt": false,
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://www.paradiseair.info/en/opencall/artist-residency/repair-program/",
+        "linkki": "https://www.muenchener-biennale.de/de/open-call/ausschreibung",
         "tiedot": [
           [
             "Tyyppi",
-            "residenssi"
+            "apuraha"
           ],
           [
-            "Maa ja kaupunki",
-            "Matsudo, Japani"
+            "Rahoittaja",
+            "Münchener Biennale"
           ],
           [
             "Raha",
-            "maksullinen residenssi"
+            "tuotantobudjetti enintään 25 000 € brutto + tekniikka ja ensemble (KlangLab)"
           ],
           [
             "Kelpoisuus",
-            "Tarkistettu: hakuaika 27.6.–31.12.2026 (Musen 10.1. oli väärä)."
+            "Ammattilaistyöryhmille, enintään 5 jäsentä; kansainvälinen, ei mainittua ikä- tai asuinpaikkarajaa. 40–60 min musiikkiteatteriteos teemasta HOCH / UP."
           ]
         ]
       },
@@ -1155,7 +1184,7 @@
         "deadline": "2027-01-11",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://apnees.wordpress.com/2026/12/04/appel-a-candidatures-residences-de-creation-2027/",
@@ -1184,7 +1213,7 @@
         "deadline": "2027-01-11",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://kucku.fi/english/kucku-residence-open-call-2027-2028/",
@@ -1213,7 +1242,7 @@
         "deadline": "2027-01-12",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.andersoncenter.org/residency-program/",
@@ -1242,7 +1271,7 @@
         "deadline": "2027-01-12",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://goodhartartistresidency.org/apply-now/",
@@ -1300,7 +1329,7 @@
         "deadline": "2027-01-13",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://bangonacan.org/summer_festival/info_for_applicants/",
@@ -1329,7 +1358,7 @@
         "deadline": "2027-01-13",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.ssw.org.uk/group-residency-2027/",
@@ -1353,12 +1382,41 @@
         ]
       },
       {
+        "id": "mudhouse-full-fellowship",
+        "nimi": "Mudhouse Full Fellowship",
+        "deadline": "2027-01-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.mudhouseresidency.com/apply",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Kreeta, Kreikka"
+          ],
+          [
+            "Raha",
+            "hakumaksu $10, fellowship ilmainen"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: full fellowship -päivää (Musen 5.1.) ei löytynyt. Varhainen haku päättyy 15.1.2027, hakumaksu $10."
+          ]
+        ]
+      },
+      {
         "id": "hambidge-center",
         "nimi": "Hambidge Center",
         "deadline": "2027-01-15",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.hambidge.org/guidelines-apply",
@@ -1386,8 +1444,8 @@
         "nimi": "Neuwerk Lake Residency",
         "deadline": "2027-01-15",
         "kiire": false,
-        "mennyt": true,
-        "uusi": true,
+        "mennyt": false,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://hfbk-hamburg.de/en/information/funding-opportunities/open-calls/neuwerk-lake-residency-open-call-2",
@@ -1416,7 +1474,7 @@
         "deadline": "2027-01-15",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.vcca.com/",
@@ -1436,6 +1494,35 @@
           [
             "Kelpoisuus",
             "Tarkistettu: DL 15.1.2027. Säveltäjät kelpaavat."
+          ]
+        ]
+      },
+      {
+        "id": "villa-dufraine-composition-2027",
+        "nimi": "Villa Dufraine, sävellysresidenssi 2027 (Académie des beaux-arts)",
+        "deadline": "2027-01-15T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.academiedesbeauxarts.fr/appel-candidatures-residence-en-composition-musicale-la-villa-dufraine-0",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Chars, Ranska"
+          ],
+          [
+            "Raha",
+            "1 500 €/kk, 8 kk (1.4.–30.11.2027) + tuotantotuki enintään 4 000 € + ilmainen asunto; matkoja ei korvata"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: suunnattu ensisijaisesti uran alussa oleville säveltäjille. Kaikki kansalaisuudet ja asuinmaat, ei ikärajaa; sävellyksen korkeakoulututkinto ja 2 v ammattitoimintaa. Hakemus ranskaksi tai englanniksi."
           ]
         ]
       },
@@ -1471,10 +1558,10 @@
       {
         "id": "aiav-fellowship",
         "nimi": "AIAV Fellowship",
-        "deadline": "2027-02-01",
+        "deadline": "2027-01-17",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://aiav.jp/en/11378/",
@@ -1493,7 +1580,7 @@
           ],
           [
             "Kelpoisuus",
-            "Epävarma: 2027-hakua ei ole vielä julkaistu. Edellinen haku päättyi 1.2.; Musen 17.1. ei vahvistettu."
+            "Epävarma: AIR_J-tietokannan mukaan 2027-haun määräaika on 17.1.2027 (aiemmin listalla 1.2.). Järjestäjän sivua ei avattu tällä ajolla; tarkista aiav.jp."
           ]
         ]
       },
@@ -1503,7 +1590,7 @@
         "deadline": "2027-01-17",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://cowhousestudios.com/residencies/open-residency-program-2027",
@@ -1532,7 +1619,7 @@
         "deadline": "2027-01-18",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tärkeä",
         "kalenterissa": false,
         "linkki": "https://www.citeinternationaledesarts.fr/en/programme-de-residence/2-12/",
@@ -1562,7 +1649,7 @@
         "deadline": "2027-01-18",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://wurlitzerfoundation.org/apply",
@@ -1591,7 +1678,7 @@
         "deadline": "2027-01-18",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.tsarino.org/residencies-apply",
@@ -1615,12 +1702,41 @@
         ]
       },
       {
+        "id": "bergen-kunsthall-live-studio-2027",
+        "nimi": "Bergen Kunsthall, Live Studio Residencies 2027",
+        "deadline": "2027-01-20T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.kunsthall.no/en/news/2026/open-call-live-studio-residencies-2027/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Bergen, Norja"
+          ],
+          [
+            "Raha",
+            "palkkio 4 000 € (2 kk) tai 8 000 € (4 kk, tilausteos + tuotantobudjetti); rajallinen tuki matkoihin ja majoitukseen"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vaatii vakituisen osoitteen Pohjoismaissa tai Baltiassa (ei Norjassa) – Suomi kelpaa, Saksa ei. Kolme erillistä hakua: Archives, Collective Study, Live commission."
+          ]
+        ]
+      },
+      {
         "id": "villa-albertine-classical-music",
         "nimi": "Villa Albertine Classical Music",
         "deadline": "2027-01-21",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://villa-albertine.org/va/professionals/appel-a-candidatures-pour-des-residences-en-musique-classique-aux-etats-unis/",
@@ -1644,12 +1760,41 @@
         ]
       },
       {
+        "id": "fontevraud-trempo-murmures-2027",
+        "nimi": "Murmures, äänisävellysresidenssi (Fontevraud × Trempo)",
+        "deadline": "2027-01-22T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.fontevraud.fr/residence/appel-a-projet-murmures/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Fontevraud-l'Abbaye, Ranska"
+          ],
+          [
+            "Raha",
+            "3 000 € + päiväraha 500 € + matkat enintään 500 € + tekninen budjetti 2 000 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Taiteilija, duo tai kollektiivi; sivulla ei kansalaisuus-, ikä- tai asuinpaikkarajaa. Jouluaiheinen ääniteos luostarin pihalle, residenssi maalis–lokakuussa 2027."
+          ]
+        ]
+      },
+      {
         "id": "sound-maps-cornwall-dyski",
         "nimi": "Sound Maps Cornwall, Dyski",
         "deadline": "2027-01-24",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://dyski.co/Sound-Maps-Residency",
@@ -1678,7 +1823,7 @@
         "deadline": "2027-01-29",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://iuresearch.se/visitors/call-artist-in-residence/",
@@ -1707,7 +1852,7 @@
         "deadline": "2027-01-29",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.sailbritain.org/muir-is-tir-residency/",
@@ -1731,12 +1876,70 @@
         ]
       },
       {
+        "id": "musikfonds-kleine-projektfoerderung-2027-1",
+        "nimi": "Musikfonds, Kleine Projektförderung (1. kierros 2027)",
+        "deadline": "2027-01-29T18:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.musikfonds.de/foerderprogramme",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Musikfonds e.V., Saksa"
+          ],
+          [
+            "Raha",
+            "enintään 3 000 €; kokonaiskulut enintään 10 000 €, omarahoitus vähintään 10 %"
+          ],
+          [
+            "Kelpoisuus",
+            "Vain jos asuinpaikka on Saksassa. Nykymusiikin hanke Saksassa huhti–kesäkuussa 2027: alle 50 000 asukkaan kunta, rakenneheikko alue tai julkinen tila. Rahoitus riippuu liittovaltion budjetista."
+          ]
+        ]
+      },
+      {
+        "id": "casa-coli-coexistence-2027",
+        "nimi": "COEXISTENCE 2027, Casa Colì",
+        "deadline": "2027-01-30",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://casacolicoliving.com/coexistence",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Qualiano (Napoli), Italia"
+          ],
+          [
+            "Raha",
+            "maksullinen 200–300 €/vk sis. ruoan ja majoituksen; enintään 2 ilmaista paikkaa/jakso, ei stipendiä"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikille avoin. Kahden viikon jaksoja 20.2.–30.5.2027, yksi teemoista ääni ja musiikki. Haku jatkuu määräajan jälkeen, jos paikkoja on."
+          ]
+        ]
+      },
+      {
         "id": "kordelinin-saatio-suuret-kulttuurihankkeet",
         "nimi": "Kordelinin säätiö, suuret kulttuurihankkeet",
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://kordelin.fi/apurahat/tammikuun-haku/suuret-kulttuurihankkeet/",
@@ -1760,41 +1963,12 @@
         ]
       },
       {
-        "id": "culture-moves-europe",
-        "nimi": "Culture Moves Europe",
-        "deadline": "2027-04-30",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://www.goethe.de/en/kul/foe/cmm.html",
-        "tiedot": [
-          [
-            "Tyyppi",
-            "apuraha"
-          ],
-          [
-            "Rahoittaja",
-            "EU"
-          ],
-          [
-            "Raha",
-            "matka 400/800 € + 85 €/vrk"
-          ],
-          [
-            "Kelpoisuus",
-            "Tarkistettu (composers.fi): jatkuva haku 1.10.2026–30.4.2027."
-          ]
-        ]
-      },
-      {
         "id": "madetoja-saatio",
         "nimi": "Madetoja-säätiö",
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://composers.fi/en/madetoja-foundation/",
@@ -1823,7 +1997,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://air.rixc.org/open-call/",
@@ -1852,7 +2026,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.oralermantrust.com/apply",
@@ -1881,7 +2055,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://composers.fi/en/travel-grants/",
@@ -1910,7 +2084,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://composers.fi/en/composition-concert-grants/",
@@ -1930,6 +2104,35 @@
           [
             "Kelpoisuus",
             "Tarkistettu (composers.fi): hakuaika 2.–31.1.2027."
+          ]
+        ]
+      },
+      {
+        "id": "mes-tyoskentelytuki-2027-1",
+        "nimi": "Musiikin edistämissäätiö (MES), työskentelytuki 1/3",
+        "deadline": "2027-01-31T23:00",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://mes.fi/hae-tukea",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Musiikin edistämissäätiö"
+          ],
+          [
+            "Raha",
+            "2 000 €/kk, 1–3 kk (käyttöaika 1.3.–30.9.2027)"
+          ],
+          [
+            "Kelpoisuus",
+            "Ammattimaiset säveltäjät, sanoittajat, sovittajat ja esittäjät; ei säännöllistä palkkatyötä tukikaudella. Hakuaika 1.–31.1.2027, päättyy klo 24.00 Suomen aikaa. Epävarma: asuinpaikkavaatimusta ei mainittu sivulla."
           ]
         ]
       },
@@ -1968,7 +2171,7 @@
         "deadline": "2027-02-01",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.bluemountaincenter.org/dates-and-guidelines",
@@ -1997,7 +2200,7 @@
         "deadline": "2027-02-01",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.e-flux.com/announcements/6787913/open-call-residency-2028",
@@ -2021,12 +2224,41 @@
         ]
       },
       {
+        "id": "invisible-cartographies-belgrade-2027",
+        "nimi": "Invisible Cartographies, Belgrad 2027",
+        "deadline": "2027-02-01T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.invisiblecartographies.eu/apply/belgrade-2027",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Belgrad (Zemun), Serbia"
+          ],
+          [
+            "Raha",
+            "palkkio 1 200 € / 6 vk + majoitus + matkat enintään 500 € + materiaalit enintään 300 €"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki taiteenalat, ei asuinpaikkarajaa. Aiheena neurodiversiteetti ja tilan aistiminen; neurodivergentit taiteilijat etusijalla. Rikosrekisteriote vaaditaan. Residenssi 15.3.–23.4.2027."
+          ]
+        ]
+      },
+      {
         "id": "nordicbaltic-mobility-liikkuvuustuki",
         "nimi": "Nordic–Baltic Mobility, liikkuvuustuki",
         "deadline": "2027-02-04",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.nkk.org/en/mobility-funding/",
@@ -2055,7 +2287,7 @@
         "deadline": "2027-02-05",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://hewnoaks.org/apply/",
@@ -2084,7 +2316,7 @@
         "deadline": "2027-02-07",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://gfz-potsdam.concludis.de/prj/shw/9e246510e26d4747c94a2ee2f122d2a8_0/11648/Planetary_Transitions_2027_Potsdam_Artist_Residency_f_m_x.htm?b=0&lang=en_GB&jsinclude=1&utm_source=ziprecruiter",
@@ -2108,41 +2340,12 @@
         ]
       },
       {
-        "id": "casa-cine",
-        "nimi": "CASA CINE",
-        "deadline": "2027-02-15",
-        "kiire": false,
-        "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://www.lnaf.org/residencies/application-process/",
-        "tiedot": [
-          [
-            "Tyyppi",
-            "residenssi"
-          ],
-          [
-            "Maa ja kaupunki",
-            "La Napoule, Ranska"
-          ],
-          [
-            "Raha",
-            "hakumaksu"
-          ],
-          [
-            "Kelpoisuus",
-            "Epävarma: säveltäjäresidenssin haku avautuu 15.1.2027; päättymispäivää ei vahvistettu (2026: 15.1.–15.2.). Elokuvasäveltäjille."
-          ]
-        ]
-      },
-      {
         "id": "nordic-culture-point-pitkakestoinen-verkostotuki",
         "nimi": "Nordic Culture Point, pitkäkestoinen verkostotuki",
         "deadline": "2027-02-08",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.nkk.org/en/long-term-network-funding/",
@@ -2171,7 +2374,7 @@
         "deadline": "2027-02-08",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.nkk.org/en/short-term-network-funding/",
@@ -2195,12 +2398,157 @@
         ]
       },
       {
+        "id": "macdowell-fall-2027-winter-2028",
+        "nimi": "MacDowell Fellowship, syksy 2027 – talvi 2028",
+        "deadline": "2027-02-10",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.macdowell.org/apply/apply-for-fellowship",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Peterborough, New Hampshire, USA"
+          ],
+          [
+            "Raha",
+            "ei residenssimaksua; tarveharkintainen stipendi ja matkatuki"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki maat; sävellys mainittu alana. Haku avautuu 19.1.2027. Määräajan kellonaika tarkistettava hakulomakkeelta (USA:n aika)."
+          ]
+        ]
+      },
+      {
+        "id": "watermill-center-residency-2028",
+        "nimi": "Watermill Center, Artist Residency Program 2028",
+        "deadline": "2027-02-10",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.watermillcenter.org/residencies/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "Water Mill, New York, USA"
+          ],
+          [
+            "Raha",
+            "ei residenssimaksua; pieni stipendi (summa kerrotaan valituille), hakumaksu"
+          ],
+          [
+            "Kelpoisuus",
+            "Kansainvälinen, vähintään 21 v; sävellys mainittu alana. Haku avautuu 6.1.2027. Määräajan kellonaika tarkistettava hakulomakkeelta (USA:n aika)."
+          ]
+        ]
+      },
+      {
+        "id": "suomalais-ruotsalainen-kulttuurirahasto-2027-1",
+        "nimi": "Suomalais-ruotsalainen kulttuurirahasto, kevään 1. haku",
+        "deadline": "2027-02-14",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://rahastosuomiruotsi.org/apurahat/apurahat-suomi/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Suomalais-ruotsalainen kulttuurirahasto"
+          ],
+          [
+            "Raha",
+            "hankkeet enintään 5 000 € (yleensä 500–2 000 €); Tukholman oleskelustipendi: matka 150 € + 20 €/pv + hotelli"
+          ],
+          [
+            "Kelpoisuus",
+            "Yksityishenkilöt voivat hakea, musiikki mukana; hankkeen on palveltava Suomen ja Ruotsin yhteistyötä. Haku tehdään asuin- tai työmaan mukaan; muualla asuva ottaa yhteyttä sihteeristöön. Hakuaika 15.1.–14.2.2027."
+          ]
+        ]
+      },
+      {
+        "id": "casa-cine",
+        "nimi": "CASA CINE",
+        "deadline": "2027-02-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.lnaf.org/residencies/application-process/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "residenssi"
+          ],
+          [
+            "Maa ja kaupunki",
+            "La Napoule, Ranska"
+          ],
+          [
+            "Raha",
+            "hakumaksu"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: säveltäjäresidenssin haku avautuu 15.1.2027; päättymispäivää ei vahvistettu (2026: 15.1.–15.2.). Elokuvasäveltäjille."
+          ]
+        ]
+      },
+      {
+        "id": "kone-metsan-puolella-2027-1",
+        "nimi": "Koneen Säätiö, Metsän puolella",
+        "deadline": "2027-02-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://koneensaatio.fi/metsanpuolella/metsan-puolella/",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "Koneen Säätiö"
+          ],
+          [
+            "Raha",
+            "summat hakuohjeessa, ei tarkistettu"
+          ],
+          [
+            "Kelpoisuus",
+            "Metsäaiheiset taide- ja tiedehankkeet, mieluiten monialaiset. Hakuaika 1.–15.2.2027. Epävarma: hakijan kelpoisuusehdot ja kellonaika tarkistettava hakuohjeesta."
+          ]
+        ]
+      },
+      {
         "id": "villa-karo-yleinen-haku",
         "nimi": "Villa Karo — Yleinen haku",
         "deadline": "2027-03-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": true,
         "linkki": "https://apply.villakaro.org/apply/general",
@@ -2220,6 +2568,35 @@
           [
             "Kelpoisuus",
             "Epävarma: yleishaku on portaalissa, mutta 31.3. ei vahvistettu. Residenssi 6–12 viikkoa."
+          ]
+        ]
+      },
+      {
+        "id": "culture-moves-europe",
+        "nimi": "Culture Moves Europe",
+        "deadline": "2027-04-30",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.goethe.de/en/kul/foe/cmm.html",
+        "tiedot": [
+          [
+            "Tyyppi",
+            "apuraha"
+          ],
+          [
+            "Rahoittaja",
+            "EU"
+          ],
+          [
+            "Raha",
+            "matka 400/800 € + 85 €/vrk"
+          ],
+          [
+            "Kelpoisuus",
+            "Tarkistettu (composers.fi): jatkuva haku 1.10.2026–30.4.2027."
           ]
         ]
       }
@@ -4604,7 +4981,8 @@
           ]
         ],
         "merkitty": "2026-12-20",
-        "muutettu": "2026-12-20T11:27:53.456Z"
+        "muutettu": "2026-12-20T11:27:53.456Z",
+        "menestyi_aika": "2026-12-20T11:56:52.734Z"
       },
       {
         "id": "am-journal-liminal-vocality",

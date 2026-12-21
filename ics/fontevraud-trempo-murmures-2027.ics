@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fontevraud-trempo-murmures-2027@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:DL 22.1. Murmures\, äänisävellysresidenssi (Fontevraud × Trem
+ po)
+DESCRIPTION:Deadline 22.1.2027 klo 23.59 (Berliinin aikaa)\nTyyppi: resid
+ enssi\nMaa ja kaupunki: Fontevraud-l'Abbaye\, Ranska\nRaha: 3 000 € + p
+ äiväraha 500 € + matkat enintään 500 € + tekninen budjetti 2 000 
+ €\nKelpoisuus: Taiteilija\, duo tai kollektiivi\; sivulla ei kansalaisu
+ us-\, ikä- tai asuinpaikkarajaa. Jouluaiheinen ääniteos luostarin piha
+ lle\, residenssi maalis–lokakuussa 2027.\nhttps://www.fontevraud.fr/res
+ idence/appel-a-projet-murmures/
+URL:https://www.fontevraud.fr/residence/appel-a-projet-murmures/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Murmures\, äänisävellysresidenssi (Fon
+ tevraud × Trempo)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

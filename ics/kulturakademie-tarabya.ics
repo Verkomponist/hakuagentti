@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:kulturakademie-tarabya@hakuagentti
-DTSTAMP:20261220T223724Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
 SUMMARY:DL 21.12. Kulturakademie Tarabya
 DESCRIPTION:Deadline 21.12.2026\nLista: Residenssit ja apurahat\nMiksi: K
  iire (21.12.)\; Saksassa asuvalle tarkoitettu fellowship Istanbulissa\, k

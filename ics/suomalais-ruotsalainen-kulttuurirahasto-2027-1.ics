@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:suomalais-ruotsalainen-kulttuurirahasto-2027-1@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:DL 14.2. Suomalais-ruotsalainen kulttuurirahasto\, kevään 1. ha
+ ku
+DESCRIPTION:Deadline 14.2.2027\nTyyppi: apuraha\nRahoittaja: Suomalais-ru
+ otsalainen kulttuurirahasto\nRaha: hankkeet enintään 5 000 € (yleens
+ ä 500–2 000 €)\; Tukholman oleskelustipendi: matka 150 € + 20 €/
+ pv + hotelli\nKelpoisuus: Yksityishenkilöt voivat hakea\, musiikki mukan
+ a\; hankkeen on palveltava Suomen ja Ruotsin yhteistyötä. Haku tehdää
+ n asuin- tai työmaan mukaan\; muualla asuva ottaa yhteyttä sihteeristö
+ ön. Hakuaika 15.1.–14.2.2027.\nhttps://rahastosuomiruotsi.org/apurahat
+ /apurahat-suomi/
+URL:https://rahastosuomiruotsi.org/apurahat/apurahat-suomi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Suomalais-ruotsalainen kulttuurirahasto\,
+  kevään 1. haku
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

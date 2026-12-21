@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:assistant-professor-of-composition-towson@hakuagentti
-DTSTAMP:20261220T223724Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
 SUMMARY:DL 15.11. Assistant Professor of Composition\, Towson
 DESCRIPTION:Deadline 15.11.2026\nMaa ja kaupunki: USA\nTiedot: $68 000–
  70 000\nKelpoisuus: Lähde: Musen lista.\nhttps://www.towson.edu/provost/

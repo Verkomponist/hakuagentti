@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:watermill-center-residency-2028@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:DL 10.2. Watermill Center\, Artist Residency Program 2028
+DESCRIPTION:Deadline 10.2.2027\nTyyppi: residenssi\nMaa ja kaupunki: Wate
+ r Mill\, New York\, USA\nRaha: ei residenssimaksua\; pieni stipendi (summ
+ a kerrotaan valituille)\, hakumaksu\nKelpoisuus: Kansainvälinen\, vähin
+ tään 21 v\; sävellys mainittu alana. Haku avautuu 6.1.2027. Määräaj
+ an kellonaika tarkistettava hakulomakkeelta (USA:n aika).\nhttps://www.wa
+ termillcenter.org/residencies/
+URL:https://www.watermillcenter.org/residencies/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Watermill Center\, Artist Residency Progr
+ am 2028
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

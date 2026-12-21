@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:invisible-cartographies-belgrade-2027@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:DL 1.2. Invisible Cartographies\, Belgrad 2027
+DESCRIPTION:Deadline 1.2.2027 klo 23.59 (Berliinin aikaa)\nTyyppi: reside
+ nssi\nMaa ja kaupunki: Belgrad (Zemun)\, Serbia\nRaha: palkkio 1 200 € 
+ / 6 vk + majoitus + matkat enintään 500 € + materiaalit enintään 30
+ 0 €\nKelpoisuus: Kaikki taiteenalat\, ei asuinpaikkarajaa. Aiheena neur
+ odiversiteetti ja tilan aistiminen\; neurodivergentit taiteilijat etusija
+ lla. Rikosrekisteriote vaaditaan. Residenssi 15.3.–23.4.2027.\nhttps://
+ www.invisiblecartographies.eu/apply/belgrade-2027
+URL:https://www.invisiblecartographies.eu/apply/belgrade-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Invisible Cartographies\, Belgrad 2027
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

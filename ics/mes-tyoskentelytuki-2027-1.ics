@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mes-tyoskentelytuki-2027-1@hakuagentti
+DTSTAMP:20261221T084005Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:DL 31.1. Musiikin edistämissäätiö (MES)\, työskentelytuki 1/
+ 3
+DESCRIPTION:Deadline 31.1.2027 klo 23.00 (Berliinin aikaa)\nTyyppi: apura
+ ha\nRahoittaja: Musiikin edistämissäätiö\nRaha: 2 000 €/kk\, 1–3 
+ kk (käyttöaika 1.3.–30.9.2027)\nKelpoisuus: Ammattimaiset säveltäj
+ ät\, sanoittajat\, sovittajat ja esittäjät\; ei säännöllistä palkk
+ atyötä tukikaudella. Hakuaika 1.–31.1.2027\, päättyy klo 24.00 Suom
+ en aikaa. Epävarma: asuinpaikkavaatimusta ei mainittu sivulla.\nhttps://
+ mes.fi/hae-tukea
+URL:https://mes.fi/hae-tukea
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Musiikin edistämissäätiö (MES)\, työ
+ skentelytuki 1/3
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
