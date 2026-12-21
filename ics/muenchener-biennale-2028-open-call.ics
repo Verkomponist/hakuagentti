@@ -5,22 +5,26 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:muenchener-biennale-2028-open-call@hakuagentti
-DTSTAMP:20261221T092150Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:DL 10.1. Münchener Biennale 2028\, open call (musiikkiteatteri)
-DESCRIPTION:Deadline 10.1.2027\nTyyppi: apuraha\nRahoittaja: Münchener B
- iennale\nRaha: tuotantobudjetti enintään 25 000 € brutto + tekniikka 
- ja ensemble (KlangLab)\nKelpoisuus: Ammattilaistyöryhmille\, enintään 
- 5 jäsentä\; kansainvälinen\, ei mainittua ikä- tai asuinpaikkarajaa. 
- 40–60 min musiikkiteatteriteos teemasta HOCH / UP.\nhttps://www.muenche
- ner-biennale.de/de/open-call/ausschreibung
+DTSTAMP:20261221T110631Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 10.1. Münchener Biennale 2028 – Open Call (HOCH / UP)
+DESCRIPTION:Deadline 10.1.2027\nLista: Kilpailut\nMiksi: Uusi musiikkitea
+ tteriteos Münchener Biennaleen\, budjetti enint. 25 000 €\; hakijana t
+ yöryhmä.\nMaa ja kaupunki: München\, Saksa\nKokoonpano: Uusi musiikkit
+ eatteriteos\, 40–60 min\; KlangLab Ensemble\, enint. 7 esiintyjää. Te
+ emana vertikaalinen liike\nOsallistumismaksu: Ei mainittu\nPalkinto: Voit
+ tajaprojektille budjetti enint. 25 000 € brutto (tuotanto\, kantaesitys
+  ja jatkoesitykset)\; erillistä palkkiota ei mainita\nKelpoisuus: Hakija
+ na ammattilaistiimi\, enint. 5 henkeä (sävellys\, teksti\, ohjaus\, lav
+ astus jne.)\; yksinhakua ei mainita. Ikärajaa ei mainita. Haku sähköpo
+ stitse.\nhttps://www.muenchener-biennale.de/de/open-call/ausschreibung
 URL:https://www.muenchener-biennale.de/de/open-call/ausschreibung
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Deadline lähestyy: Münchener Biennale 2028\, open call (mus
- iikkiteatteri)
+DESCRIPTION:Deadline lähestyy: Münchener Biennale 2028 – Open Call (H
+ OCH / UP)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT

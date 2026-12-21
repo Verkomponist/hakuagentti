@@ -5,17 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sallskapet-mm-150-vuotta@hakuagentti
-DTSTAMP:20261221T092150Z
+DTSTAMP:20261221T110631Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:DL 31.12. Sällskapet MM 150 vuotta
-DESCRIPTION:Deadline 31.12.2026\nLista: Kilpailut\nMiksi: Kiire (31.12.)\
- ; 30 000 € palkintopotti\, kotimainen kuorokilpailu\, jo kalenterissa.\
- nMaa ja kaupunki: Helsinki\, Suomi\nKokoonpano: mieskuoro TTBB a cappella
- \, 2–6 min\, teema "Ansvar"\nOsallistumismaksu: ei mainittu (säännöt
-  muntramusikanter.fi)\nPalkinto: palkintopotti 30 000 €\nKelpoisuus: Ka
- nsainvälinen\, nimimerkillä. Epävarma: tarkemmat säännöt muntramusi
- kanter.fi.\nhttps://composers.fi/tapahtuma/19048/
+DESCRIPTION:Deadline 31.12.2026\nLista: Kilpailut\nMiksi: Merkitty tärke
+ äksi ja kiireellinen (31.12.)\; palkintopotti 30 000 €\, mieskuorokilp
+ ailu Helsingissä.\nMaa ja kaupunki: Helsinki\, Suomi\nKokoonpano: miesku
+ oro TTBB a cappella\, 2–6 min\, teema "Ansvar"\nOsallistumismaksu: ei m
+ ainittu ilmoituksissa (säännöt: muntramusikanter.fi/competition.pdf)\n
+ Palkinto: palkintopotti 30 000 €\; kantaesitys MM:n juhlakonsertissa He
+ lsingissä syksyllä 2028\nKelpoisuus: Avoin säveltäjille kaikkialta ma
+ ailmasta\, nimimerkillä. Epävarma: sääntö-PDF ei auennut tällä ajo
+ lla\, tarkista maksu ja kellonaika siitä.\nhttps://composers.fi/tapahtum
+ a/19048/
 URL:https://composers.fi/tapahtuma/19048/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

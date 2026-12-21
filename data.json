@@ -1,17 +1,58 @@
 {
-  "paivitetty": "2026-12-21T10:21",
+  "paivitetty": "2026-12-21T12:06",
   "lists": {
     "top5": [
       {
-        "id": "kulturakademie-tarabya",
-        "nimi": "Kulturakademie Tarabya",
-        "deadline": "2026-12-21",
+        "id": "sallskapet-mm-150-vuotta",
+        "nimi": "Sällskapet MM 150 vuotta",
+        "deadline": "2026-12-31",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
+        "linkki": "https://composers.fi/tapahtuma/19048/",
+        "tiedot": [
+          [
+            "Lista",
+            "Kilpailut"
+          ],
+          [
+            "Miksi",
+            "Merkitty tärkeäksi ja kiireellinen (31.12.); palkintopotti 30 000 €, mieskuorokilpailu Helsingissä."
+          ],
+          [
+            "Maa ja kaupunki",
+            "Helsinki, Suomi"
+          ],
+          [
+            "Kokoonpano",
+            "mieskuoro TTBB a cappella, 2–6 min, teema \"Ansvar\""
+          ],
+          [
+            "Osallistumismaksu",
+            "ei mainittu ilmoituksissa (säännöt: muntramusikanter.fi/competition.pdf)"
+          ],
+          [
+            "Palkinto",
+            "palkintopotti 30 000 €; kantaesitys MM:n juhlakonsertissa Helsingissä syksyllä 2028"
+          ],
+          [
+            "Kelpoisuus",
+            "Avoin säveltäjille kaikkialta maailmasta, nimimerkillä. Epävarma: sääntö-PDF ei auennut tällä ajolla, tarkista maksu ja kellonaika siitä."
+          ]
+        ],
+        "merkinta": "Tärkeä",
+        "kalenterissa": true
+      },
+      {
+        "id": "ligeti-zentrum-residency-2027",
+        "nimi": "ligeti zentrum Artists and Scientists in Residency 2027 (HfMT Hamburg)",
+        "deadline": "2027-01-10T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://kulturakademie-tarabya.de/en/blog_posts/fellowships-for-2027-28-and-2028-29/",
+        "linkki": "https://ligeti-zentrum.de/residency-2027",
         "tiedot": [
           [
             "Lista",
@@ -19,7 +60,7 @@
           ],
           [
             "Miksi",
-            "Kiire (21.12.); Saksassa asuvalle tarkoitettu fellowship Istanbulissa, kuukausistipendi."
+            "Lähellä Berliiniä: 3 kk Hampurissa, 1 200 € netto/kk ja asunto; taide ja tiede samassa talossa."
           ],
           [
             "Tyyppi",
@@ -27,17 +68,91 @@
           ],
           [
             "Maa ja kaupunki",
-            "Istanbul, Turkki"
+            "Hamburg, Saksa"
           ],
           [
             "Raha",
-            "Kuukausistipendi (Musen mukaan 2 500 €/kk × 5 + asunto; summaa ei ilmoitussivulla)"
+            "1 200 € netto/kk, 3 kk (huhti–kesäkuu 2027) + asunto"
           ],
           [
             "Kelpoisuus",
-            "Vaatii asuinpaikan ja pääasiallisen työpaikan Saksassa. Säveltäjä mainitaan esimerkkinä tandem-hakijasta. Opiskelijat eivät voi hakea."
+            "Avoin kaikille maille, ei ikärajaa; vain yksittäiset hakijat. Läsnäolo Hampurissa säännöllisesti."
           ]
         ]
+      },
+      {
+        "id": "muenchener-biennale-2028-open-call",
+        "nimi": "Münchener Biennale 2028 – Open Call (HOCH / UP)",
+        "deadline": "2027-01-10",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.muenchener-biennale.de/de/open-call/ausschreibung",
+        "tiedot": [
+          [
+            "Lista",
+            "Kilpailut"
+          ],
+          [
+            "Miksi",
+            "Uusi musiikkiteatteriteos Münchener Biennaleen, budjetti enint. 25 000 €; hakijana työryhmä."
+          ],
+          [
+            "Maa ja kaupunki",
+            "München, Saksa"
+          ],
+          [
+            "Kokoonpano",
+            "Uusi musiikkiteatteriteos, 40–60 min; KlangLab Ensemble, enint. 7 esiintyjää. Teemana vertikaalinen liike"
+          ],
+          [
+            "Osallistumismaksu",
+            "Ei mainittu"
+          ],
+          [
+            "Palkinto",
+            "Voittajaprojektille budjetti enint. 25 000 € brutto (tuotanto, kantaesitys ja jatkoesitykset); erillistä palkkiota ei mainita"
+          ],
+          [
+            "Kelpoisuus",
+            "Hakijana ammattilaistiimi, enint. 5 henkeä (sävellys, teksti, ohjaus, lavastus jne.); yksinhakua ei mainita. Ikärajaa ei mainita. Haku sähköpostitse."
+          ]
+        ]
+      },
+      {
+        "id": "pellicciotti-opera-prize-2030",
+        "nimi": "Domenic J. Pellicciotti Opera Composition Prize (Crane School of Music, SUNY Potsdam)",
+        "deadline": "2027-01-15",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": false,
+        "linkki": "https://www.potsdam.edu/academics/crane-school-music/about-crane-school-music/conferences-special-events/pellicciotti",
+        "tiedot": [
+          [
+            "Lista",
+            "Kilpailut"
+          ],
+          [
+            "Miksi",
+            "Oopperatilaus: 25 000 $ ja kantaesitys keväällä 2030, ei hakumaksua."
+          ],
+          [
+            "Maa ja kaupunki",
+            "Potsdam NY, USA"
+          ],
+          [
+            "Tiedot",
+            "Oopperatilaus säveltäjä–libretisti-tiimille (tai yksi tekijä molemmille): voittajalle 25 000 $ tilauspalkkio, 60–80 min ooppera, kantaesitys keväällä 2030. Finalistit saavat 2 000 $ ja kirjoittavat 15–20 min piano/laulu-otteen, työpaja syksyllä 2027. Joustava, skaalautuva orkestraatio, opiskelijalaulajille esitettävä, libretto pääosin englanniksi."
+          ],
+          [
+            "Kelpoisuus",
+            "Kansainvälisiä hakijoita otetaan; ei ikä- tai kansalaisuusrajaa. Ei hakumaksua. Haku Jotform-portaalissa: projektikuvaus, synopsis, roolit äänialoineen, 3 teosnäytettä (yht. enint. 30 min), libretistin näytteet, bio. Generatiivista tekoälyä ei saa käyttää. Finalistit maksavat itse matkat ja viisumit."
+          ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "professur-w3-fur-komposition-hfm-dresden",
@@ -45,7 +160,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tärkeä",
         "kalenterissa": true,
         "linkki": "https://stellenangebote.hfmdd.de/jobposting/75b26b46cf3877eae0e593cb17c524c650ecd8720",
@@ -56,7 +171,7 @@
           ],
           [
             "Miksi",
-            "Merkitty tärkeäksi; W3-professuuri elektroniseen musiikkiin ja Neue Musikiin, lähellä Berliiniä."
+            "Merkitty tärkeäksi; W3-professuuri lähellä Berliiniä, elektroninen musiikki ja näyttämöllinen sävellys."
           ],
           [
             "Maa ja kaupunki",
@@ -77,109 +192,76 @@
         ]
       },
       {
-        "id": "sallskapet-mm-150-vuotta",
-        "nimi": "Sällskapet MM 150 vuotta",
-        "deadline": "2026-12-31",
-        "kiire": true,
+        "id": "culture-moves-europe",
+        "nimi": "Culture Moves Europe",
+        "deadline": "2027-04-30",
+        "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "Tärkeä",
-        "kalenterissa": true,
-        "linkki": "https://composers.fi/tapahtuma/19048/",
+        "uusi": false,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.goethe.de/en/kul/foe/cmm.html",
         "tiedot": [
           [
             "Lista",
-            "Kilpailut"
+            "Residenssit ja apurahat"
           ],
           [
             "Miksi",
-            "Kiire (31.12.); 30 000 € palkintopotti, kotimainen kuorokilpailu, jo kalenterissa."
+            "TINFOn apurahapoiminta: matkatuki, musiikki mukana, hakemukset käsitellään kuukausittain 30.4.2027 asti."
           ],
           [
-            "Maa ja kaupunki",
-            "Helsinki, Suomi"
+            "Tyyppi",
+            "apuraha"
           ],
           [
-            "Kokoonpano",
-            "mieskuoro TTBB a cappella, 2–6 min, teema \"Ansvar\""
+            "Rahoittaja",
+            "EU"
           ],
           [
-            "Osallistumismaksu",
-            "ei mainittu (säännöt muntramusikanter.fi)"
-          ],
-          [
-            "Palkinto",
-            "palkintopotti 30 000 €"
+            "Raha",
+            "matka 400/800 € + 85 €/vrk"
           ],
           [
             "Kelpoisuus",
-            "Kansainvälinen, nimimerkillä. Epävarma: tarkemmat säännöt muntramusikanter.fi."
+            "Tarkistettu (composers.fi): jatkuva haku 1.10.2026–30.4.2027."
           ]
         ]
       },
       {
-        "id": "yl-avoin-savellystilaus-tb",
-        "nimi": "Ylioppilaskunnan Laulajat: avoin sävellystilaus TB-kuoroteoksille a cappella",
-        "deadline": null,
+        "id": "kone-metsan-puolella-2027-1",
+        "nimi": "Koneen Säätiö, Metsän puolella",
+        "deadline": "2027-02-15",
         "kiire": false,
         "mennyt": false,
         "uusi": true,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://composers.fi/tapahtuma/yl-avoin-savellystilaus-tb-aanisille-kuoroteoksille-a-cappella-jatkuva-tilaus/",
+        "linkki": "https://koneensaatio.fi/metsanpuolella/metsan-puolella/",
         "tiedot": [
           [
             "Lista",
-            "Jatkuva haku"
+            "Residenssit ja apurahat"
           ],
           [
             "Miksi",
-            "Säveltäjille suunnattu jatkuva tilaus; maksettu kantaesitysoikeus."
+            "TINFOn apurahapoiminta: rahoitusta metsäaiheisille taidehankkeille, hakuaika 1.–15.2.2027."
+          ],
+          [
+            "Tyyppi",
+            "apuraha"
           ],
           [
             "Rahoittaja",
-            "Ylioppilaskunnan Laulajat (YL)"
+            "Koneen Säätiö"
           ],
           [
             "Raha",
-            "Suomen Säveltäjien suositustilauspalkkiot; YL varaa enint. 6 000 €/v"
+            "summat hakuohjeessa, ei tarkistettu"
           ],
           [
             "Kelpoisuus",
-            "2–4 min TB-kuoroteos a cappella, vähintään 4 ääntä, mikä tahansa kieli; partituuri PDF:nä secretary@yl.fi."
-          ]
-        ]
-      },
-      {
-        "id": "skr-taiteen-liikkuvuusapuraha",
-        "nimi": "Suomen Kulttuurirahasto: taiteen liikkuvuusapuraha",
-        "deadline": null,
-        "kiire": false,
-        "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
-        "linkki": "https://skr.fi/apuraha/taiteen-liikkuvuusapuraha/",
-        "tiedot": [
-          [
-            "Lista",
-            "Jatkuva haku"
-          ],
-          [
-            "Miksi",
-            "Jatkuva haku; kattaa matkat ja asumisen ulkomaisiin residensseihin ja esityksiin."
-          ],
-          [
-            "Rahoittaja",
-            "Suomen Kulttuurirahasto"
-          ],
-          [
-            "Raha",
-            "3 000–10 000 € kuluapuraha"
-          ],
-          [
-            "Kelpoisuus",
-            "Kaikki taiteenalat; matka vähintään 2 viikkoa. Arvioinnit 15.4., 15.8. ja 15.12."
+            "Metsäaiheiset taide- ja tiedehankkeet, mieluiten monialaiset. Hakuaika 1.–15.2.2027. Epävarma: hakijan kelpoisuusehdot ja kellonaika tarkistettava hakuohjeesta."
           ]
         ]
       }
@@ -5722,6 +5804,9 @@
   },
   "jatkuvat_naytetty": [
     "yl-avoin-savellystilaus-tb",
-    "skr-taiteen-liikkuvuusapuraha"
-  ]
+    "skr-taiteen-liikkuvuusapuraha",
+    "culture-moves-europe",
+    "kone-metsan-puolella-2027-1"
+  ],
+  "huomio": ""
 }
