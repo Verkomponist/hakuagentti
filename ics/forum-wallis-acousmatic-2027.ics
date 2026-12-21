@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:forum-wallis-acousmatic-2027@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 31.12. Forum Wallis 2027 – Call for Acousmatic Works
+DESCRIPTION:Deadline 31.12.2026 klo 11.00 (Berliinin aikaa)\nMaa ja kaupu
+ nki: Münster/Goms\, Sveitsi\nKokoonpano: Kiinteä media\, 2–16 kanavaa
+ \; n. 10 min suositus\, enint. 2 teosta\nOsallistumismaksu: Ei maksua\nPa
+ lkinto: Ei rahapalkintoa\; esitys festivaalilla\, todistus ja ilmainen ma
+ joitus paikalle tuleville\nKelpoisuus: Ei ikä- eikä tyylirajaa. Aiemmin
+  valittuja teoksia ei hyväksytä. Alkuperäinen deadline 31.12.2026 klo 
+ 10.00 UTC.\nhttps://forumwallis.ch/fw27-callforacousmaticworks.pdf
+URL:https://forumwallis.ch/fw27-callforacousmaticworks.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Forum Wallis 2027 – Call for Acousmatic
+  Works
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

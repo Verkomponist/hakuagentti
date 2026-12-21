@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nycemf-2027@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DL 31.1. New York City Electroacoustic Music Festival (NYCEMF) 20
+ 27 – Call for Works
+DESCRIPTION:Deadline 31.1.2027\nMaa ja kaupunki: New York\, USA\nKokoonpa
+ no: Kiinteä media (enint. 16 kanavaa)\, live-elektroniikka\, soitin tai 
+ ääni ja elektroniikka\, video\, installaatiot\; enint. 2 teosta\nOsalli
+ stumismaksu: Haku maksuton\; valituilta osallistumismaksu n. 350 $\nPalki
+ nto: Ei mainittu\; esitys festivaalilla\nKelpoisuus: Kaikki iät ja kansa
+ laisuudet. Deadlinea jatkettu 31.1.2027 asti\; sivun aikataulussa lukee 3
+ 1.1.2026\, ilmeisesti kirjoitusvirhe.\nhttps://nycemf.org/
+URL:https://nycemf.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: New York City Electroacoustic Music Festi
+ val (NYCEMF) 2027 – Call for Works
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

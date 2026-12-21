@@ -5,15 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:artepiano-composers-competition@hakuagentti
-DTSTAMP:20261221T084005Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:DL 8.2. ArtePiano Composers' Competition
-DESCRIPTION:Deadline 8.2.2027\nMaa ja kaupunki: Castelnuovo di Farfa\, It
- alia\nKokoonpano\, maksu ja palkinto: piano-kokoonpanot\, maksu 60 € (r
- istiriitainen)\, 1 000/500 €\nKelpoisuus: Epävarma: 2027 säveltäjäk
- ilpailua ei löytynyt (2025 DL oli 9.2.).\nhttps://arte-piano.com/interna
- tional-composers-competition/
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:DL 9.2. ArtePiano Composers' Competition
+DESCRIPTION:Deadline 9.2.2027 klo 00.59 (Berliinin aikaa)\nMaa ja kaupunk
+ i: Castelnuovo di Farfa\, Italia\nKokoonpano: Soolopiano\; pianoduo (kaks
+ i pianoa tai nelikätisesti)\; viulu ja piano\; klassinen kitara ja piano
+ . Enint. 6 min\nOsallistumismaksu: 60 €\nPalkinto: Kantaesitys ArtePian
+ o-festivaalilla heinäkuussa 2027\; rahasummia ei voitu vahvistaa sivulta
+  tällä ajolla\nKelpoisuus: Kaikki iät ja kansalaisuudet. Alkuperäinen
+  deadline 8.2.2027 klo 23.59 GMT.\nhttps://arte-piano.com/international-c
+ omposers-competition/
 URL:https://arte-piano.com/international-composers-competition/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

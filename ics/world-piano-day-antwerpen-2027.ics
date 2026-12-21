@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-piano-day-antwerpen-2027@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:DL 15.2. World Piano Day Antwerpen – International Composition 
+ Award 2027
+DESCRIPTION:Deadline 15.2.2027\nMaa ja kaupunki: Antwerpen\, Belgia\nKoko
+ onpano: Piano\, harppu ja jousiorkesteri\; elokuvallinen ja/tai uusklassi
+ nen\, enint. 3\,5 min\nOsallistumismaksu: 75 €\nPalkinto: 500 €\; esi
+ tys 20.3.2027\nKelpoisuus: Avoin säveltäjille kaikkialta maailmasta\; i
+ kärajaa ei mainita sivulla (tarkista sääntö-PDF).\nhttps://www.worldp
+ ianoday.be/compositiewedstrijd
+URL:https://www.worldpianoday.be/compositiewedstrijd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: World Piano Day Antwerpen – Internation
+ al Composition Award 2027
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:morada-sonica-3-metropolis@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 31.12. Morada Sónica – 3rd Open Call: Metropolis
+DESCRIPTION:Deadline 31.12.2026 klo 23.59 (Berliinin aikaa)\nMaa ja kaupu
+ nki: Ei mainittu (kansainvälinen verkkohaku)\nKokoonpano: Yksi julkaisem
+ aton ääniteos teemasta Metropolis\, enint. 10 min (WAV/AIFF)\nOsallistu
+ mismaksu: Sivulla ei mainita maksua\nPalkinto: Ei rahapalkintoa eikä roj
+ alteja\; julkaisu kokoelmalla\nKelpoisuus: Kaikki iät ja kansalaisuudet.
+ \nhttps://moradasonica.com/3rd-opencall/
+URL:https://moradasonica.com/3rd-opencall/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Morada Sónica – 3rd Open Call: Metropo
+ lis
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

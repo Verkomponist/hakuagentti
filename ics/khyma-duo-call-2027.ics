@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:khyma-duo-call-2027@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:DL 10.2. KHYMA DUO – Call for Scores 2027
+DESCRIPTION:Deadline 10.2.2027 klo 23.59 (Berliinin aikaa)\nMaa ja kaupun
+ ki: Ei mainittu (duon oma haku)\nKokoonpano: Saksofoni (altto/sopraano) j
+ a oboe (myös oboe d’amore\, englannintorvi)\; elektroniikka vain kiint
+ eänä mediana tai pienin laittein\nOsallistumismaksu: 20 €\nPalkinto: 
+ Tilaukset: 1. palkinto 2 000 € (10–12 min) ja 2. palkinto 1 000 € (
+ 6–7 min)\; kantaesitykset loppuvuoden 2027 kiertueella\nKelpoisuus: Sä
+ veltäjille kaikkialta maailmasta\; muita rajoja ei mainita. Hakuun sivun
+  mittainen sävellysehdotus. Duolla ei löytynyt omaa hakusivua\, siksi l
+ inkki Ulyssesiin.\nhttps://ulysses-platform.eu/opportunity/call-scores-20
+ 27-khyma-duo
+URL:https://ulysses-platform.eu/opportunity/call-scores-2027-khyma-duo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: KHYMA DUO – Call for Scores 2027
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

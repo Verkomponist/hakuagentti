@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T09:40",
+  "paivitetty": "2026-12-21T09:53",
   "lists": {
     "top5": [
       {
@@ -3160,8 +3160,6 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tarpeeton",
-        "kalenterissa": false,
         "linkki": "http://trombone.net/2027-composition-competition/",
         "tiedot": [
           [
@@ -3177,8 +3175,10 @@
             "Lähde: Musen lista."
           ]
         ],
+        "merkinta": "Tarpeeton",
         "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T02:57:05.310Z"
+        "muutettu": "2026-12-16T02:57:05.310Z",
+        "kalenterissa": false
       },
       {
         "id": "creartbox-ca1",
@@ -3187,8 +3187,6 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tarpeeton",
-        "kalenterissa": false,
         "linkki": "https://creartbox.nyc/news/calls-for-scores-2027-28.html",
         "tiedot": [
           [
@@ -3204,8 +3202,10 @@
             "Lähde: Musen lista."
           ]
         ],
+        "merkinta": "Tarpeeton",
         "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T02:57:03.076Z"
+        "muutettu": "2026-12-16T02:57:03.076Z",
+        "kalenterissa": false
       },
       {
         "id": "pegasus-call-for-works",
@@ -3214,8 +3214,6 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tarpeeton",
-        "kalenterissa": false,
         "linkki": "https://ulysses-platform.eu/opportunity/pegasus-orchestra-2nd-international-call-works",
         "tiedot": [
           [
@@ -3231,8 +3229,10 @@
             "Lähde: Musen lista."
           ]
         ],
+        "merkinta": "Tarpeeton",
         "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T02:57:00.598Z"
+        "muutettu": "2026-12-16T02:57:00.598Z",
+        "kalenterissa": false
       },
       {
         "id": "rose-alley-piano",
@@ -3241,8 +3241,6 @@
         "kiire": false,
         "mennyt": true,
         "uusi": false,
-        "merkinta": "Tarpeeton",
-        "kalenterissa": false,
         "linkki": "https://www.rosealleystudio.com/RoseAlleyCompetition/2026/index.html",
         "tiedot": [
           [
@@ -3258,18 +3256,18 @@
             "Lähde: Musen lista."
           ]
         ],
+        "merkinta": "Tarpeeton",
         "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T02:56:56.930Z"
+        "muutettu": "2026-12-16T02:56:56.930Z",
+        "kalenterissa": false
       },
       {
         "id": "concorso-smareglia",
         "nimi": "Concorso Smareglia",
         "deadline": "2026-12-20",
-        "kiire": true,
-        "mennyt": false,
-        "uusi": true,
-        "merkinta": "Tarpeeton",
-        "kalenterissa": false,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
         "linkki": "https://accademiaricci.uniud.it",
         "tiedot": [
           [
@@ -3285,18 +3283,18 @@
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ],
+        "merkinta": "Tarpeeton",
         "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T02:54:58.166Z"
+        "muutettu": "2026-12-16T02:54:58.166Z",
+        "kalenterissa": false
       },
       {
         "id": "ica-composition-competitions",
         "nimi": "ICA Composition Competitions",
         "deadline": "2026-12-20",
-        "kiire": true,
-        "mennyt": false,
-        "uusi": true,
-        "merkinta": "Tarpeeton",
-        "kalenterissa": false,
+        "kiire": false,
+        "mennyt": true,
+        "uusi": false,
         "linkki": "https://clarinet.org/competitions/composition-competition/",
         "tiedot": [
           [
@@ -3312,8 +3310,10 @@
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
         ],
+        "merkinta": "Tarpeeton",
         "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T02:55:06.098Z"
+        "muutettu": "2026-12-16T02:55:06.098Z",
+        "kalenterissa": false
       },
       {
         "id": "portus-apostoli-2026",
@@ -3321,9 +3321,7 @@
         "deadline": "2026-12-23T23:59",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "Tarpeeton",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://noiaharpfest.gal/wp-content/uploads/2026/06/Rules-English-V.pdf",
         "tiedot": [
           [
@@ -3347,8 +3345,10 @@
             "Kaikki kansallisuudet, ei ikärajaa; esittämätön ja palkitsematon teos."
           ]
         ],
+        "merkinta": "Tarpeeton",
         "merkitty": "2026-12-16",
-        "muutettu": "2026-12-16T02:55:19.557Z"
+        "muutettu": "2026-12-16T02:55:19.557Z",
+        "kalenterissa": false
       },
       {
         "id": "sallskapet-mm-150-vuotta",
@@ -3356,9 +3356,7 @@
         "deadline": "2026-12-31",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "Tärkeä",
-        "kalenterissa": true,
+        "uusi": false,
         "linkki": "https://composers.fi/tapahtuma/19048/",
         "tiedot": [
           [
@@ -3381,7 +3379,9 @@
             "Kelpoisuus",
             "Kansainvälinen, nimimerkillä. Epävarma: tarkemmat säännöt muntramusikanter.fi."
           ]
-        ]
+        ],
+        "merkinta": "Tärkeä",
+        "kalenterissa": true
       },
       {
         "id": "adicc-abu-dhabi",
@@ -3389,9 +3389,7 @@
         "deadline": "2026-12-31",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://adicc.admaf.org/",
         "tiedot": [
           [
@@ -3406,7 +3404,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "institute-for-choral-creativity",
@@ -3414,9 +3414,7 @@
         "deadline": "2026-12-31",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.choralfoundation.org/programs/choral-creativity",
         "tiedot": [
           [
@@ -3431,7 +3429,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "premis-castellitx",
@@ -3439,9 +3439,7 @@
         "deadline": "2026-12-31",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.grantgigs.music/opportunity/premis-castellitx-2027-13e-premi-musical-de-composicions-per-a-banda-de-musica",
         "tiedot": [
           [
@@ -3456,7 +3454,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "simc-call-for-scores",
@@ -3464,9 +3464,7 @@
         "deadline": "2026-12-31",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://ulysses-platform.eu/opportunity/call-scores-2027-solo-double-bass",
         "tiedot": [
           [
@@ -3481,7 +3479,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "allmanna-sangen-anders-wall-2027",
@@ -3489,9 +3489,7 @@
         "deadline": "2026-12-31",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.allmannasangen.se/asawca2027",
         "tiedot": [
           [
@@ -3514,7 +3512,9 @@
             "Kelpoisuus",
             "Epävarma: vain naissäveltäjille; päivämäärä 31.12. ei ilmoitettu selvästi deadlineksi."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "prisms-call-for-scores",
@@ -3522,9 +3522,7 @@
         "deadline": "2027-01-01",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://prismsfestival.com/2027-call-for-scores",
         "tiedot": [
           [
@@ -3539,7 +3537,9 @@
             "Kelpoisuus",
             "Epävarma: hakua ei löytynyt."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "loadbang-competition",
@@ -3547,9 +3547,7 @@
         "deadline": "2027-01-01",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.loadbang.com/commission-competition.html",
         "tiedot": [
           [
@@ -3564,7 +3562,9 @@
             "Kelpoisuus",
             "Epävarma: 2027 hakua ei löytynyt. Aiemmin vain Yhdysvaltain kansalaisille tai asukkaille."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "schulhoff-competition",
@@ -3572,9 +3572,7 @@
         "deadline": "2027-01-01",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.schulhoffcompetition.com/terms-and-conditions/",
         "tiedot": [
           [
@@ -3589,7 +3587,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "iannis-xenakis-electronic-music",
@@ -3597,9 +3597,7 @@
         "deadline": "2027-01-01",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://xenakis.web.auth.gr/rules/",
         "tiedot": [
           [
@@ -3614,7 +3612,9 @@
             "Kelpoisuus",
             "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "ospabanrisul-award",
@@ -3622,9 +3622,7 @@
         "deadline": "2027-01-04",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://ospa.rs.gov.br/1-premio-internacional-de-composicao-ospa-banrisul",
         "tiedot": [
           [
@@ -3639,7 +3637,9 @@
             "Kelpoisuus",
             "Epävarma: hakua ei löytynyt."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "lowell-chamber-orchestra-call-2027",
@@ -3647,9 +3647,7 @@
         "deadline": "2027-01-04T05:59",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://lowellchamberorchestra.org/2027-call-for-scores",
         "tiedot": [
           [
@@ -3672,7 +3670,9 @@
             "Kelpoisuus",
             "Kaikki kansallisuudet ja iät. Alkuperäinen aika 3.1. klo 23.59 (UTC−5)."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "ravinia-bridges",
@@ -3680,9 +3680,7 @@
         "deadline": "2027-01-08",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.ravinia.org/programs/steans/for-fellows",
         "tiedot": [
           [
@@ -3701,7 +3699,9 @@
             "Raha",
             "$2 500 (David Baker Prize)"
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "tannahill-prize",
@@ -3709,9 +3709,7 @@
         "deadline": "2027-01-08",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.bangor.ac.uk/sah/tannahill-prize-for-composition",
         "tiedot": [
           [
@@ -3726,7 +3724,9 @@
             "Kelpoisuus",
             "Epävarma: hakua ei löytynyt."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "celebris-ensemble",
@@ -3734,9 +3734,7 @@
         "deadline": "2027-01-09",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.celebris.org/composition-competition.html",
         "tiedot": [
           [
@@ -3751,17 +3749,17 @@
             "Kelpoisuus",
             "Epävarma: hakua ei löytynyt."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "ram-queens-new-music-festival-2027",
         "nimi": "Random Access Music – Queens New Music Festival 2027 Composition Competition",
         "deadline": "2027-01-15",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.ram-nyc.org/composition-competition-qnmf-2026",
         "tiedot": [
           [
@@ -3784,17 +3782,17 @@
             "Kelpoisuus",
             "Anonyymi arviointi. Epävarma: kelpoisuusehdot ja aikavyöhyke tarkistettava sivulta."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "renee-b-fisher-composer-awards",
         "nimi": "Renée B. Fisher Composer Awards",
         "deadline": "2027-01-15",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://nmsnewhaven.org/renee-b-fisher-competition/application-guidelines",
         "tiedot": [
           [
@@ -3809,7 +3807,9 @@
             "Kelpoisuus",
             "Tarkistettu: postileima viimeistään 15.1.2027. Uusia pianoteoksia vuosien 2028–29 kilpailuihin."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "art-violence",
@@ -3817,9 +3817,7 @@
         "deadline": "2027-01-28",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://fundacja2act.org/competition-art-violence-2027/",
         "tiedot": [
           [
@@ -3834,7 +3832,9 @@
             "Kelpoisuus",
             "Epävarma: 5. kilpailua ei löytynyt; aiemmat DL:t olivat helmikuussa."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "via-nova-orchester-2027",
@@ -3842,9 +3842,7 @@
         "deadline": "2027-01-30T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://via-nova-ev.de/?p=4999",
         "tiedot": [
           [
@@ -3867,7 +3865,9 @@
             "Kelpoisuus",
             "Kansainvälinen, ikä- tai kansallisuusrajoja ei mainita. Finalistien läsnäolo Weimarissa 10.–13.6.2027."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "via-nova-geistliche-musik-2027",
@@ -3875,9 +3875,7 @@
         "deadline": "2027-01-30T23:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://via-nova-ev.de/?p=4999",
         "tiedot": [
           [
@@ -3900,7 +3898,9 @@
             "Kelpoisuus",
             "Kansainvälinen, ikä- tai kansallisuusrajoja ei mainita."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "ensamble-aural-bolero",
@@ -3908,9 +3908,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://ulysses-platform.eu/opportunity/2027-international-call-scores-ensamble-auralbolero",
         "tiedot": [
           [
@@ -3925,7 +3923,9 @@
             "Kelpoisuus",
             "Epävarma: hakua ei löytynyt."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "weiger-lepke-sims-sacred-music-award",
@@ -3933,9 +3933,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.harpsociety.org/weiger-lepke-sims-family-sacred-music-award",
         "tiedot": [
           [
@@ -3950,7 +3948,9 @@
             "Kelpoisuus",
             "Epävarma: päivää ei vahvistettu. Kirkollista musiikkia harpulle (American Harp Society)."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "canco-de-barcelona",
@@ -3958,9 +3958,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.grantgigs.music/opportunity/premi-de-composicio-musical-canco-de-barcelona-2026-2027-i-edicion",
         "tiedot": [
           [
@@ -3979,7 +3977,9 @@
             "Raha",
             "5 000 €"
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "orfeo-catala",
@@ -3987,9 +3987,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.palaumusica.cat/en/orfeo-catala-composition-contest_1338491",
         "tiedot": [
           [
@@ -4012,7 +4010,9 @@
             "Kelpoisuus",
             "Ei ikä- tai alkuperärajoja; kantaesittämätön teos."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "catalunya-choral-prizes",
@@ -4020,9 +4020,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.fcec.cat/_files/ugd/112602_4d4e8020899c422093d31871715f3730.pdf",
         "tiedot": [
           [
@@ -4041,7 +4039,9 @@
             "Raha",
             "Maria Font de Carulla -palkinto 2 500 €"
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "ise-shima-composition-competition-7",
@@ -4049,9 +4049,7 @@
         "deadline": "2027-02-01T00:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://en.iseshimaart.com/international-composition-competiti",
         "tiedot": [
           [
@@ -4074,17 +4072,17 @@
             "Kelpoisuus",
             "Ei ikä- tai kansallisuusrajoja. Alkuperäinen aika 31.1. klo 23.59 GMT."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "artepiano-composers-competition",
         "nimi": "ArtePiano Composers' Competition",
-        "deadline": "2027-02-08",
+        "deadline": "2027-02-09T00:59",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://arte-piano.com/international-composers-competition/",
         "tiedot": [
           [
@@ -4092,24 +4090,32 @@
             "Castelnuovo di Farfa, Italia"
           ],
           [
-            "Kokoonpano, maksu ja palkinto",
-            "piano-kokoonpanot, maksu 60 € (ristiriitainen), 1 000/500 €"
+            "Kokoonpano",
+            "Soolopiano; pianoduo (kaksi pianoa tai nelikätisesti); viulu ja piano; klassinen kitara ja piano. Enint. 6 min"
+          ],
+          [
+            "Osallistumismaksu",
+            "60 €"
+          ],
+          [
+            "Palkinto",
+            "Kantaesitys ArtePiano-festivaalilla heinäkuussa 2027; rahasummia ei voitu vahvistaa sivulta tällä ajolla"
           ],
           [
             "Kelpoisuus",
-            "Epävarma: 2027 säveltäjäkilpailua ei löytynyt (2025 DL oli 9.2.)."
+            "Kaikki iät ja kansalaisuudet. Alkuperäinen deadline 8.2.2027 klo 23.59 GMT."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "pellicciotti-opera-prize-2030",
         "nimi": "Domenic J. Pellicciotti Opera Composition Prize (Crane School of Music, SUNY Potsdam)",
         "deadline": "2027-01-15",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://www.potsdam.edu/academics/crane-school-music/about-crane-school-music/conferences-special-events/pellicciotti",
         "tiedot": [
           [
@@ -4124,7 +4130,9 @@
             "Kelpoisuus",
             "Kansainvälisiä hakijoita otetaan; ei ikä- tai kansalaisuusrajaa. Ei hakumaksua. Haku Jotform-portaalissa: projektikuvaus, synopsis, roolit äänialoineen, 3 teosnäytettä (yht. enint. 30 min), libretistin näytteet, bio. Generatiivista tekoälyä ei saa käyttää. Finalistit maksavat itse matkat ja viisumit."
           ]
-        ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
       },
       {
         "id": "herrington-flannery-treble-voice-2027",
@@ -4132,9 +4140,7 @@
         "deadline": "2027-01-20",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
-        "merkinta": "",
-        "kalenterissa": false,
+        "uusi": false,
         "linkki": "https://docs.google.com/forms/d/e/1FAIpQLSc4tD_AVWExT3Zqeg1Bpp-WKWroy1m_c8NO1VpDs_eUj2EsKA/viewform",
         "tiedot": [
           [
@@ -4156,6 +4162,371 @@
           [
             "Kelpoisuus",
             "Kaksi luokkaa (vain toiseen): enint. 2 valmista teosta (PDF + äänite, myös MIDI) TAI ehdotus uudesta teoksesta (~250 sanaa + 2 viimeisen 5 vuoden teosta). Harjoitukset Zoomissa. Ilmoitussivun valintapäivä 15.2.2026 on ilmeisesti kirjoitusvirhe (pitäisi olla 2027). Yhteys: patrickflannerycomposer@gmail.com"
+          ]
+        ],
+        "merkinta": "",
+        "kalenterissa": false
+      },
+      {
+        "id": "forum-wallis-acousmatic-2027",
+        "nimi": "Forum Wallis 2027 – Call for Acousmatic Works",
+        "deadline": "2026-12-31T11:00",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://forumwallis.ch/fw27-callforacousmaticworks.pdf",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Münster/Goms, Sveitsi"
+          ],
+          [
+            "Kokoonpano",
+            "Kiinteä media, 2–16 kanavaa; n. 10 min suositus, enint. 2 teosta"
+          ],
+          [
+            "Osallistumismaksu",
+            "Ei maksua"
+          ],
+          [
+            "Palkinto",
+            "Ei rahapalkintoa; esitys festivaalilla, todistus ja ilmainen majoitus paikalle tuleville"
+          ],
+          [
+            "Kelpoisuus",
+            "Ei ikä- eikä tyylirajaa. Aiemmin valittuja teoksia ei hyväksytä. Alkuperäinen deadline 31.12.2026 klo 10.00 UTC."
+          ]
+        ]
+      },
+      {
+        "id": "morada-sonica-3-metropolis",
+        "nimi": "Morada Sónica – 3rd Open Call: Metropolis",
+        "deadline": "2026-12-31T23:59",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://moradasonica.com/3rd-opencall/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Ei mainittu (kansainvälinen verkkohaku)"
+          ],
+          [
+            "Kokoonpano",
+            "Yksi julkaisematon ääniteos teemasta Metropolis, enint. 10 min (WAV/AIFF)"
+          ],
+          [
+            "Osallistumismaksu",
+            "Sivulla ei mainita maksua"
+          ],
+          [
+            "Palkinto",
+            "Ei rahapalkintoa eikä rojalteja; julkaisu kokoelmalla"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki iät ja kansalaisuudet."
+          ]
+        ]
+      },
+      {
+        "id": "nunc-2027-northwestern",
+        "nimi": "NUNC! 2027 – Call for Scores / Electronic Compositions (Bienen School of Music, Northwestern University)",
+        "deadline": "2027-01-04T06:59",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://music.northwestern.edu/nunc",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Evanston IL, USA"
+          ],
+          [
+            "Kokoonpano",
+            "Kaksi erillistä hakua: partituurit sekä elektroniset teokset ja esitykset; kokoonpanot kerrotaan vain hakulomakkeissa"
+          ],
+          [
+            "Osallistumismaksu",
+            "Ei mainittu hakusivulla (tarkista lomake)"
+          ],
+          [
+            "Palkinto",
+            "Ei mainittu; esitys konferenssissa 23.–25.4.2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: tarkat ehdot vain Google-lomakkeissa, joita ei luettu. Valittujen odotetaan tulevan paikalle. Alkuperäinen deadline 3.1.2027 klo 23.59 CST."
+          ]
+        ]
+      },
+      {
+        "id": "gothic-opera-northanger-abbey",
+        "nimi": "Gothic Opera – From Page to Stage: säveltäjähaku (Northanger Abbey)",
+        "deadline": "2027-01-05T13:00",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://static1.squarespace.com/static/67ea4c317efcda77e150ab1d/t/6b0063d8940df20093cb8b8f/1795187672990/Gothic+Opera+-+From+Page+to+Stage+composer+open+call.pdf",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Lontoo, Iso-Britannia"
+          ],
+          [
+            "Kokoonpano",
+            "Ooppera; työversio 2027: enint. 6 laulajaa, 5 soittajaa ja piano (n. 40 min). Koko tuotanto: 6 solistia, pieni kuoro, n. 8 soittajaa"
+          ],
+          [
+            "Osallistumismaksu",
+            "Ei mainittu"
+          ],
+          [
+            "Palkinto",
+            "Tilauspalkkio 7 000 £ (2027); lisäksi 10 000 £ koko tuotannosta erillisellä sopimuksella. Kantaesitys halloweenina 2028"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: vaatii oikeuden työskennellä Isossa-Britanniassa koko jakson ajan (ei viisumiapua); suunnattu uran alku- tai keskivaiheen freelance-säveltäjille. Alkuperäinen deadline 5.1.2027 klo 12.00 GMT."
+          ]
+        ]
+      },
+      {
+        "id": "muenchener-biennale-2028-open-call",
+        "nimi": "Münchener Biennale 2028 – Open Call (HOCH / UP)",
+        "deadline": "2027-01-10",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.muenchener-biennale.de/de/open-call/ausschreibung",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "München, Saksa"
+          ],
+          [
+            "Kokoonpano",
+            "Uusi musiikkiteatteriteos, 40–60 min; KlangLab Ensemble, enint. 7 esiintyjää. Teemana vertikaalinen liike"
+          ],
+          [
+            "Osallistumismaksu",
+            "Ei mainittu"
+          ],
+          [
+            "Palkinto",
+            "Voittajaprojektille budjetti enint. 25 000 € brutto (tuotanto, kantaesitys ja jatkoesitykset); erillistä palkkiota ei mainita"
+          ],
+          [
+            "Kelpoisuus",
+            "Hakijana ammattilaistiimi, enint. 5 henkeä (sävellys, teksti, ohjaus, lavastus jne.); yksinhakua ei mainita. Ikärajaa ei mainita. Haku sähköpostitse."
+          ]
+        ]
+      },
+      {
+        "id": "cerddorion-composers-competition-2027",
+        "nimi": "Cerddorion Vocal Ensemble – Composers Competition 2026–27",
+        "deadline": "2027-01-15",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.cerddorion.org/composers-competition/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Kokoonpano",
+            "Sekakuoro; teos liittyy J. S. Bachin musiikkiin tai on sen innoittama"
+          ],
+          [
+            "Osallistumismaksu",
+            "Ei mainittu hakusivulla (tarkista lomake)"
+          ],
+          [
+            "Palkinto",
+            "1. palkinto 500 $ ja arkistoäänite; 2. palkinto kantaesitys ja äänite. Konsertti 2.5.2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Epävarma: ikä- ja asuinpaikkaehdot ovat vain lomakkeessa, joka ei auennut. Sivun mukaan teoksia on tullut eri puolilta maailmaa. Deadlinen kellonaikaa ei mainita."
+          ]
+        ]
+      },
+      {
+        "id": "concert-bells-fort-worth-2027",
+        "nimi": "Concert Bells of Fort Worth – Composition Contest",
+        "deadline": "2027-01-16T03:00",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.concertbells.com/contest",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Fort Worth TX, USA"
+          ],
+          [
+            "Kokoonpano",
+            "Käsikellot, vähintään 5 oktaavia; lisäksi mahdollinen lyömäsoitin tai yksi puhallin/jousi. 3–6 min, HMA-taso 3–5, ei joulumusiikkia"
+          ],
+          [
+            "Osallistumismaksu",
+            "Sivulla ei mainita maksua"
+          ],
+          [
+            "Palkinto",
+            "1 500 $; esitys suunnitteilla kevätkaudella 2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Asuinpaikka- tai ikärajaa ei mainita. Teoksen oltava julkaisematon, ei tekoälyä. Alkuperäinen deadline 15.1.2027 klo 20.00 CST."
+          ]
+        ]
+      },
+      {
+        "id": "nycemf-2027",
+        "nimi": "New York City Electroacoustic Music Festival (NYCEMF) 2027 – Call for Works",
+        "deadline": "2027-01-31",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://nycemf.org/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "New York, USA"
+          ],
+          [
+            "Kokoonpano",
+            "Kiinteä media (enint. 16 kanavaa), live-elektroniikka, soitin tai ääni ja elektroniikka, video, installaatiot; enint. 2 teosta"
+          ],
+          [
+            "Osallistumismaksu",
+            "Haku maksuton; valituilta osallistumismaksu n. 350 $"
+          ],
+          [
+            "Palkinto",
+            "Ei mainittu; esitys festivaalilla"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki iät ja kansalaisuudet. Deadlinea jatkettu 31.1.2027 asti; sivun aikataulussa lukee 31.1.2026, ilmeisesti kirjoitusvirhe."
+          ]
+        ]
+      },
+      {
+        "id": "khyma-duo-call-2027",
+        "nimi": "KHYMA DUO – Call for Scores 2027",
+        "deadline": "2027-02-10T23:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://ulysses-platform.eu/opportunity/call-scores-2027-khyma-duo",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Ei mainittu (duon oma haku)"
+          ],
+          [
+            "Kokoonpano",
+            "Saksofoni (altto/sopraano) ja oboe (myös oboe d’amore, englannintorvi); elektroniikka vain kiinteänä mediana tai pienin laittein"
+          ],
+          [
+            "Osallistumismaksu",
+            "20 €"
+          ],
+          [
+            "Palkinto",
+            "Tilaukset: 1. palkinto 2 000 € (10–12 min) ja 2. palkinto 1 000 € (6–7 min); kantaesitykset loppuvuoden 2027 kiertueella"
+          ],
+          [
+            "Kelpoisuus",
+            "Säveltäjille kaikkialta maailmasta; muita rajoja ei mainita. Hakuun sivun mittainen sävellysehdotus. Duolla ei löytynyt omaa hakusivua, siksi linkki Ulyssesiin."
+          ]
+        ]
+      },
+      {
+        "id": "lawson-may-award-2027",
+        "nimi": "Lawson-May Award for Composition 2027 (Solent Music Festival)",
+        "deadline": "2027-02-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://solentmusicfestival.com/lawson-may-award/",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Solentin alue, Iso-Britannia"
+          ],
+          [
+            "Kokoonpano",
+            "Soolopiano, viulu ja piano tai sello ja piano; muunnelmia Beethovenin teemasta, 8–15 min"
+          ],
+          [
+            "Osallistumismaksu",
+            "15 £"
+          ],
+          [
+            "Palkinto",
+            "3 500 £; lisäksi festivaalin erikoispalkinto 500 £"
+          ],
+          [
+            "Kelpoisuus",
+            "Kaikki iät ja kansalaisuudet. Teosta ei saa olla esitetty julkisesti. Deadlinen kellonaikaa ei mainita."
+          ]
+        ]
+      },
+      {
+        "id": "world-piano-day-antwerpen-2027",
+        "nimi": "World Piano Day Antwerpen – International Composition Award 2027",
+        "deadline": "2027-02-15",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.worldpianoday.be/compositiewedstrijd",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Antwerpen, Belgia"
+          ],
+          [
+            "Kokoonpano",
+            "Piano, harppu ja jousiorkesteri; elokuvallinen ja/tai uusklassinen, enint. 3,5 min"
+          ],
+          [
+            "Osallistumismaksu",
+            "75 €"
+          ],
+          [
+            "Palkinto",
+            "500 €; esitys 20.3.2027"
+          ],
+          [
+            "Kelpoisuus",
+            "Avoin säveltäjille kaikkialta maailmasta; ikärajaa ei mainita sivulla (tarkista sääntö-PDF)."
           ]
         ]
       }

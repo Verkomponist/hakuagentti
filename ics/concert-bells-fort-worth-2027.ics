@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concert-bells-fort-worth-2027@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 16.1. Concert Bells of Fort Worth – Composition Contest
+DESCRIPTION:Deadline 16.1.2027 klo 03.00 (Berliinin aikaa)\nMaa ja kaupun
+ ki: Fort Worth TX\, USA\nKokoonpano: Käsikellot\, vähintään 5 oktaavi
+ a\; lisäksi mahdollinen lyömäsoitin tai yksi puhallin/jousi. 3–6 min
+ \, HMA-taso 3–5\, ei joulumusiikkia\nOsallistumismaksu: Sivulla ei main
+ ita maksua\nPalkinto: 1 500 $\; esitys suunnitteilla kevätkaudella 2027\
+ nKelpoisuus: Asuinpaikka- tai ikärajaa ei mainita. Teoksen oltava julkai
+ sematon\, ei tekoälyä. Alkuperäinen deadline 15.1.2027 klo 20.00 CST.\
+ nhttps://www.concertbells.com/contest
+URL:https://www.concertbells.com/contest
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Concert Bells of Fort Worth – Compositi
+ on Contest
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

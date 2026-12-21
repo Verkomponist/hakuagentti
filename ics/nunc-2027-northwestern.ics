@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nunc-2027-northwestern@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 4.1. NUNC! 2027 – Call for Scores / Electronic Compositions 
+ (Bienen School of Music\, Northwestern University)
+DESCRIPTION:Deadline 4.1.2027 klo 06.59 (Berliinin aikaa)\nMaa ja kaupunk
+ i: Evanston IL\, USA\nKokoonpano: Kaksi erillistä hakua: partituurit sek
+ ä elektroniset teokset ja esitykset\; kokoonpanot kerrotaan vain hakulom
+ akkeissa\nOsallistumismaksu: Ei mainittu hakusivulla (tarkista lomake)\nP
+ alkinto: Ei mainittu\; esitys konferenssissa 23.–25.4.2027\nKelpoisuus:
+  Epävarma: tarkat ehdot vain Google-lomakkeissa\, joita ei luettu. Valit
+ tujen odotetaan tulevan paikalle. Alkuperäinen deadline 3.1.2027 klo 23.
+ 59 CST.\nhttps://music.northwestern.edu/nunc
+URL:https://music.northwestern.edu/nunc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: NUNC! 2027 – Call for Scores / Electron
+ ic Compositions (Bienen School of Music\, Northwestern University)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

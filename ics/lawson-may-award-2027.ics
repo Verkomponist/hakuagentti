@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lawson-may-award-2027@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:DL 15.2. Lawson-May Award for Composition 2027 (Solent Music Fest
+ ival)
+DESCRIPTION:Deadline 15.2.2027\nMaa ja kaupunki: Solentin alue\, Iso-Brit
+ annia\nKokoonpano: Soolopiano\, viulu ja piano tai sello ja piano\; muunn
+ elmia Beethovenin teemasta\, 8–15 min\nOsallistumismaksu: 15 £\nPalkin
+ to: 3 500 £\; lisäksi festivaalin erikoispalkinto 500 £\nKelpoisuus: K
+ aikki iät ja kansalaisuudet. Teosta ei saa olla esitetty julkisesti. Dea
+ dlinen kellonaikaa ei mainita.\nhttps://solentmusicfestival.com/lawson-ma
+ y-award/
+URL:https://solentmusicfestival.com/lawson-may-award/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Lawson-May Award for Composition 2027 (So
+ lent Music Festival)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

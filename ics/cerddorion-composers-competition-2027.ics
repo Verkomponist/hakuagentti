@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cerddorion-composers-competition-2027@hakuagentti
+DTSTAMP:20261221T085325Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 15.1. Cerddorion Vocal Ensemble – Composers Competition 2026
+ –27
+DESCRIPTION:Deadline 15.1.2027\nMaa ja kaupunki: New York\, USA\nKokoonpa
+ no: Sekakuoro\; teos liittyy J. S. Bachin musiikkiin tai on sen innoittam
+ a\nOsallistumismaksu: Ei mainittu hakusivulla (tarkista lomake)\nPalkinto
+ : 1. palkinto 500 $ ja arkistoäänite\; 2. palkinto kantaesitys ja ään
+ ite. Konsertti 2.5.2027\nKelpoisuus: Epävarma: ikä- ja asuinpaikkaehdot
+  ovat vain lomakkeessa\, joka ei auennut. Sivun mukaan teoksia on tullut 
+ eri puolilta maailmaa. Deadlinen kellonaikaa ei mainita.\nhttps://www.cer
+ ddorion.org/composers-competition/
+URL:https://www.cerddorion.org/composers-competition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Cerddorion Vocal Ensemble – Composers C
+ ompetition 2026–27
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
