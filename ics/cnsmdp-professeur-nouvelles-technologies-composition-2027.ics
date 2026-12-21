@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cnsmdp-professeur-nouvelles-technologies-composition-2027@hakuagentti
+DTSTAMP:20261221T092123Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:DL 5.1. Professeur.e Nouvelles technologies appliquées à la com
+ position\, CNSMDP Pariisi
+DESCRIPTION:Deadline 5.1.2027\nMaa ja kaupunki: Pariisi\, Ranska\nPalkka:
+  ei tarkistettu (hakuilmoituksen PDF ei auennut)\; 8 h/vko\nKieli: ranska
+  ja englanti (AEC:n ilmoitus)\nKelpoisuus: Korkeakoulututkinto ja vähint
+ ään 3 vuotta opetusta tai kansainvälinen ura. Alkaa 1.9.2027. Epävarm
+ a: ranskan taito vaaditaan englannin lisäksi\, tasoa ei tarkistettu.\nht
+ tps://www.conservatoiredeparis.fr/fr/recrutement
+URL:https://www.conservatoiredeparis.fr/fr/recrutement
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Professeur.e Nouvelles technologies appli
+ quées à la composition\, CNSMDP Pariisi
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

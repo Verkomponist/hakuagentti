@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sfa-assistant-professor-in-practice-composition-2027@hakuagentti
+DTSTAMP:20261221T092123Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:DL 16.1. Assistant Professor in Practice\, Composition\, Stephen 
+ F. Austin State University
+DESCRIPTION:Deadline 16.1.2027 klo 06.59 (Berliinin aikaa)\nMaa ja kaupun
+ ki: Nacogdoches\, Texas\, USA\nPalkka: ei ilmoitettu (viittaus yliopiston
+  palkkataulukkoon)\nKieli: englanti (ilmoituksen kieli)\nKelpoisuus: Vaat
+ ii maisterintutkinnon sävellyksessä tai mediasävellyksessä ja 2 vuott
+ a opetusta. Ei tenure track\, alkaa syksyllä 2027. Deadline 15.1. klo 23
+ .59 Yhdysvaltain keskistä aikaa. Epävarma: työlupaehtoja ei vahvistett
+ u.\nhttps://www.governmentjobs.com/jobs/5541318-0/assistant-professor-in-
+ practice-composition-music
+URL:https://www.governmentjobs.com/jobs/5541318-0/assistant-professor-in-
+ practice-composition-music
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Assistant Professor in Practice\, Composi
+ tion\, Stephen F. Austin State University
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

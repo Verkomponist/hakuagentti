@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rmc-professor-kunstnerisk-udviklingsarbejde-2027@hakuagentti
+DTSTAMP:20261221T092123Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:DL 1.2. Professor i Kunstnerisk Udviklingsarbejde\, Rytmisk Musik
+ konservatorium
+DESCRIPTION:Deadline 1.2.2027\nMaa ja kaupunki: Kööpenhamina\, Tanska\n
+ Palkka: palkkaluokka 37 (Tanskan valtio)\, suhteutettu työaikaan (väh. 
+ 30 h/vko)\nKieli: tanska\, tarvittaessa englanti\nKelpoisuus: Taiteellise
+ n tutkimuksen (KUV) professuuri\, painopiste rytmimusiikki. Vaatii korkea
+ n kansainvälisen taiteellisen tason ja viisi teosta. Alkaa 1.8.2027. Ep
+ ävarma: opetus tanskaksi\, ruotsin kelpaavuutta ei mainita\; tiedot ilmo
+ ituksesta ballade.no-sivulla\, virallista sivua ei saatu auki.\nhttps://c
+ andidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=175468&De
+ partmentId=19824&MediaId=5
+URL:https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&Projec
+ tId=175468&DepartmentId=19824&MediaId=5
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Professor i Kunstnerisk Udviklingsarbejde
+ \, Rytmisk Musikkonservatorium
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

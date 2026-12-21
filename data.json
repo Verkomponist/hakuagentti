@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T09:53",
+  "paivitetty": "2026-12-21T10:21",
   "lists": {
     "top5": [
       {
@@ -2759,7 +2759,7 @@
         "deadline": "2026-12-28",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
         "linkki": "https://www.academicjobs.com/university-jobs/adjunct-instructor-composition-musicology-and-theory-college-conservatory-of-music-cincinnati-ohio/924782",
@@ -2788,7 +2788,7 @@
         "deadline": "2026-12-30",
         "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://muk.ac.at/fileadmin/mediafiles/documents/Stellenangebote/Ausschreibung_Jazz-Komposition.pdf",
@@ -2816,12 +2816,12 @@
         "id": "associate-professor-composition-and-creative-practice-nus",
         "nimi": "Associate Professor, Composition and Creative Practice, NUS",
         "deadline": "2026-12-31",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "",
         "kalenterissa": false,
-        "linkki": "https://www.nus.edu.sg/careers/",
+        "linkki": "https://careers.nus.edu.sg/job/Associate-Professor-%28Composition-and-Creative-Practice%29/34518-en_GB/",
         "tiedot": [
           [
             "Maa ja kaupunki",
@@ -2829,15 +2829,15 @@
           ],
           [
             "Palkka",
-            "palkkaa ei ilmoitettu"
+            "ei tarkistettu (virallinen sivu ei auennut)"
           ],
           [
             "Kieli",
-            "ei tietoa"
+            "englanti"
           ],
           [
             "Kelpoisuus",
-            "Lähde: Musen lista. Merkitty tehdyksi, joten ei tarkistettu uudelleen."
+            "Vaatii tohtorintutkinnon. Kokoaikainen, alkaa 8.8.2027. Epävarma: tiedot AEC:n ilmoituksesta, NUS:n omaa sivua ei saatu auki; muita ehtoja ei tarkistettu."
           ]
         ]
       },
@@ -2845,9 +2845,9 @@
         "id": "open-rank-professor-program-director-songwriting-nyu",
         "nimi": "Open Rank Professor & Program Director, Songwriting, NYU",
         "deadline": "2027-01-04",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://apply.interfolio.com/197848",
@@ -2875,9 +2875,9 @@
         "id": "senior-lecturer-in-music-performance-ku-leuven-luca",
         "nimi": "Senior Lecturer in Music Performance, KU Leuven/LUCA",
         "deadline": "2027-01-04",
-        "kiire": false,
+        "kiire": true,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.kuleuven.be/personeel/jobsite/jobs/60690514?lang=en",
@@ -2902,12 +2902,70 @@
         "merkitty": "2026-12-15"
       },
       {
+        "id": "ltu-forskare-musikalisk-gestaltning-gemm-2027",
+        "nimi": "Forskare i musikalisk gestaltning (GEMM), Luleå tekniska universitet",
+        "deadline": "2027-01-04",
+        "kiire": true,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://web103.reachmee.com/ext/I003/583/main?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=SE&rmpage=job&rmjob=10772",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Piteå, Ruotsi"
+          ],
+          [
+            "Palkka",
+            "ei summaa ilmoituksen kopiossa, määritellään tehtävän mukaan (50 %)"
+          ],
+          [
+            "Kieli",
+            "ruotsi tai englanti (hakemus)"
+          ],
+          [
+            "Kelpoisuus",
+            "Taiteellinen tutkimus: telemaattinen äänitaide Kiirunassa. Vaatii tohtorintutkinnon (musikalisk gestaltning tai musiikkitiede), ohjelmointia sekä kokemusta hyperurusta. Viite 6248-2026. Epävarma: tiedot ilmoituksen kopiosta (vakanser.se), virallista sivua ei saatu auki."
+          ]
+        ]
+      },
+      {
+        "id": "cnsmdp-professeur-nouvelles-technologies-composition-2027",
+        "nimi": "Professeur.e Nouvelles technologies appliquées à la composition, CNSMDP Pariisi",
+        "deadline": "2027-01-05",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.conservatoiredeparis.fr/fr/recrutement",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Pariisi, Ranska"
+          ],
+          [
+            "Palkka",
+            "ei tarkistettu (hakuilmoituksen PDF ei auennut); 8 h/vko"
+          ],
+          [
+            "Kieli",
+            "ranska ja englanti (AEC:n ilmoitus)"
+          ],
+          [
+            "Kelpoisuus",
+            "Korkeakoulututkinto ja vähintään 3 vuotta opetusta tai kansainvälinen ura. Alkaa 1.9.2027. Epävarma: ranskan taito vaaditaan englannin lisäksi, tasoa ei tarkistettu."
+          ]
+        ]
+      },
+      {
         "id": "ucc-lecturer-composition-experimental-2027",
         "nimi": "Lecturer in Music Composition (Experimental Music & Sound Art), University College Cork",
         "deadline": "2027-01-12T13:00",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tärkeä",
         "kalenterissa": true,
         "linkki": "https://www.ucc.ie/en/future-humanities/academicposts/lecturerinmusiccomposition/",
@@ -2931,12 +2989,41 @@
         ]
       },
       {
+        "id": "sfa-assistant-professor-in-practice-composition-2027",
+        "nimi": "Assistant Professor in Practice, Composition, Stephen F. Austin State University",
+        "deadline": "2027-01-16T06:59",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://www.governmentjobs.com/jobs/5541318-0/assistant-professor-in-practice-composition-music",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Nacogdoches, Texas, USA"
+          ],
+          [
+            "Palkka",
+            "ei ilmoitettu (viittaus yliopiston palkkataulukkoon)"
+          ],
+          [
+            "Kieli",
+            "englanti (ilmoituksen kieli)"
+          ],
+          [
+            "Kelpoisuus",
+            "Vaatii maisterintutkinnon sävellyksessä tai mediasävellyksessä ja 2 vuotta opetusta. Ei tenure track, alkaa syksyllä 2027. Deadline 15.1. klo 23.59 Yhdysvaltain keskistä aikaa. Epävarma: työlupaehtoja ei vahvistettu."
+          ]
+        ]
+      },
+      {
         "id": "muk-dozentur-komposition-neue-medien-2027",
         "nimi": "Dozentur für Komposition – Schwerpunkt Neue Medien/Elektronik, MUK Wien",
         "deadline": "2027-01-22",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tärkeä",
         "kalenterissa": true,
         "linkki": "https://kupf.at/kulturjobs/dozentur-fuer-komposition-%E2%80%95-schwerpunkt-neue-medien-elektronik/",
@@ -2965,7 +3052,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tärkeä",
         "kalenterissa": true,
         "linkki": "https://stellenangebote.hfmdd.de/jobposting/75b26b46cf3877eae0e593cb17c524c650ecd8720",
@@ -2994,7 +3081,7 @@
         "deadline": "2027-01-31",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.aus.edu/node/133431",
@@ -3019,12 +3106,41 @@
         "merkitty": "2026-12-15"
       },
       {
+        "id": "rmc-professor-kunstnerisk-udviklingsarbejde-2027",
+        "nimi": "Professor i Kunstnerisk Udviklingsarbejde, Rytmisk Musikkonservatorium",
+        "deadline": "2027-02-01",
+        "kiire": false,
+        "mennyt": false,
+        "uusi": true,
+        "merkinta": "",
+        "kalenterissa": false,
+        "linkki": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=175468&DepartmentId=19824&MediaId=5",
+        "tiedot": [
+          [
+            "Maa ja kaupunki",
+            "Kööpenhamina, Tanska"
+          ],
+          [
+            "Palkka",
+            "palkkaluokka 37 (Tanskan valtio), suhteutettu työaikaan (väh. 30 h/vko)"
+          ],
+          [
+            "Kieli",
+            "tanska, tarvittaessa englanti"
+          ],
+          [
+            "Kelpoisuus",
+            "Taiteellisen tutkimuksen (KUV) professuuri, painopiste rytmimusiikki. Vaatii korkean kansainvälisen taiteellisen tason ja viisi teosta. Alkaa 1.8.2027. Epävarma: opetus tanskaksi, ruotsin kelpaavuutta ei mainita; tiedot ilmoituksesta ballade.no-sivulla, virallista sivua ei saatu auki."
+          ]
+        ]
+      },
+      {
         "id": "assistant-professor-of-music-composition-james-madison",
         "nimi": "Assistant Professor of Music, Composition, James Madison",
         "deadline": "2027-02-03",
         "kiire": false,
         "mennyt": false,
-        "uusi": true,
+        "uusi": false,
         "merkinta": "Tarpeeton",
         "kalenterissa": false,
         "linkki": "https://www.jmu.edu/arts/about/cvpa-jobs.shtml",
@@ -3139,15 +3255,19 @@
         "tiedot": [
           [
             "Maa ja kaupunki",
-            "USA   (open until filled)"
+            "Buffalo, USA"
           ],
           [
             "Palkka",
-            "ei tietoa"
+            "ei ilmoitettu (\"competitive\"), lisäksi vuotuinen tutkimustuki"
+          ],
+          [
+            "Kieli",
+            "englanti"
           ],
           [
             "Kelpoisuus",
-            "Ei deadlinea. Lähde: Musen lista."
+            "Ei deadlinea, haku auki kunnes paikka täytetään. Sävellys, erikoisalana elektroninen musiikki; vaatii tohtorintutkinnon ja 4 vuotta opetusta valmistumisen jälkeen. Tiedot yliopiston ilmoituksesta Chronicle-sivustolla."
           ]
         ]
       }

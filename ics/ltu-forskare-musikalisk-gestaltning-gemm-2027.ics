@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ltu-forskare-musikalisk-gestaltning-gemm-2027@hakuagentti
+DTSTAMP:20261221T092123Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DL 4.1. Forskare i musikalisk gestaltning (GEMM)\, Luleå teknisk
+ a universitet
+DESCRIPTION:Deadline 4.1.2027\nMaa ja kaupunki: Piteå\, Ruotsi\nPalkka: 
+ ei summaa ilmoituksen kopiossa\, määritellään tehtävän mukaan (50 %
+ )\nKieli: ruotsi tai englanti (hakemus)\nKelpoisuus: Taiteellinen tutkimu
+ s: telemaattinen äänitaide Kiirunassa. Vaatii tohtorintutkinnon (musika
+ lisk gestaltning tai musiikkitiede)\, ohjelmointia sekä kokemusta hyperu
+ rusta. Viite 6248-2026. Epävarma: tiedot ilmoituksen kopiosta (vakanser.
+ se)\, virallista sivua ei saatu auki.\nhttps://web103.reachmee.com/ext/I0
+ 03/583/main?site=5&validator=68a0c61034f021baa4299701b2dc5325&lang=SE&rmp
+ age=job&rmjob=10772
+URL:https://web103.reachmee.com/ext/I003/583/main?site=5&validator=68a0c6
+ 1034f021baa4299701b2dc5325&lang=SE&rmpage=job&rmjob=10772
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Forskare i musikalisk gestaltning (GEMM)\
+ , Luleå tekniska universitet
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
