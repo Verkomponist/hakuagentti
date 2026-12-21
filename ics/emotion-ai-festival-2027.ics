@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hakuagentti//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emotion-ai-festival-2027@hakuagentti
+DTSTAMP:20261221T180942Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:DL 15.2. Emotion AI & Creative Intelligence Festival – call for
+  contributions (University of Manchester)
+DESCRIPTION:Deadline 15.2.2027\nTyyppi: Konferenssi ja festivaali\nPaikka
+  ja aika: The Stoller Hall ja Manchester Museum\, University of Mancheste
+ r\, Iso-Britannia · 1.–2.6.2027\nAihe: Tunne-tekoäly ja luova äly: e
+ sittävät taiteet\, kulttuuriyrittäjyys\, tunteiden neurotiede\; iltais
+ in esityksiä luovilla teknologioilla\nPisteet: 8/10 – aihe: tekoäly m
+ usiikissa ja esityksissä +5\, vain abstrakti/ehdotus +1\, muu Eurooppa +
+ 1\, yliopiston festivaali (Ricardo Climent) +1\nRaha: Sivulla ei mainita 
+ maksuja eikä matkatukea\nKelpoisuus: Formaatit: esitelmä 20 min\; esity
+ s/sävellys/multimedia (mieluiten alle 20 min\, kevyt lavastus)\; paneeli
+  45 min\; työpaja 45 min\; tech demo. Ehdotus 300–500 sanaa + bio(t) 1
+ 50 sanaa sähköpostilla: Alexandra.huang-kokina@manchester.ac.uk. Tiedot
+ us 1.3.2027 mennessä.\nhttps://emotionaifestival.com/#submit
+URL:https://emotionaifestival.com/#submit
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline lähestyy: Emotion AI & Creative Intelligence Festiv
+ al – call for contributions (University of Manchester)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
