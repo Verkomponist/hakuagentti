@@ -60,6 +60,12 @@ Hae vähintään suomeksi, ruotsiksi, saksaksi ja englanniksi. Lisää ranska, e
 - Kilpailuissa sijainnilla ei ole merkitystä: kansainväliset kilpailut mukaan maasta riippumatta (myös USA, Aasia ym.). Tee lisäksi kevyt erillishaku (enintään 2–3 hakua per ajo, ei syvempää kaivamista – näitä on vähän) ooppera- ja musiikkiteatteritilauspalkinnoista (esim. "opera composition prize 2027", "opera commission competition", "composer librettist team call"), myös yliopistojen ja oopperatalojen omilta sivuilta – ne eivät yleensä näy kokoojasivuilla. Esimerkki: Pellicciotti Opera Composition Prize (SUNY Potsdam).
 - Rajausehto (asuinpaikka, kansalaisuus, ikä) suljetaan pois vain, jos se selvästi sulkee Miikan ulos. Saksassa asuvaa koskevat rajoitukset (esim. DAAD Artists-in-Berlin, Humboldt) mainitaan.
 
+## 5b. Suomen Saksan-instituutin johto- ja kulttuuripaikat (ajo 2/5 Professuurit, joka viikko)
+- Miika haluaa tietää heti, jos Suomen Saksan-instituutista (Finnland-Institut in Deutschland, Berliini) haetaan johtajaa, apulaisjohtajaa tai kulttuurista/taideohjelmasta vastaavaa (esim. kulttuurivastaava, ohjelmapäällikkö, Kulturreferent/in, Programmleitung).
+- Tarkista joka ajossa: https://finnland-institut.de/ (etusivu ja ajankohtaiset, sekä suomen- että saksankielinen versio) ja haku sivustolta sanoilla "hakee", "johtaja", "Stellenausschreibung", "sucht", "Leitung". Ilmoitukset julkaistaan yleensä PDF:nä (wp-content/uploads), esim. johtajahaku 28.8.2026 kolmivuotiskaudelle 1.2.2027 alkaen (voidaan jatkaa kerran).
+- Tarkista lisäksi valtiolle.fi, duunitori.fi ja oph.fi hakusanoilla "Saksan-instituutti" / "Finnland-Institut".
+- Löytynyt paikka lisätään lists.professuurit-listalle (Kelpoisuus-kenttään "Kulttuuri-instituutti, ei yliopistopaikka"), vaikka se ei täytä yliopistopaikan kriteerejä. Harjoittelupaikat ja hallinto-/taloustehtävät jätetään pois.
+
 ## 6. Tarkistus
 
 - Avaa jokaisen kohteen virallinen sivu. Älä kirjoita "ei mainittu" maksusta, palkinnosta tai palkasta lukematta sivua.
