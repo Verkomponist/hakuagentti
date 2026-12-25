@@ -1,3 +1,5 @@
+> **Huom. 25.12.2026 alkaen** hakuagentin tiedot ja merkinnät ovat Claude-sovelluksessa (artifakti 135f14e4-d6bc-44ff-8d93-05413c6fc973, tietokanta: lists/*, marks/*, meta/info). Tämän repositorion data.json ja GitHub-sivu eivät enää päivity; HAKUOHJE.md on edelleen hakujen ohje.
+
 # Hakuagentti
 
 Sivu: https://verkomponist.github.io/hakuagentti/
