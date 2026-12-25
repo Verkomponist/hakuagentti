@@ -39,7 +39,7 @@ Professuurit:
 - Saksankieliset Musikhochschulen suoraan (Stellenangebote-sivut)
 
 Kilpailut:
-- musicalchairs.info/composer/competitions, composers.fi (tapahtumat, kilpailut), komponist-innenverband.de/ausschreibungen, ulysses-platform.eu, cmccanada.org (opportunities), waldenschool.org (competitions), grantgigs.music, newmusicusa.org, composersite.com, prxludes.net/opportunities
+- musicalchairs.info/composer/competitions, composers.fi (tapahtumat, kilpailut), komponist-innenverband.de/ausschreibungen, ulysses-platform.eu, cmccanada.org (opportunities), waldenschool.org (competitions), grantgigs.music (kilpailut: https://www.grantgigs.music/competitions – käy läpi kaikki sivut; ota vain sävellyskilpailut ja call for scores -haut, jätä pois laulunkirjoitus-, esiintyjä- ja ikärajoitetut nuorten/koululaisten haut, joihin Miika ei kelpaa; sivusto ei näytä hakuehtoja ilman tiliä, joten varmista määräaika, maksu, palkinto ja kelpoisuus aina järjestäjän omalta sivulta), newmusicusa.org, composersite.com, prxludes.net/opportunities
 
 ## 3. Kielet
 
